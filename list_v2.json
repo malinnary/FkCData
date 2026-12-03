@@ -6,83 +6,83 @@
       "tracks": {
         "108233540": {
           "title": "Красиво",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/108233540.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
         },
         "108681481": {
           "title": "Когда я курю",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/108681481.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108681481.jpg"
         },
         "117757693": {
           "title": "падали звезды",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/117757693.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117757693.jpg"
         },
         "117965843": {
           "title": "Кукапим",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/117965843.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117965843.jpg"
         },
         "119845239": {
           "title": "Вкопанные",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/119845239.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/119845239.jpg"
         },
         "125217761": {
           "title": "Вспоминай хотя бы обо мне",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/125217761.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/125217761.jpg"
         },
         "125751350": {
           "title": "Мой братан тупой",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/125751350.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/125751350.jpg"
         },
         "126519784": {
           "title": "FEDERAL",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/126519784.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/126519784.jpg"
         },
         "140348833": {
           "title": "yvessaintlaurent",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/140348833.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/140348833.jpg"
         },
         "150624563": {
           "title": "EUROMOLLY"
         },
         "153145715": {
           "title": "A A A",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/153145715.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/153145715.jpg"
         },
         "35681865": {
           "title": "R N SI'KR XW",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/35681865.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/35681865.jpg"
         },
         "50534124": {
           "title": "Жалистная",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/50534124.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/50534124.jpg"
         },
         "52615958": {
           "title": "Передай",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/52615958.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/52615958.jpg"
         },
         "55291011": {
           "title": "Хочешь быть сильным",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/55291011.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/55291011.jpg"
         },
         "59286589": {
           "title": "Санта Клаус",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/59286589.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/59286589.jpg"
         },
         "62804782": {
           "title": "Не жаль",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/62804782.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/62804782.jpg"
         },
         "63607812": {
           "title": "228",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/63607812.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/63607812.jpg"
         },
         "82790080": {
           "title": "Трап-дом",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/82790080.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/82790080.jpg"
         }
       },
       "tracksStorages": [
         {
-          "urlTemplate": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/tracks/%%",
+          "urlTemplate": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/tracks/%%",
           "trackIds": [
             {
               "id": 108233540,

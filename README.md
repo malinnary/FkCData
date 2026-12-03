@@ -75,6 +75,11 @@
 <td width="340">Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/125217761.jpg" alt="Вспоминай хотя бы обо мне"></td>
+<td width="410"><a href="https://music.yandex.ru/track/125217761">Вспоминай хотя бы обо мне</a></td>
+<td width="340">Грызь</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/119845239.jpg" alt="Вкопанные"></td>
 <td width="410"><a href="https://music.yandex.ru/track/119845239">Вкопанные</a></td>
 <td width="340">Молодой калуга, 163ONMYNECK</td>
@@ -83,6 +88,16 @@
 <td width="84"><img width="64" height="64" src="covers/59286589.jpg" alt="Санта Клаус"></td>
 <td width="410"><a href="https://music.yandex.ru/track/59286589">Санта Клаус</a></td>
 <td width="340">Платина</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/50534124.jpg" alt="Жалистная"></td>
+<td width="410"><a href="https://music.yandex.ru/track/50534124">Жалистная</a></td>
+<td width="340">УННВ</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/108233540.jpg" alt="Красиво"></td>
+<td width="410"><a href="https://music.yandex.ru/track/108233540">Красиво</a></td>
+<td width="340">Шайни</td>
 </tr>
 </tbody>
 </table>

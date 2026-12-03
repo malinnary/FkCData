@@ -4,6 +4,10 @@
       "albums": {},
       "artistsInsertions": {},
       "tracks": {
+        "108233540": {
+          "title": "Красиво",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/108233540.jpg"
+        },
         "108681481": {
           "title": "Когда я курю",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/108681481.jpg"
@@ -19,6 +23,10 @@
         "119845239": {
           "title": "Вкопанные",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/119845239.jpg"
+        },
+        "125217761": {
+          "title": "Вспоминай хотя бы обо мне",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/125217761.jpg"
         },
         "125751350": {
           "title": "Мой братан тупой",
@@ -42,6 +50,10 @@
         "35681865": {
           "title": "R N SI'KR XW",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/35681865.jpg"
+        },
+        "50534124": {
+          "title": "Жалистная",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/50534124.jpg"
         },
         "52615958": {
           "title": "Передай",
@@ -73,6 +85,11 @@
           "urlTemplate": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/tracks/%%",
           "trackIds": [
             {
+              "id": 108233540,
+              "durationMs": 122038,
+              "v": "7a230f6080bc8d6b"
+            },
+            {
               "id": 108681481,
               "durationMs": 91184,
               "v": "8c7da0105a4776c3"
@@ -91,6 +108,11 @@
               "id": 119845239,
               "durationMs": 109850,
               "v": "36a7a9def31f1177"
+            },
+            {
+              "id": 125217761,
+              "durationMs": 263675,
+              "v": "db62df66dbca5e62"
             },
             {
               "id": 125751350,
@@ -121,6 +143,11 @@
               "id": 35681865,
               "durationMs": 158008,
               "v": "77c9642ca9155545"
+            },
+            {
+              "id": 50534124,
+              "durationMs": 245844,
+              "v": "bd2010c818d8397e"
             },
             {
               "id": 52615958,

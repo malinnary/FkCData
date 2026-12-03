@@ -1,4 +1,12 @@
 {
+  "108233540": {
+    "title": "Красиво",
+    "artist": "Шайни",
+    "sha256": "7a230f6080bc8d6bcabcc8bc75a603a8e4d48a84ca41110ee037272c99afd8ce",
+    "source": "https://soundcloud.com/shynegswaggafan/shayni-krasivo",
+    "provider": "soundcloud",
+    "approvedAt": 1796335987.62206
+  },
   "108681481": {
     "title": "Когда я курю",
     "artist": "YUNGWAY",
@@ -30,6 +38,14 @@
     "source": "https://soundcloud.com/163onme/molodoy-kaluga-163onmyneck-vkopannye",
     "provider": "soundcloud",
     "approvedAt": 1796161776.6340728
+  },
+  "125217761": {
+    "title": "Вспоминай хотя бы обо мне",
+    "artist": "Грызь",
+    "sha256": "db62df66dbca5e620e8bad01778ef021075e324c66dc4a3064fe6bee856896c2",
+    "source": "https://soundcloud.com/user-165218733/apfs-slepye",
+    "provider": "soundcloud",
+    "approvedAt": 1796336012.0284753
   },
   "125751350": {
     "title": "Мой братан тупой",
@@ -78,6 +94,14 @@
     "source": "https://soundcloud.com/kiya3/r-n-sikr-xw-boulevard-depo-x-jeembo",
     "provider": "soundcloud",
     "approvedAt": 1796162020.7515244
+  },
+  "50534124": {
+    "title": "Жалистная",
+    "artist": "УННВ",
+    "sha256": "bd2010c818d8397e9126897219b8baa28487db9dd6781e878f0b16ce2732b074",
+    "source": "https://soundcloud.com/user-58116372/84d5ow56y4ab",
+    "provider": "soundcloud",
+    "approvedAt": 1796336002.4486475
   },
   "52615958": {
     "title": "Передай",

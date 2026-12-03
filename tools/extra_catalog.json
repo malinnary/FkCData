@@ -1,0 +1,98 @@
+{
+  "sources": [
+    {
+      "tracks": {},
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%",
+          "trackIds": [
+            {
+              "id": 103080185
+            },
+            {
+              "id": 50941920
+            },
+            {
+              "id": 126054904
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tracks": {},
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/%%",
+          "trackIds": [
+            {
+              "id": 107367770
+            },
+            {
+              "id": 51039987
+            },
+            {
+              "id": 94960284
+            },
+            {
+              "id": 51040068
+            },
+            {
+              "id": 72521790
+            },
+            {
+              "id": 118851341
+            },
+            {
+              "id": 25785339
+            },
+            {
+              "id": 111948550
+            },
+            {
+              "id": 121004904
+            },
+            {
+              "id": 25785337
+            },
+            {
+              "id": 25785332
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tracks": {},
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/d1343243423234/FckCensorData/refs/heads/main/tracks/%%",
+          "trackIds": [
+            {
+              "id": 132521805
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tracks": {},
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/%%",
+          "trackIds": [
+            {
+              "id": 144998587
+            },
+            {
+              "id": 146150936
+            },
+            {
+              "id": 145242788
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

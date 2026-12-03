@@ -10,6 +10,10 @@ UPSTREAMS=(
  'https://raw.githubusercontent.com/S4YN3X/FkCensorData/refs/heads/main/list_v2.json')
 
 
+def extra_ids():
+    return upstream_ids(json.loads(Path(__file__).with_name('extra_catalog.json').read_text(encoding='utf-8')))
+
+
 def upstream_ids(data):
     result=set()
     sources=data.get('sources',[])
@@ -31,7 +35,7 @@ def upstream_ids(data):
 
 
 def fetch_upstreams():
-    result=set()
+    result=extra_ids()
     for url in UPSTREAMS:
         with urlopen(Request(url,headers={'User-Agent':'FkCData-validator/1'}),timeout=45) as response:
             raw=response.read(16*1024**2+1)

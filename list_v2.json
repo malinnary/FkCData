@@ -8,6 +8,10 @@
           "title": "WARLORD",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/100087265.jpg"
         },
+        "107242499": {
+          "title": "Вандал",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107242499.jpg"
+        },
         "108233540": {
           "title": "Красиво",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
@@ -104,6 +108,11 @@
               "id": 100087265,
               "durationMs": 120260,
               "v": "ced882c4c105324a"
+            },
+            {
+              "id": 107242499,
+              "durationMs": 156114,
+              "v": "e89dedbc5be88f4b"
             },
             {
               "id": 108233540,

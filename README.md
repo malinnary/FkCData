@@ -95,6 +95,11 @@
 <td width="340">Джизус</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/107242499.jpg" alt="Вандал"></td>
+<td width="410"><a href="https://music.yandex.ru/track/107242499">Вандал</a></td>
+<td width="340">ЗоХа</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/119845239.jpg" alt="Вкопанные"></td>
 <td width="410"><a href="https://music.yandex.ru/track/119845239">Вкопанные</a></td>
 <td width="340">Молодой калуга, 163ONMYNECK</td>

@@ -1,5 +1,15 @@
 # Список замен F_ckCensor
 
+## Сверка с другими базами
+
+Перед публикацией автоматически проверяются актуальные каталоги [fcensor-data/FkCensorData](https://github.com/fcensor-data/FkCensorData) и [S4YN3X/FkCensorData](https://github.com/S4YN3X/FkCensorData).
+
+Дополнительно учитывается проверенный список аудио из [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData), [artikl95-source/FckCensorData](https://github.com/artikl95-source/FckCensorData), [d1343243423234/FckCensorData](https://github.com/d1343243423234/FckCensorData), [kotzillac/FckCensorData](https://github.com/kotzillac/FckCensorData). Это выбранные рабочие записи из этих баз, а не автоматическое включение всего их содержимого. Список хранится в [tools/extra_catalog.json](tools/extra_catalog.json).
+
+Сравнение выполняется по ID оригинального трека в Яндекс Музыке. Если для этого ID уже есть запись в перечисленных источниках, она не публикуется повторно в нашей ветке `community`. Это позволяет не создавать дубли и не хранить повторно чужое аудио: здесь публикуются только дополнительные замены, одобренные владельцем сервиса.
+
+Основные каталоги перепроверяются при сборке базы на VPS (обычно каждые пять минут и после одобрения новой версии). Если проверка не удалась, публикация останавливается до успешной повторной попытки. GitHub Actions дополнительно проверяет базу после отправки изменений и ежедневно.
+
 ## Подменяемые треки
 
 <table width="100%">

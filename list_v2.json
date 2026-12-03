@@ -78,6 +78,10 @@
         "82790080": {
           "title": "Трап-дом",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/82790080.jpg"
+        },
+        "97491070": {
+          "title": "Временно",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/97491070.jpg"
         }
       },
       "tracksStorages": [
@@ -178,6 +182,11 @@
               "id": 82790080,
               "durationMs": 196592,
               "v": "76efc6a93a91f7e3"
+            },
+            {
+              "id": 97491070,
+              "durationMs": 170916,
+              "v": "c09874dbf0c404b4"
             }
           ]
         }

@@ -1,0 +1,160 @@
+{
+  "sources": [
+    {
+      "albums": {},
+      "artistsInsertions": {},
+      "tracks": {
+        "108681481": {
+          "title": "Когда я курю",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/108681481.jpg"
+        },
+        "117757693": {
+          "title": "падали звезды",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/117757693.jpg"
+        },
+        "117965843": {
+          "title": "Кукапим",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/117965843.jpg"
+        },
+        "119845239": {
+          "title": "Вкопанные",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/119845239.jpg"
+        },
+        "125751350": {
+          "title": "Мой братан тупой",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/125751350.jpg"
+        },
+        "126519784": {
+          "title": "FEDERAL",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/126519784.jpg"
+        },
+        "140348833": {
+          "title": "yvessaintlaurent",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/140348833.jpg"
+        },
+        "150624563": {
+          "title": "EUROMOLLY"
+        },
+        "153145715": {
+          "title": "A A A",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/153145715.jpg"
+        },
+        "35681865": {
+          "title": "R N SI'KR XW",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/35681865.jpg"
+        },
+        "52615958": {
+          "title": "Передай",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/52615958.jpg"
+        },
+        "55291011": {
+          "title": "Хочешь быть сильным",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/55291011.jpg"
+        },
+        "59286589": {
+          "title": "Санта Клаус",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/59286589.jpg"
+        },
+        "62804782": {
+          "title": "Не жаль",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/62804782.jpg"
+        },
+        "63607812": {
+          "title": "228",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/63607812.jpg"
+        },
+        "82790080": {
+          "title": "Трап-дом",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/covers/82790080.jpg"
+        }
+      },
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/main/tracks/%%",
+          "trackIds": [
+            {
+              "id": 108681481,
+              "durationMs": 91184,
+              "v": "8c7da0105a4776c3"
+            },
+            {
+              "id": 117757693,
+              "durationMs": 160086,
+              "v": "bca7284ab0aa193e"
+            },
+            {
+              "id": 117965843,
+              "durationMs": 100705,
+              "v": "77f9acfb71ce602f"
+            },
+            {
+              "id": 119845239,
+              "durationMs": 109850,
+              "v": "36a7a9def31f1177"
+            },
+            {
+              "id": 125751350,
+              "durationMs": 115655,
+              "v": "44aac0f464992a48"
+            },
+            {
+              "id": 126519784,
+              "durationMs": 87436,
+              "v": "f9e7381f564769fc"
+            },
+            {
+              "id": 140348833,
+              "durationMs": 125642,
+              "v": "dab0a17610a208a9"
+            },
+            {
+              "id": 150624563,
+              "durationMs": 138072,
+              "v": "deee0ac77691ec37"
+            },
+            {
+              "id": 153145715,
+              "durationMs": 173161,
+              "v": "250342e11fea9460"
+            },
+            {
+              "id": 35681865,
+              "durationMs": 158008,
+              "v": "77c9642ca9155545"
+            },
+            {
+              "id": 52615958,
+              "durationMs": 189360,
+              "v": "8ddc298da66ab64b"
+            },
+            {
+              "id": 55291011,
+              "durationMs": 122104,
+              "v": "ce53b61bd2855155"
+            },
+            {
+              "id": 59286589,
+              "durationMs": 121974,
+              "v": "ea8ca49507f9de46"
+            },
+            {
+              "id": 62804782,
+              "durationMs": 225139,
+              "v": "681d347f2b4d2289"
+            },
+            {
+              "id": 63607812,
+              "durationMs": 220467,
+              "v": "ee28d670a8c4b70e"
+            },
+            {
+              "id": 82790080,
+              "durationMs": 196592,
+              "v": "76efc6a93a91f7e3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

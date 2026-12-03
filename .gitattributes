@@ -1,0 +1,4 @@
+tracks/* -text
+covers/* -text
+*.json text eol=lf
+*.md text eol=lf

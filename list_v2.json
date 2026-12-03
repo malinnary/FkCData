@@ -12,6 +12,10 @@
           "title": "Красиво",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
         },
+        "108663760": {
+          "title": "KISS MA BASS",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108663760.jpg"
+        },
         "108681481": {
           "title": "Когда я курю",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108681481.jpg"
@@ -105,6 +109,11 @@
               "id": 108233540,
               "durationMs": 122038,
               "v": "7a230f6080bc8d6b"
+            },
+            {
+              "id": 108663760,
+              "durationMs": 126452,
+              "v": "c648494bcd339cad"
             },
             {
               "id": 108681481,

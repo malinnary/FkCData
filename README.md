@@ -60,6 +60,11 @@
 <td width="340">SEEYASIDE, Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/108663760.jpg" alt="KISS MA BASS"></td>
+<td width="410"><a href="https://music.yandex.ru/track/108663760">KISS MA BASS</a></td>
+<td width="340">Tanya Tekis</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/82790080.jpg" alt="Трап-дом"></td>
 <td width="410"><a href="https://music.yandex.ru/track/82790080">Трап-дом</a></td>
 <td width="340">THRILL PILL, SODA LUV</td>

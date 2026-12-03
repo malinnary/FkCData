@@ -1,40 +1,88 @@
-# FkCensor Community Data
+# Список замен F_ckCensor
 
-Независимая база пользовательских замен, одобренных владельцем сервиса.
+## Подменяемые треки
 
-Структура каталога совместима с `list_v2.json` F_ckCensor. Аудио внешних баз не копируется. Совпадения исключаются по ID трека Яндекса; совпадение названий не считается доказательством дублирования.
-
-Треков: **16**. Исключено совпадений с внешними каталогами: **2**.
-
-## Состав
-
-- `list_v2.json` — каталог замен и ссылки на файлы.
-- `tracks/<ID>` — MP3 без расширения, как в исходном формате.
-- `covers/<ID>.jpg` — обложки из наших сохранённых файлов.
-- `lyrics/` — резерв для текстов; чужие тексты не копируются.
-- `manifest.json` — контрольные суммы и происхождение наших записей.
-
-## Правила
-
-Включается только текущая версия, одобренная `ssq`. Отозванное одобрение исключает запись при следующей сборке. Если проверка любого внешнего каталога не прошла, новый экспорт не создаётся.
-
-## Треки
-
-| ID Яндекса | Исполнитель | Название |
-|---|---|---|
-| [108681481](https://music.yandex.ru/track/108681481) | YUNGWAY | Когда я курю |
-| [117757693](https://music.yandex.ru/track/117757693) | wzxlive | падали звезды |
-| [117965843](https://music.yandex.ru/track/117965843) | SEEYASIDE, Блинк | Кукапим |
-| [119845239](https://music.yandex.ru/track/119845239) | Молодой калуга, 163ONMYNECK | Вкопанные |
-| [125751350](https://music.yandex.ru/track/125751350) | Блинк | Мой братан тупой |
-| [126519784](https://music.yandex.ru/track/126519784) | Baby Melo | FEDERAL |
-| [140348833](https://music.yandex.ru/track/140348833) | cruise lirro | yvessaintlaurent |
-| [150624563](https://music.yandex.ru/track/150624563) | erikkaspi, elmora | EUROMOLLY |
-| [153145715](https://music.yandex.ru/track/153145715) | ROCKET, LILDRUGHILL | A A A |
-| [35681865](https://music.yandex.ru/track/35681865) | Boulevard Depo, JEEMBO | R N SI'KR XW |
-| [52615958](https://music.yandex.ru/track/52615958) | Avega, Паша Техник, Гради | Передай |
-| [55291011](https://music.yandex.ru/track/55291011) | Kunteynir | Хочешь быть сильным |
-| [59286589](https://music.yandex.ru/track/59286589) | Платина | Санта Клаус |
-| [62804782](https://music.yandex.ru/track/62804782) | 104, Miyagi, Скриптонит | Не жаль |
-| [63607812](https://music.yandex.ru/track/63607812) | 4К | 228 |
-| [82790080](https://music.yandex.ru/track/82790080) | THRILL PILL, SODA LUV | Трап-дом |
+<table width="100%">
+<tbody>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/62804782.jpg" alt="Не жаль"></td>
+<td width="410"><a href="https://music.yandex.ru/track/62804782">Не жаль</a></td>
+<td width="340">104, Miyagi, Скриптонит</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/63607812.jpg" alt="228"></td>
+<td width="410"><a href="https://music.yandex.ru/track/63607812">228</a></td>
+<td width="340">4К</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/52615958.jpg" alt="Передай"></td>
+<td width="410"><a href="https://music.yandex.ru/track/52615958">Передай</a></td>
+<td width="340">Avega, Паша Техник, Гради</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/126519784.jpg" alt="FEDERAL"></td>
+<td width="410"><a href="https://music.yandex.ru/track/126519784">FEDERAL</a></td>
+<td width="340">Baby Melo</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/35681865.jpg" alt="R N SI&#x27;KR XW"></td>
+<td width="410"><a href="https://music.yandex.ru/track/35681865">R N SI&#x27;KR XW</a></td>
+<td width="340">Boulevard Depo, JEEMBO</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/140348833.jpg" alt="yvessaintlaurent"></td>
+<td width="410"><a href="https://music.yandex.ru/track/140348833">yvessaintlaurent</a></td>
+<td width="340">cruise lirro</td>
+</tr>
+<tr>
+<td width="84"></td>
+<td width="410"><a href="https://music.yandex.ru/track/150624563">EUROMOLLY</a></td>
+<td width="340">erikkaspi, elmora</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/55291011.jpg" alt="Хочешь быть сильным"></td>
+<td width="410"><a href="https://music.yandex.ru/track/55291011">Хочешь быть сильным</a></td>
+<td width="340">Kunteynir</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/153145715.jpg" alt="A A A"></td>
+<td width="410"><a href="https://music.yandex.ru/track/153145715">A A A</a></td>
+<td width="340">ROCKET, LILDRUGHILL</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
+<td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
+<td width="340">SEEYASIDE, Блинк</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/82790080.jpg" alt="Трап-дом"></td>
+<td width="410"><a href="https://music.yandex.ru/track/82790080">Трап-дом</a></td>
+<td width="340">THRILL PILL, SODA LUV</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/117757693.jpg" alt="падали звезды"></td>
+<td width="410"><a href="https://music.yandex.ru/track/117757693">падали звезды</a></td>
+<td width="340">wzxlive</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/108681481.jpg" alt="Когда я курю"></td>
+<td width="410"><a href="https://music.yandex.ru/track/108681481">Когда я курю</a></td>
+<td width="340">YUNGWAY</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/125751350.jpg" alt="Мой братан тупой"></td>
+<td width="410"><a href="https://music.yandex.ru/track/125751350">Мой братан тупой</a></td>
+<td width="340">Блинк</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/119845239.jpg" alt="Вкопанные"></td>
+<td width="410"><a href="https://music.yandex.ru/track/119845239">Вкопанные</a></td>
+<td width="340">Молодой калуга, 163ONMYNECK</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/59286589.jpg" alt="Санта Клаус"></td>
+<td width="410"><a href="https://music.yandex.ru/track/59286589">Санта Клаус</a></td>
+<td width="340">Платина</td>
+</tr>
+</tbody>
+</table>

@@ -100,6 +100,11 @@
 <td width="340">Платина</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/70597384.jpg" alt="Поезд"></td>
+<td width="410"><a href="https://music.yandex.ru/track/70597384">Поезд</a></td>
+<td width="340">Твёрдый Мики</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/50534124.jpg" alt="Жалистная"></td>
 <td width="410"><a href="https://music.yandex.ru/track/50534124">Жалистная</a></td>
 <td width="340">УННВ</td>

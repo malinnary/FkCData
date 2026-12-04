@@ -142,6 +142,11 @@
 <td width="340">ROCKET, LILDRUGHILL</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/149966057.jpg" alt="FULL TIME"></td>
+<td width="410"><a href="https://music.yandex.ru/track/149966057">FULL TIME</a></td>
+<td width="340">SALUKI, 104</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
 <td width="340">SEEYASIDE, Блинк</td>

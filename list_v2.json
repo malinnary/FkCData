@@ -67,6 +67,10 @@
           "title": "R N SI'KR XW",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/35681865.jpg"
         },
+        "38805542": {
+          "title": "Jiggy Shit",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/38805542.jpg"
+        },
         "50534124": {
           "title": "Жалистная",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/50534124.jpg"
@@ -203,6 +207,11 @@
               "id": 35681865,
               "durationMs": 158008,
               "v": "77c9642ca9155545"
+            },
+            {
+              "id": 38805542,
+              "durationMs": 272493,
+              "v": "c6314ea1f4b0773c"
             },
             {
               "id": 50534124,

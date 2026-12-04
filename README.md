@@ -276,5 +276,10 @@
 <td width="410"><a href="https://music.yandex.ru/track/111948550">Кики</a></td>
 <td width="340">Экспайн</td>
 </tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/133693759.jpg" alt="#8:00"></td>
+<td width="410"><a href="https://music.yandex.ru/track/133693759">#8:00</a></td>
+<td width="340">янглун</td>
+</tr>
 </tbody>
 </table>

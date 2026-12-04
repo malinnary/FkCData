@@ -82,6 +82,11 @@
 <td width="340">FEDUK, Toobe, ЧикаЛика</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/122934855.jpg" alt="Окей"></td>
+<td width="410"><a href="https://music.yandex.ru/track/122934855">Окей</a></td>
+<td width="340">Kambulat</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/55291011.jpg" alt="Хочешь быть сильным"></td>
 <td width="410"><a href="https://music.yandex.ru/track/55291011">Хочешь быть сильным</a></td>
 <td width="340">Kunteynir</td>

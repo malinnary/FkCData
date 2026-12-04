@@ -60,6 +60,10 @@
           "title": "Новогодняя",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/121004904.jpg"
         },
+        "122934855": {
+          "title": "Окей",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/122934855.jpg"
+        },
         "125217761": {
           "title": "Вспоминай хотя бы обо мне",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/125217761.jpg"
@@ -281,6 +285,11 @@
               "id": 121004904,
               "durationMs": 148032,
               "v": "58339fe5e09bfa88"
+            },
+            {
+              "id": 122934855,
+              "durationMs": 104641,
+              "v": "8641c1e1463eac8f"
             },
             {
               "id": 125217761,

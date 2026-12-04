@@ -212,6 +212,11 @@
 <td width="340">Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/127580460.jpg" alt="Пиздец дрип"></td>
+<td width="410"><a href="https://music.yandex.ru/track/127580460">Пиздец дрип</a></td>
+<td width="340">Блинк</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/127580459.jpg" alt="Сука тупая"></td>
 <td width="410"><a href="https://music.yandex.ru/track/127580459">Сука тупая</a></td>
 <td width="340">Блинк</td>

@@ -67,6 +67,10 @@
           "title": "R N SI'KR XW",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/35681865.jpg"
         },
+        "38680695": {
+          "title": "Прикольный Бит Без Запрещёнки",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/38680695.jpg"
+        },
         "38680697": {
           "title": "Last Time Freestyle",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/38680697.jpg"
@@ -211,6 +215,11 @@
               "id": 35681865,
               "durationMs": 158008,
               "v": "77c9642ca9155545"
+            },
+            {
+              "id": 38680695,
+              "durationMs": 188411,
+              "v": "6d6b1d29d1c18eb5"
             },
             {
               "id": 38680697,

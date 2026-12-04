@@ -207,6 +207,11 @@
 <td width="340">Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/127332585.jpg" alt="На район"></td>
+<td width="410"><a href="https://music.yandex.ru/track/127332585">На район</a></td>
+<td width="340">Блинк</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/127580457.jpg" alt="Не могу"></td>
 <td width="410"><a href="https://music.yandex.ru/track/127580457">Не могу</a></td>
 <td width="340">Блинк</td>

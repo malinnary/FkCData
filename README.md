@@ -90,11 +90,6 @@
 <td width="340">THRILL PILL</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/38680695.jpg" alt="Прикольный Бит Без Запрещёнки"></td>
-<td width="410"><a href="https://music.yandex.ru/track/38680695">Прикольный Бит Без Запрещёнки</a></td>
-<td width="340">THRILL PILL</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/38805542.jpg" alt="Jiggy Shit"></td>
 <td width="410"><a href="https://music.yandex.ru/track/38805542">Jiggy Shit</a></td>
 <td width="340">THRILL PILL, KRESTALL / Courier, FLESH</td>

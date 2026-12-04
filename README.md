@@ -60,6 +60,11 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/103681261.jpg" alt="Криптоминетчица"></td>
+<td width="410"><a href="https://music.yandex.ru/track/103681261">Криптоминетчица</a></td>
+<td width="340">Metox, Паша Техник</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/153145715.jpg" alt="A A A"></td>
 <td width="410"><a href="https://music.yandex.ru/track/153145715">A A A</a></td>
 <td width="340">ROCKET, LILDRUGHILL</td>

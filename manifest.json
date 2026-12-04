@@ -79,6 +79,14 @@
     "provider": "catalog",
     "approvedAt": 1796347603.1550167
   },
+  "117074344": {
+    "title": "Pressa",
+    "artist": "Блинк",
+    "sha256": "88ab20ef5569ca6612ec72a65c2b281eaa4528077c4b5820a60c35f19c72d04a",
+    "source": "https://soundcloud.com/rusyarapscene/blink-pressa",
+    "provider": "soundcloud",
+    "approvedAt": 1796386647.7048275
+  },
   "117757693": {
     "title": "падали звезды",
     "artist": "wzxlive",

@@ -44,6 +44,10 @@
           "title": "Кики",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/111948550.jpg"
         },
+        "117074344": {
+          "title": "Pressa",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074344.jpg"
+        },
         "117757693": {
           "title": "падали звезды",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117757693.jpg"
@@ -273,6 +277,11 @@
               "id": 111948550,
               "durationMs": 208744,
               "v": "708a11b607b27baa"
+            },
+            {
+              "id": 117074344,
+              "durationMs": 116610,
+              "v": "88ab20ef5569ca66"
             },
             {
               "id": 117757693,

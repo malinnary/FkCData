@@ -48,6 +48,10 @@
           "title": "Pressa",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074344.jpg"
         },
+        "117074345": {
+          "title": "Улицы не спят",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074345.jpg"
+        },
         "117074347": {
           "title": "Пока я живой",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074347.jpg"
@@ -326,6 +330,11 @@
               "id": 117074344,
               "durationMs": 116610,
               "v": "88ab20ef5569ca66"
+            },
+            {
+              "id": 117074345,
+              "durationMs": 155340,
+              "v": "6ec392a07527c5f3"
             },
             {
               "id": 117074347,

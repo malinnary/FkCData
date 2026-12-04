@@ -237,6 +237,11 @@
 <td width="340">Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/117074345.jpg" alt="Улицы не спят"></td>
+<td width="410"><a href="https://music.yandex.ru/track/117074345">Улицы не спят</a></td>
+<td width="340">Блинк, Baby Melo</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/127580465.jpg" alt="Лайфстайл"></td>
 <td width="410"><a href="https://music.yandex.ru/track/127580465">Лайфстайл</a></td>
 <td width="340">Блинк, ISL</td>

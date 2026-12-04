@@ -99,6 +99,10 @@
           "title": "Прикинь",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597369.jpg"
         },
+        "70597373": {
+          "title": "Баобаб",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597373.jpg"
+        },
         "70597384": {
           "title": "Поезд",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597384.jpg"
@@ -235,6 +239,11 @@
               "id": 70597369,
               "durationMs": 196631,
               "v": "beef9f98f285e209"
+            },
+            {
+              "id": 70597373,
+              "durationMs": 205937,
+              "v": "b34b05a839b6c9ca"
             },
             {
               "id": 70597384,

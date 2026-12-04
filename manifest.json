@@ -127,6 +127,14 @@
     "provider": "catalog",
     "approvedAt": 1796347603.1550343
   },
+  "121906359": {
+    "title": "Больше не фагаю",
+    "artist": "Блинк, SEEYASIDE",
+    "sha256": "a3c12c257712750f814c6ea272a9389122bf3d26b999ed664cec11cb5b372902",
+    "source": "https://soundcloud.com/rusyarapscene/blink-x-seeyaside-bolshe-ne",
+    "provider": "soundcloud",
+    "approvedAt": 1796389099.4795346
+  },
   "122934855": {
     "title": "Окей",
     "artist": "Kambulat",

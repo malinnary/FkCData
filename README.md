@@ -135,6 +135,11 @@
 <td width="340">Твёрдый Мики</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/70597369.jpg" alt="Прикинь"></td>
+<td width="410"><a href="https://music.yandex.ru/track/70597369">Прикинь</a></td>
+<td width="340">Твёрдый Мики</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/50534124.jpg" alt="Жалистная"></td>
 <td width="410"><a href="https://music.yandex.ru/track/50534124">Жалистная</a></td>
 <td width="340">УННВ</td>

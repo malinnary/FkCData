@@ -95,6 +95,10 @@
           "title": "Ван лав",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/68039319.jpg"
         },
+        "70597369": {
+          "title": "Прикинь",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597369.jpg"
+        },
         "70597384": {
           "title": "Поезд",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597384.jpg"
@@ -226,6 +230,11 @@
               "id": 68039319,
               "durationMs": 229411,
               "v": "83267dc2b5699c38"
+            },
+            {
+              "id": 70597369,
+              "durationMs": 196631,
+              "v": "beef9f98f285e209"
             },
             {
               "id": 70597384,

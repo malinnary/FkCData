@@ -65,6 +65,11 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/110023308.jpg" alt="Hakuna Matata"></td>
+<td width="410"><a href="https://music.yandex.ru/track/110023308">Hakuna Matata</a></td>
+<td width="340">MAYOT</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/103681261.jpg" alt="Криптоминетчица"></td>
 <td width="410"><a href="https://music.yandex.ru/track/103681261">Криптоминетчица</a></td>
 <td width="340">Metox, Паша Техник</td>

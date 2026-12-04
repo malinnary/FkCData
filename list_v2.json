@@ -28,6 +28,10 @@
           "title": "Когда я курю",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108681481.jpg"
         },
+        "110023308": {
+          "title": "Hakuna Matata",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/110023308.jpg"
+        },
         "117757693": {
           "title": "падали звезды",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117757693.jpg"
@@ -165,6 +169,11 @@
               "id": 108681481,
               "durationMs": 91184,
               "v": "8c7da0105a4776c3"
+            },
+            {
+              "id": 110023308,
+              "durationMs": 94661,
+              "v": "fd2219d58e99c45a"
             },
             {
               "id": 117757693,

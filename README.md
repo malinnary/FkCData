@@ -4,9 +4,11 @@
 
 Перед публикацией автоматически проверяются актуальные каталоги [fcensor-data/FkCensorData](https://github.com/fcensor-data/FkCensorData) и [S4YN3X/FkCensorData](https://github.com/S4YN3X/FkCensorData).
 
-Дополнительно учитывается проверенный список аудио из [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData), [artikl95-source/FckCensorData](https://github.com/artikl95-source/FckCensorData), [d1343243423234/FckCensorData](https://github.com/d1343243423234/FckCensorData), [kotzillac/FckCensorData](https://github.com/kotzillac/FckCensorData). Это выбранные рабочие записи из этих баз, а не автоматическое включение всего их содержимого. Список хранится в [tools/extra_catalog.json](tools/extra_catalog.json).
+Дополнительно учитывается проверенный список аудио из [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData). Список хранится в [tools/extra_catalog.json](tools/extra_catalog.json).
 
-Сравнение выполняется по ID оригинального трека в Яндекс Музыке. Если для этого ID уже есть запись в перечисленных источниках, она не публикуется повторно в нашей ветке `community`. Это позволяет не создавать дубли и не хранить повторно чужое аудио: здесь публикуются только дополнительные замены, одобренные владельцем сервиса.
+Сравнение выполняется по ID оригинального трека в Яндекс Музыке. Если для этого ID уже есть запись в перечисленных источниках, она не публикуется повторно в нашей ветке `community`. Здесь публикуются дополнительные замены, одобренные владельцем сервиса.
+
+По решению владельца ранее проверенные записи разово перенесены из [artikl95-source/FckCensorData](https://github.com/artikl95-source/FckCensorData), [d1343243423234/FckCensorData](https://github.com/d1343243423234/FckCensorData), [kotzillac/FckCensorData](https://github.com/kotzillac/FckCensorData). Эти исходные репозитории больше не участвуют в сверке и не используются для загрузки: аудио и обложки хранятся в нашей базе. Происхождение каждой записи сохранено в `manifest.json`.
 
 Основные каталоги перепроверяются при сборке базы на VPS (обычно каждые пять минут и после одобрения новой версии). Если проверка не удалась, публикация останавливается до успешной повторной попытки. GitHub Actions дополнительно проверяет базу после отправки изменений и ежедневно.
 
@@ -14,6 +16,16 @@
 
 <table width="100%">
 <tbody>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/51039987.jpg" alt="Я сошёл с ума"></td>
+<td width="410"><a href="https://music.yandex.ru/track/51039987">Я сошёл с ума</a></td>
+<td width="340">1.Kla$</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/51040068.jpg" alt="Я хочу"></td>
+<td width="410"><a href="https://music.yandex.ru/track/51040068">Я хочу</a></td>
+<td width="340">1.Kla$, CZAR</td>
+</tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/62804782.jpg" alt="Не жаль"></td>
 <td width="410"><a href="https://music.yandex.ru/track/62804782">Не жаль</a></td>
@@ -33,6 +45,11 @@
 <td width="84"><img width="64" height="64" src="covers/126519784.jpg" alt="FEDERAL"></td>
 <td width="410"><a href="https://music.yandex.ru/track/126519784">FEDERAL</a></td>
 <td width="340">Baby Melo</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/121004904.jpg" alt="Новогодняя"></td>
+<td width="410"><a href="https://music.yandex.ru/track/121004904">Новогодняя</a></td>
+<td width="340">BOOKER</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/35681865.jpg" alt="R N SI&#x27;KR XW"></td>
@@ -65,6 +82,36 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/107367770.jpg" alt="Смокиш"></td>
+<td width="410"><a href="https://music.yandex.ru/track/107367770">Смокиш</a></td>
+<td width="340">Lida, Слава КПСС</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/25785332.jpg" alt="Дисконнект"></td>
+<td width="410"><a href="https://music.yandex.ru/track/25785332">Дисконнект</a></td>
+<td width="340">Loc-Dog</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/25785339.jpg" alt="Подгрузило"></td>
+<td width="410"><a href="https://music.yandex.ru/track/25785339">Подгрузило</a></td>
+<td width="340">Loc-Dog</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/25785337.jpg" alt="Присел и пиздец"></td>
+<td width="410"><a href="https://music.yandex.ru/track/25785337">Присел и пиздец</a></td>
+<td width="340">Loc-Dog</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/94960284.jpg" alt="Есть че вспомнить"></td>
+<td width="410"><a href="https://music.yandex.ru/track/94960284">Есть че вспомнить</a></td>
+<td width="340">Loc-Dog, GUF</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/72521790.jpg" alt="Любит небо"></td>
+<td width="410"><a href="https://music.yandex.ru/track/72521790">Любит небо</a></td>
+<td width="340">Loc-Dog, KOALA</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/110023308.jpg" alt="Hakuna Matata"></td>
 <td width="410"><a href="https://music.yandex.ru/track/110023308">Hakuna Matata</a></td>
 <td width="340">MAYOT</td>
@@ -73,6 +120,16 @@
 <td width="84"><img width="64" height="64" src="covers/103681261.jpg" alt="Криптоминетчица"></td>
 <td width="410"><a href="https://music.yandex.ru/track/103681261">Криптоминетчица</a></td>
 <td width="340">Metox, Паша Техник</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/146150936.jpg" alt="АНТИСВЕТЛАНА"></td>
+<td width="410"><a href="https://music.yandex.ru/track/146150936">АНТИСВЕТЛАНА</a></td>
+<td width="340">NEXTIME</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/144998587.jpg" alt="СВЕТЛАНА!"></td>
+<td width="410"><a href="https://music.yandex.ru/track/144998587">СВЕТЛАНА!</a></td>
+<td width="340">NEXTIME</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/153145715.jpg" alt="A A A"></td>
@@ -140,9 +197,24 @@
 <td width="340">ЗоХа</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/118851341.jpg" alt="До предела"></td>
+<td width="410"><a href="https://music.yandex.ru/track/118851341">До предела</a></td>
+<td width="340">лучнадежды</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/119845239.jpg" alt="Вкопанные"></td>
 <td width="410"><a href="https://music.yandex.ru/track/119845239">Вкопанные</a></td>
 <td width="340">Молодой калуга, 163ONMYNECK</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/145242788.jpg" alt="ALASKA PUFFER 2"></td>
+<td width="410"><a href="https://music.yandex.ru/track/145242788">ALASKA PUFFER 2</a></td>
+<td width="340">паранойя</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/132521805.jpg" alt="домокун &lt;3"></td>
+<td width="410"><a href="https://music.yandex.ru/track/132521805">домокун &lt;3</a></td>
+<td width="340">паранойя</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/59286589.jpg" alt="Санта Клаус"></td>
@@ -178,6 +250,11 @@
 <td width="84"><img width="64" height="64" src="covers/108233540.jpg" alt="Красиво"></td>
 <td width="410"><a href="https://music.yandex.ru/track/108233540">Красиво</a></td>
 <td width="340">Шайни</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/111948550.jpg" alt="Кики"></td>
+<td width="410"><a href="https://music.yandex.ru/track/111948550">Кики</a></td>
+<td width="340">Экспайн</td>
 </tr>
 </tbody>
 </table>

@@ -23,6 +23,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796341224.7956367
   },
+  "107367770": {
+    "title": "Смокиш",
+    "artist": "Lida, Слава КПСС",
+    "sha256": "daa7f906e79e1c39f93c77d0010bd81ae2c5b879bed9b7e3b2bc7e95ce1afeaa",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/107367770",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1541564
+  },
   "108233540": {
     "title": "Красиво",
     "artist": "Шайни",
@@ -55,6 +63,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796346278.2894285
   },
+  "111948550": {
+    "title": "Кики",
+    "artist": "Экспайн",
+    "sha256": "708a11b607b27baa2754bf9e8aa43492ae13c36baa272abe627a1ffadca03a5b",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/111948550",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1550167
+  },
   "117757693": {
     "title": "падали звезды",
     "artist": "wzxlive",
@@ -71,6 +87,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796162023.0166547
   },
+  "118851341": {
+    "title": "До предела",
+    "artist": "лучнадежды",
+    "sha256": "94ad2ef753953a941a70168cdcbaef9211daa9b2fc9a12e6e55b2a2ff4ea7569",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/118851341",
+    "provider": "catalog",
+    "approvedAt": 1796347603.154973
+  },
   "119845239": {
     "title": "Вкопанные",
     "artist": "Молодой калуга, 163ONMYNECK",
@@ -78,6 +102,14 @@
     "source": "https://soundcloud.com/163onme/molodoy-kaluga-163onmyneck-vkopannye",
     "provider": "soundcloud",
     "approvedAt": 1796161776.6340728
+  },
+  "121004904": {
+    "title": "Новогодняя",
+    "artist": "BOOKER",
+    "sha256": "58339fe5e09bfa88609fc0e63697130d36395f881e5dd6aebf44aeb402861023",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/121004904",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1550343
   },
   "125217761": {
     "title": "Вспоминай хотя бы обо мне",
@@ -103,6 +135,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796161928.2572432
   },
+  "132521805": {
+    "title": "домокун <3",
+    "artist": "паранойя",
+    "sha256": "1ecad09846fd14558426ebf29211a0eb4842ed56ffa60a457f1fd8ac1b0ea2f7",
+    "source": "https://raw.githubusercontent.com/d1343243423234/FckCensorData/refs/heads/main/tracks/132521805",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1550794
+  },
   "140348833": {
     "title": "yvessaintlaurent",
     "artist": "cruise lirro",
@@ -110,6 +150,30 @@
     "source": "https://soundcloud.com/carolin3reprise/yvessaintlaurent",
     "provider": "soundcloud",
     "approvedAt": 1796333956.7616038
+  },
+  "144998587": {
+    "title": "СВЕТЛАНА!",
+    "artist": "NEXTIME",
+    "sha256": "c13b305a2e3b74e0ec01855c930df7ca79336903ca5e84103cb787586dbd738b",
+    "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/144998587",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1550937
+  },
+  "145242788": {
+    "title": "ALASKA PUFFER 2",
+    "artist": "паранойя",
+    "sha256": "77c4738d8f559686316575f929530616cd6a7c4c58d13140521fa01e098f91c7",
+    "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/145242788",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1551228
+  },
+  "146150936": {
+    "title": "АНТИСВЕТЛАНА",
+    "artist": "NEXTIME",
+    "sha256": "977a319f4f02306a9e48cb31709fdc62ae418d971c43ad92c1f1ec218baa0d2d",
+    "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/146150936",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1551085
   },
   "150624563": {
     "title": "EUROMOLLY",
@@ -126,6 +190,30 @@
     "source": "https://soundcloud.com/rocketskywalker/04-a-a-a-feat-lildrughill",
     "provider": "soundcloud",
     "approvedAt": 1796333960.2685027
+  },
+  "25785332": {
+    "title": "Дисконнект",
+    "artist": "Loc-Dog",
+    "sha256": "5acee740c287e205b1e61067234a8aceab2476d059c9933a564e165ca8569047",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785332",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1550646
+  },
+  "25785337": {
+    "title": "Присел и пиздец",
+    "artist": "Loc-Dog",
+    "sha256": "d0b822e936ffd339e95d394525a46906dc5a0b33af4ce05ff68cbf56abd80a43",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785337",
+    "provider": "catalog",
+    "approvedAt": 1796347603.15505
+  },
+  "25785339": {
+    "title": "Подгрузило",
+    "artist": "Loc-Dog",
+    "sha256": "ff0dfd93d8d17ed9bb29cfb5967d49d8b1c91eaf5215bd8f77be0d75905fea29",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785339",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1549888
   },
   "35681865": {
     "title": "R N SI'KR XW",
@@ -166,6 +254,22 @@
     "source": "https://soundcloud.com/user-58116372/84d5ow56y4ab",
     "provider": "soundcloud",
     "approvedAt": 1796336002.4486475
+  },
+  "51039987": {
+    "title": "Я сошёл с ума",
+    "artist": "1.Kla$",
+    "sha256": "d42379bbb402aca18286619994eb020a3924613033da5ebd41cac54f701d1db7",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/51039987",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1549008
+  },
+  "51040068": {
+    "title": "Я хочу",
+    "artist": "1.Kla$, CZAR",
+    "sha256": "ca7b71792d9f89ebf7a58d301e2c412e92ee195224e551b76dd3a70974660b5d",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/51040068",
+    "provider": "catalog",
+    "approvedAt": 1796347603.154941
   },
   "52615958": {
     "title": "Передай",
@@ -247,6 +351,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796339858.9575412
   },
+  "72521790": {
+    "title": "Любит небо",
+    "artist": "Loc-Dog, KOALA",
+    "sha256": "e09146af087ddd0bf4c0ad1911a2984584ce0f1ea94907fb5f471c5ced4aa7c2",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/72521790",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1549568
+  },
   "82790080": {
     "title": "Трап-дом",
     "artist": "THRILL PILL, SODA LUV",
@@ -254,6 +366,14 @@
     "source": "https://soundcloud.com/user-828509974/thrill-pill-soda-luv",
     "provider": "soundcloud",
     "approvedAt": 1796161411.3466496
+  },
+  "94960284": {
+    "title": "Есть че вспомнить",
+    "artist": "Loc-Dog, GUF",
+    "sha256": "f958067b2bb6e6aae640621a12650c90442a1155a642072262f8413564fd2f07",
+    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/94960284",
+    "provider": "catalog",
+    "approvedAt": 1796347603.1549244
   },
   "97491070": {
     "title": "Временно",

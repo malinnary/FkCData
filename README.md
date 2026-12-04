@@ -72,6 +72,11 @@
 <td width="340">cruise lirro</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/101395063.jpg" alt="Я весь в себе"></td>
+<td width="410"><a href="https://music.yandex.ru/track/101395063">Я весь в себе</a></td>
+<td width="340">DONOR</td>
+</tr>
+<tr>
 <td width="84"></td>
 <td width="410"><a href="https://music.yandex.ru/track/150624563">EUROMOLLY</a></td>
 <td width="340">erikkaspi, elmora</td>

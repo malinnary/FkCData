@@ -8,6 +8,10 @@
           "title": "WARLORD",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/100087265.jpg"
         },
+        "101395063": {
+          "title": "Я весь в себе",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/101395063.jpg"
+        },
         "103681261": {
           "title": "Криптоминетчица",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/103681261.jpg"
@@ -224,6 +228,11 @@
               "id": 100087265,
               "durationMs": 120260,
               "v": "ced882c4c105324a"
+            },
+            {
+              "id": 101395063,
+              "durationMs": 105299,
+              "v": "5ddde9e88eb8554a"
             },
             {
               "id": 103681261,

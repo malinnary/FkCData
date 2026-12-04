@@ -116,6 +116,10 @@
           "title": "Лайфстайл",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/127580465.jpg"
         },
+        "127580466": {
+          "title": "Слайдил оппов",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/127580466.jpg"
+        },
         "132521805": {
           "title": "домокун <3",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/132521805.jpg"
@@ -399,6 +403,11 @@
               "id": 127580465,
               "durationMs": 170330,
               "v": "b1ab0a5e0fec12ce"
+            },
+            {
+              "id": 127580466,
+              "durationMs": 184990,
+              "v": "f97f23b6afc4f13c"
             },
             {
               "id": 132521805,

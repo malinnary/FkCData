@@ -247,6 +247,11 @@
 <td width="340">Блинк, SEEYASIDE</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/117074347.jpg" alt="Пока я живой"></td>
+<td width="410"><a href="https://music.yandex.ru/track/117074347">Пока я живой</a></td>
+<td width="340">Блинк, SEEYASIDE</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/127580462.jpg" alt="Неправильная"></td>
 <td width="410"><a href="https://music.yandex.ru/track/127580462">Неправильная</a></td>
 <td width="340">Блинк, Swozzy Boy</td>

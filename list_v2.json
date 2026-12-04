@@ -48,6 +48,10 @@
           "title": "Pressa",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074344.jpg"
         },
+        "117074347": {
+          "title": "Пока я живой",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074347.jpg"
+        },
         "117757693": {
           "title": "падали звезды",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117757693.jpg"
@@ -322,6 +326,11 @@
               "id": 117074344,
               "durationMs": 116610,
               "v": "88ab20ef5569ca66"
+            },
+            {
+              "id": 117074347,
+              "durationMs": 157512,
+              "v": "97f364f085bb2bd3"
             },
             {
               "id": 117757693,

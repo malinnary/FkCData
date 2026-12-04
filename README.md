@@ -207,6 +207,11 @@
 <td width="340">Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/127580464.jpg" alt="Взять это"></td>
+<td width="410"><a href="https://music.yandex.ru/track/127580464">Взять это</a></td>
+<td width="340">Блинк, YASMI</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/125217761.jpg" alt="Вспоминай хотя бы обо мне"></td>
 <td width="410"><a href="https://music.yandex.ru/track/125217761">Вспоминай хотя бы обо мне</a></td>
 <td width="340">Грызь</td>

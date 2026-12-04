@@ -91,6 +91,10 @@
           "title": "228",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/63607812.jpg"
         },
+        "68039319": {
+          "title": "Ван лав",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/68039319.jpg"
+        },
         "70597384": {
           "title": "Поезд",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597384.jpg"
@@ -217,6 +221,11 @@
               "id": 63607812,
               "durationMs": 220467,
               "v": "ee28d670a8c4b70e"
+            },
+            {
+              "id": 68039319,
+              "durationMs": 229411,
+              "v": "83267dc2b5699c38"
             },
             {
               "id": 70597384,

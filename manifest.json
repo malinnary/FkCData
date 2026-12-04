@@ -175,6 +175,14 @@
     "provider": "soundcloud",
     "approvedAt": 1796161464.4824917
   },
+  "68039319": {
+    "title": "Ван лав",
+    "artist": "FEDUK, Toobe, ЧикаЛика",
+    "sha256": "83267dc2b5699c3824f738ea22ba5dbe2b754df052b865bcd494f5b28b224d22",
+    "source": "https://ru.hitmoxx.cc/song/52550985",
+    "provider": "hitmoxx",
+    "approvedAt": 1796342571.075139
+  },
   "70597384": {
     "title": "Поезд",
     "artist": "Твёрдый Мики",

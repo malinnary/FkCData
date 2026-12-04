@@ -55,6 +55,11 @@
 <td width="340">erikkaspi, elmora</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/68039319.jpg" alt="Ван лав"></td>
+<td width="410"><a href="https://music.yandex.ru/track/68039319">Ван лав</a></td>
+<td width="340">FEDUK, Toobe, ЧикаЛика</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/55291011.jpg" alt="Хочешь быть сильным"></td>
 <td width="410"><a href="https://music.yandex.ru/track/55291011">Хочешь быть сильным</a></td>
 <td width="340">Kunteynir</td>

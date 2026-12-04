@@ -96,6 +96,10 @@
           "title": "АНТИСВЕТЛАНА",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/146150936.jpg"
         },
+        "148719437": {
+          "title": "Выруливаю",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/148719437.jpg"
+        },
         "150624563": {
           "title": "EUROMOLLY"
         },
@@ -318,6 +322,11 @@
               "id": 146150936,
               "durationMs": 98081,
               "v": "977a319f4f02306a"
+            },
+            {
+              "id": 148719437,
+              "durationMs": 161679,
+              "v": "88400a3bc2570c01"
             },
             {
               "id": 150624563,

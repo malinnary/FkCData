@@ -62,6 +62,11 @@
 <td width="340">CAPTOWN</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/148719437.jpg" alt="Выруливаю"></td>
+<td width="410"><a href="https://music.yandex.ru/track/148719437">Выруливаю</a></td>
+<td width="340">CAPTOWN</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/140348833.jpg" alt="yvessaintlaurent"></td>
 <td width="410"><a href="https://music.yandex.ru/track/140348833">yvessaintlaurent</a></td>
 <td width="340">cruise lirro</td>

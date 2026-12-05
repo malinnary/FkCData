@@ -97,11 +97,6 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/107367770.jpg" alt="Смокиш"></td>
-<td width="410"><a href="https://music.yandex.ru/track/107367770">Смокиш</a></td>
-<td width="340">Lida, Слава КПСС</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/25785332.jpg" alt="Дисконнект"></td>
 <td width="410"><a href="https://music.yandex.ru/track/25785332">Дисконнект</a></td>
 <td width="340">Loc-Dog</td>

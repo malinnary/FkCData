@@ -20,10 +20,6 @@
           "title": "Вандал",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107242499.jpg"
         },
-        "107367770": {
-          "title": "Смокиш",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107367770.jpg"
-        },
         "108233540": {
           "title": "Красиво",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
@@ -295,11 +291,6 @@
               "id": 107242499,
               "durationMs": 156114,
               "v": "e89dedbc5be88f4b"
-            },
-            {
-              "id": 107367770,
-              "durationMs": 173035,
-              "v": "daa7f906e79e1c39"
             },
             {
               "id": 108233540,

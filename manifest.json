@@ -31,14 +31,6 @@
     "provider": "soundcloud",
     "approvedAt": 1796341224.7956367
   },
-  "107367770": {
-    "title": "Смокиш",
-    "artist": "Lida, Слава КПСС",
-    "sha256": "daa7f906e79e1c39f93c77d0010bd81ae2c5b879bed9b7e3b2bc7e95ce1afeaa",
-    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/107367770",
-    "provider": "catalog",
-    "approvedAt": 1796347603.1541564
-  },
   "108233540": {
     "title": "Красиво",
     "artist": "Шайни",

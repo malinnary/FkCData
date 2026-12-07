@@ -4,6 +4,34 @@ import json
 import re
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.parse import urlparse
+
+OWN_PREFIX='https://raw.githubusercontent.com/malinnary/FkCData/'
+
+def ownership(data):
+    references=set();origins={}
+    for source in data.get('sources',[]):
+        for sid,track in source.get('tracks',{}).items():
+            origin=track.get('__fckCensor',{}).get('origin')
+            if isinstance(origin,str):origins.setdefault(str(sid),[]).append(origin)
+        for storage in source.get('tracksStorages',[]):
+            template=storage.get('urlTemplate','')
+            entries=[(str(e['id']),str(e['id'])) if isinstance(e,dict) else (str(e),str(e)) for e in storage.get('trackIds',[])]
+            entries.extend((str(sid),v.get('url','') if isinstance(v,dict) else str(v)) for sid,v in storage.get('tracks',{}).items())
+            for sid,raw in entries:
+                url=raw if '://' in raw else template.replace('%%',raw)
+                p=urlparse(url)
+                parts=p.path.strip('/').split('/')
+                if p.scheme=='https' and p.hostname=='raw.githubusercontent.com' and not p.username and parts[:2]==['malinnary','FkCData'] and parts[-2:]==['tracks',sid] and '..' not in parts:
+                    references.add(sid)
+    return references,origins
+
+class ExternalIds(set):
+    def __init__(self,*args):
+        super().__init__(*args);self.owned_references=set();self.origins={}
+    def include(self,data):
+        self.update(upstream_ids(data));refs,origins=ownership(data);self.owned_references.update(refs)
+        for sid,values in origins.items():self.origins.setdefault(sid,[]).extend(values)
 
 UPSTREAMS=(
  'https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/list_v2.json',
@@ -35,12 +63,12 @@ def upstream_ids(data):
 
 
 def fetch_upstreams():
-    result=extra_ids()
+    result=ExternalIds(extra_ids())
     for url in UPSTREAMS:
         with urlopen(Request(url,headers={'User-Agent':'FkCData-validator/1'}),timeout=45) as response:
             raw=response.read(16*1024**2+1)
         if len(raw)>16*1024**2:raise ValueError('Upstream exceeds limit')
-        result.update(upstream_ids(json.loads(raw)))
+        result.include(json.loads(raw))
     return result
 
 
@@ -54,7 +82,12 @@ def validate(root,external_ids):
     ids=[str(entry['id']) for entry in entries]
     if len(ids)!=len(set(ids)) or set(ids)!=set(manifest) or set(ids)!=set(source['tracks']):
         raise ValueError('Duplicate IDs or inconsistent catalog')
-    if set(ids)&set(external_ids):raise ValueError('Track already exists in upstream catalogs')
+    shared=set(ids)&set(external_ids)
+    retained=getattr(external_ids,'owned_references',set())
+    origins=getattr(external_ids,'origins',{})
+    conflicts={sid for sid in shared if sid not in retained and not (
+        manifest[sid].get('virtualId') and origins.get(sid) and all(origin==manifest[sid]['source'] for origin in origins[sid]))}
+    if conflicts:raise ValueError('Track already exists in upstream catalogs')
     files={p.name for p in (root/'tracks').iterdir() if p.name!='.gitkeep'}
     if files!=set(ids):raise ValueError('Missing or unlisted audio')
     if not source['tracksStorages'][0]['urlTemplate'].startswith('https://') or not source['tracksStorages'][0]['urlTemplate'].endswith('/tracks/%%'):

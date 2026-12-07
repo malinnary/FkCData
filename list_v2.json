@@ -41,7 +41,8 @@
             ]
           ],
           "__fckCensor": {
-            "replaceArtistsInAlbumVolumes": true
+            "replaceArtistsInAlbumVolumes": true,
+            "virtual": true
           },
           "trackCount": 7,
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049684.jpg"
@@ -94,7 +95,8 @@
             ]
           ],
           "__fckCensor": {
-            "replaceArtistsInAlbumVolumes": true
+            "replaceArtistsInAlbumVolumes": true,
+            "virtual": true
           },
           "trackCount": 10,
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038089.jpg"
@@ -141,7 +143,8 @@
             ]
           ],
           "__fckCensor": {
-            "replaceArtistsInAlbumVolumes": true
+            "replaceArtistsInAlbumVolumes": true,
+            "virtual": true
           },
           "trackCount": 8,
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045121.jpg"
@@ -415,7 +418,11 @@
             }
           ],
           "durationMs": 82834,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/parakhodik"
+          }
         },
         "700000638037990": {
           "title": "The Sopranos (feat. Кореш, Вандальский)",
@@ -427,7 +434,11 @@
             }
           ],
           "durationMs": 198452,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/the_sopranos"
+          }
         },
         "700000638038008": {
           "title": "Убить грязного L",
@@ -439,7 +450,11 @@
             }
           ],
           "durationMs": 132780,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/ubit_gryaznogo_l"
+          }
         },
         "700000638038014": {
           "title": "Могилам",
@@ -451,7 +466,11 @@
             }
           ],
           "durationMs": 98038,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/mogilam"
+          }
         },
         "700000638038032": {
           "title": "Потрачено (feat. Galafo)",
@@ -463,7 +482,11 @@
             }
           ],
           "durationMs": 229616,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/potracheno"
+          }
         },
         "700000638038050": {
           "title": "КатафалкА (feat. Олег Харитонов, Гексамалыш)",
@@ -475,7 +498,11 @@
             }
           ],
           "durationMs": 257489,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/katafalka"
+          }
         },
         "700000638038065": {
           "title": "0лик (feat. Гексамалыш, Galafo, Вандальский)",
@@ -487,7 +514,11 @@
             }
           ],
           "durationMs": 218671,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/0lyk"
+          }
         },
         "700000638038077": {
           "title": "Солнечно (feat. Вандальский)",
@@ -499,7 +530,11 @@
             }
           ],
           "durationMs": 129907,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/solnechno"
+          }
         },
         "700000638038086": {
           "title": "Смех без причины (feat. Светло)",
@@ -511,7 +546,11 @@
             }
           ],
           "durationMs": 143856,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/smekh_bez_prichiny"
+          }
         },
         "700000638038089": {
           "title": "Весна, мать, пришла (feat. Скудно)",
@@ -523,7 +562,11 @@
             }
           ],
           "durationMs": 172199,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/vesna_mat_prishla"
+          }
         },
         "700000638045040": {
           "title": "Курить и сдохнуть",
@@ -535,7 +578,11 @@
             }
           ],
           "durationMs": 149760,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/kurit_and_sdokhnut"
+          }
         },
         "700000638045055": {
           "title": "Приговор (feat. Хайтайм)",
@@ -547,7 +594,11 @@
             }
           ],
           "durationMs": 125153,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/prigovor"
+          }
         },
         "700000638045064": {
           "title": "Донки-конг (feat. Кореш)",
@@ -559,7 +610,11 @@
             }
           ],
           "durationMs": 152424,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/donki-kong"
+          }
         },
         "700000638045073": {
           "title": "Подземный функ (feat. Вротье Балвсех)",
@@ -571,7 +626,11 @@
             }
           ],
           "durationMs": 121443,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/podzemnyy_funk"
+          }
         },
         "700000638045091": {
           "title": "Старый образ",
@@ -583,7 +642,11 @@
             }
           ],
           "durationMs": 86178,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/staryy_obraz"
+          }
         },
         "700000638045097": {
           "title": "Я люблю тебя (feat. Гексмалыш)",
@@ -595,7 +658,11 @@
             }
           ],
           "durationMs": 147958,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/ya_lyublyu_tebya"
+          }
         },
         "700000638045112": {
           "title": "Канапля (feat. Кропаль)",
@@ -607,7 +674,11 @@
             }
           ],
           "durationMs": 139546,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/kanaplya"
+          }
         },
         "700000638045121": {
           "title": "Пих-Пох",
@@ -619,7 +690,11 @@
             }
           ],
           "durationMs": 100180,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/pikh-pokh"
+          }
         },
         "700000638049576": {
           "title": "Русское поле",
@@ -631,7 +706,11 @@
             }
           ],
           "durationMs": 137143,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/russkoye_pole"
+          }
         },
         "700000638049597": {
           "title": "Осадки",
@@ -643,7 +722,11 @@
             }
           ],
           "durationMs": 118230,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/osadki"
+          }
         },
         "700000638049618": {
           "title": "Социалочка",
@@ -655,7 +738,11 @@
             }
           ],
           "durationMs": 110315,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/sotsialochka"
+          }
         },
         "700000638049630": {
           "title": "Русская музыка для тренировок (feat. Мц Лучник)",
@@ -667,7 +754,11 @@
             }
           ],
           "durationMs": 197460,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/russkaya_muzyka_dlya_trenirovok"
+          }
         },
         "700000638049645": {
           "title": "Вичхаус лобня (feat. Мц Лучник)",
@@ -679,7 +770,11 @@
             }
           ],
           "durationMs": 185391,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/vichkhaus_lobnya"
+          }
         },
         "700000638049669": {
           "title": "Burlit (feat. White Spruce)",
@@ -691,7 +786,11 @@
             }
           ],
           "durationMs": 255164,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/burlit"
+          }
         },
         "700000638049684": {
           "title": "Red Window",
@@ -703,7 +802,11 @@
             }
           ],
           "durationMs": 173427,
-          "available": true
+          "available": true,
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/buter_brodskiy/red-window"
+          }
         },
         "70597369": {
           "title": "Прикинь",

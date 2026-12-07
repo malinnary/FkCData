@@ -144,6 +144,10 @@
           "title": "yvessaintlaurent",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/140348833.jpg"
         },
+        "141332023": {
+          "title": "Вий",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/141332023.jpg"
+        },
         "144998587": {
           "title": "СВЕТЛАНА!",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/144998587.jpg"
@@ -454,6 +458,11 @@
               "id": 140348833,
               "durationMs": 125642,
               "v": "dab0a17610a208a9"
+            },
+            {
+              "id": 141332023,
+              "durationMs": 193507,
+              "v": "e65e0e5e51b37f2e"
             },
             {
               "id": 144998587,

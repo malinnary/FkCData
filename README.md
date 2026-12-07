@@ -202,6 +202,11 @@
 <td width="340">YUNGWAY</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/141332023.jpg" alt="Вий"></td>
+<td width="410"><a href="https://music.yandex.ru/track/141332023">Вий</a></td>
+<td width="340">Билли Ногами</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/117074344.jpg" alt="Pressa"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117074344">Pressa</a></td>
 <td width="340">Блинк</td>

@@ -156,6 +156,10 @@
           "title": "АНТИСВЕТЛАНА",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/146150936.jpg"
         },
+        "148593443": {
+          "title": "В городе",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/148593443.jpg"
+        },
         "148719437": {
           "title": "Выруливаю",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/148719437.jpg"
@@ -461,6 +465,11 @@
               "id": 146150936,
               "durationMs": 98081,
               "v": "977a319f4f02306a"
+            },
+            {
+              "id": 148593443,
+              "durationMs": 147046,
+              "v": "8d39a1e35f9525b8"
             },
             {
               "id": 148719437,

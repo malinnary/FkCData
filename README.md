@@ -77,6 +77,11 @@
 <td width="340">DONOR</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/148593443.jpg" alt="В городе"></td>
+<td width="410"><a href="https://music.yandex.ru/track/148593443">В городе</a></td>
+<td width="340">ekho017</td>
+</tr>
+<tr>
 <td width="84"></td>
 <td width="410"><a href="https://music.yandex.ru/track/150624563">EUROMOLLY</a></td>
 <td width="340">erikkaspi, elmora</td>

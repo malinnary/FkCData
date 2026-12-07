@@ -1,8 +1,170 @@
 {
   "sources": [
     {
-      "albums": {},
-      "artistsInsertions": {},
+      "albums": {
+        "2056187525": {
+          "title": "Русское поле",
+          "year": 2016,
+          "releaseDate": "2016-01-24T00:00:00Z",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "type": "album",
+          "genre": "rusrap",
+          "available": true,
+          "volumes": [
+            [
+              {
+                "id": "700000638049684"
+              },
+              {
+                "id": "700000638049669"
+              },
+              {
+                "id": "700000638049645"
+              },
+              {
+                "id": "700000638049630"
+              },
+              {
+                "id": "700000638049618"
+              },
+              {
+                "id": "700000638049597"
+              },
+              {
+                "id": "700000638049576"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "replaceArtistsInAlbumVolumes": true
+          },
+          "trackCount": 7,
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049684.jpg"
+        },
+        "2056173509": {
+          "title": "КатафалкА",
+          "year": 2014,
+          "releaseDate": "2014-05-01T00:00:00Z",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "type": "album",
+          "genre": "rusrap",
+          "available": true,
+          "volumes": [
+            [
+              {
+                "id": "700000638038089"
+              },
+              {
+                "id": "700000638038086"
+              },
+              {
+                "id": "700000638038077"
+              },
+              {
+                "id": "700000638038065"
+              },
+              {
+                "id": "700000638038050"
+              },
+              {
+                "id": "700000638038032"
+              },
+              {
+                "id": "700000638038014"
+              },
+              {
+                "id": "700000638038008"
+              },
+              {
+                "id": "700000638037990"
+              },
+              {
+                "id": "700000638037969"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "replaceArtistsInAlbumVolumes": true
+          },
+          "trackCount": 10,
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038089.jpg"
+        },
+        "2056182044": {
+          "title": "Пих-Пох",
+          "year": 2013,
+          "releaseDate": "2013-04-22T00:00:00Z",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "type": "album",
+          "genre": "rusrap",
+          "available": true,
+          "volumes": [
+            [
+              {
+                "id": "700000638045121"
+              },
+              {
+                "id": "700000638045112"
+              },
+              {
+                "id": "700000638045097"
+              },
+              {
+                "id": "700000638045091"
+              },
+              {
+                "id": "700000638045073"
+              },
+              {
+                "id": "700000638045064"
+              },
+              {
+                "id": "700000638045055"
+              },
+              {
+                "id": "700000638045040"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "replaceArtistsInAlbumVolumes": true
+          },
+          "trackCount": 8,
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045121.jpg"
+        }
+      },
+      "artistsInsertions": {
+        "25776319": {
+          "albums": [
+            {
+              "releaseId": "2056187525",
+              "index": 0
+            },
+            {
+              "releaseId": "2056173509",
+              "index": 1
+            },
+            {
+              "releaseId": "2056182044",
+              "index": 2
+            }
+          ]
+        }
+      },
       "tracks": {
         "100087265": {
           "title": "WARLORD",
@@ -242,6 +404,306 @@
         "68039319": {
           "title": "Ван лав",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/68039319.jpg"
+        },
+        "700000638037969": {
+          "title": "Параходик (bonus track)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638037969.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 82834,
+          "available": true
+        },
+        "700000638037990": {
+          "title": "The Sopranos (feat. Кореш, Вандальский)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638037990.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 198452,
+          "available": true
+        },
+        "700000638038008": {
+          "title": "Убить грязного L",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038008.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 132780,
+          "available": true
+        },
+        "700000638038014": {
+          "title": "Могилам",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038014.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 98038,
+          "available": true
+        },
+        "700000638038032": {
+          "title": "Потрачено (feat. Galafo)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038032.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 229616,
+          "available": true
+        },
+        "700000638038050": {
+          "title": "КатафалкА (feat. Олег Харитонов, Гексамалыш)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038050.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 257489,
+          "available": true
+        },
+        "700000638038065": {
+          "title": "0лик (feat. Гексамалыш, Galafo, Вандальский)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038065.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 218671,
+          "available": true
+        },
+        "700000638038077": {
+          "title": "Солнечно (feat. Вандальский)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038077.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 129907,
+          "available": true
+        },
+        "700000638038086": {
+          "title": "Смех без причины (feat. Светло)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038086.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 143856,
+          "available": true
+        },
+        "700000638038089": {
+          "title": "Весна, мать, пришла (feat. Скудно)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638038089.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 172199,
+          "available": true
+        },
+        "700000638045040": {
+          "title": "Курить и сдохнуть",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045040.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 149760,
+          "available": true
+        },
+        "700000638045055": {
+          "title": "Приговор (feat. Хайтайм)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045055.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 125153,
+          "available": true
+        },
+        "700000638045064": {
+          "title": "Донки-конг (feat. Кореш)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045064.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 152424,
+          "available": true
+        },
+        "700000638045073": {
+          "title": "Подземный функ (feat. Вротье Балвсех)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045073.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 121443,
+          "available": true
+        },
+        "700000638045091": {
+          "title": "Старый образ",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045091.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 86178,
+          "available": true
+        },
+        "700000638045097": {
+          "title": "Я люблю тебя (feat. Гексмалыш)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045097.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 147958,
+          "available": true
+        },
+        "700000638045112": {
+          "title": "Канапля (feat. Кропаль)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045112.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 139546,
+          "available": true
+        },
+        "700000638045121": {
+          "title": "Пих-Пох",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045121.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 100180,
+          "available": true
+        },
+        "700000638049576": {
+          "title": "Русское поле",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049576.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 137143,
+          "available": true
+        },
+        "700000638049597": {
+          "title": "Осадки",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049597.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 118230,
+          "available": true
+        },
+        "700000638049618": {
+          "title": "Социалочка",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049618.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 110315,
+          "available": true
+        },
+        "700000638049630": {
+          "title": "Русская музыка для тренировок (feat. Мц Лучник)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049630.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 197460,
+          "available": true
+        },
+        "700000638049645": {
+          "title": "Вичхаус лобня (feat. Мц Лучник)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049645.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 185391,
+          "available": true
+        },
+        "700000638049669": {
+          "title": "Burlit (feat. White Spruce)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049669.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 255164,
+          "available": true
+        },
+        "700000638049684": {
+          "title": "Red Window",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638049684.jpg",
+          "artists": [
+            {
+              "id": "25776319",
+              "name": "Бутер Бродский"
+            }
+          ],
+          "durationMs": 173427,
+          "available": true
         },
         "70597369": {
           "title": "Прикинь",
@@ -585,6 +1047,131 @@
               "v": "83267dc2b5699c38"
             },
             {
+              "id": 700000638037969,
+              "durationMs": 82834,
+              "v": "3f0f2c0a062995eb"
+            },
+            {
+              "id": 700000638037990,
+              "durationMs": 198452,
+              "v": "1d47502fbdf5e26e"
+            },
+            {
+              "id": 700000638038008,
+              "durationMs": 132780,
+              "v": "1ef12daa997063d9"
+            },
+            {
+              "id": 700000638038014,
+              "durationMs": 98038,
+              "v": "cf2ae527b99de84d"
+            },
+            {
+              "id": 700000638038032,
+              "durationMs": 229616,
+              "v": "cdeb6d2c6a9f9a9e"
+            },
+            {
+              "id": 700000638038050,
+              "durationMs": 257489,
+              "v": "d5cce5cab1713cc1"
+            },
+            {
+              "id": 700000638038065,
+              "durationMs": 218671,
+              "v": "a9753bc35a2e7e78"
+            },
+            {
+              "id": 700000638038077,
+              "durationMs": 129907,
+              "v": "ca39c5eeb707553b"
+            },
+            {
+              "id": 700000638038086,
+              "durationMs": 143856,
+              "v": "98eadc721a228066"
+            },
+            {
+              "id": 700000638038089,
+              "durationMs": 172199,
+              "v": "76ea94fe5cf12dba"
+            },
+            {
+              "id": 700000638045040,
+              "durationMs": 149760,
+              "v": "47571bd535eda226"
+            },
+            {
+              "id": 700000638045055,
+              "durationMs": 125153,
+              "v": "87d0541f7ab2c541"
+            },
+            {
+              "id": 700000638045064,
+              "durationMs": 152424,
+              "v": "744aec6c17330fbd"
+            },
+            {
+              "id": 700000638045073,
+              "durationMs": 121443,
+              "v": "c175b6c98338d1ed"
+            },
+            {
+              "id": 700000638045091,
+              "durationMs": 86178,
+              "v": "7d1d05532861c1a6"
+            },
+            {
+              "id": 700000638045097,
+              "durationMs": 147958,
+              "v": "e039bfe89e702829"
+            },
+            {
+              "id": 700000638045112,
+              "durationMs": 139546,
+              "v": "2784a9b804f4ebc6"
+            },
+            {
+              "id": 700000638045121,
+              "durationMs": 100180,
+              "v": "4f68262ea30799cb"
+            },
+            {
+              "id": 700000638049576,
+              "durationMs": 137143,
+              "v": "adacd0da38bc6f0a"
+            },
+            {
+              "id": 700000638049597,
+              "durationMs": 118230,
+              "v": "f57986bcdc57dc44"
+            },
+            {
+              "id": 700000638049618,
+              "durationMs": 110315,
+              "v": "eeca1bbd88827e2e"
+            },
+            {
+              "id": 700000638049630,
+              "durationMs": 197460,
+              "v": "2fcf3472789329a0"
+            },
+            {
+              "id": 700000638049645,
+              "durationMs": 185391,
+              "v": "3dcbf020a9dd48f2"
+            },
+            {
+              "id": 700000638049669,
+              "durationMs": 255164,
+              "v": "5c3ac278d3437ad6"
+            },
+            {
+              "id": 700000638049684,
+              "durationMs": 173427,
+              "v": "b9d8f27fde634f19"
+            },
+            {
               "id": 70597369,
               "durationMs": 196631,
               "v": "beef9f98f285e209"
@@ -631,7 +1218,41 @@
             }
           ]
         }
-      ]
+      ],
+      "artists": {
+        "25776319": {
+          "name": "Бутер Бродский",
+          "__fckCensor": {
+            "popular": [
+              "700000638049684",
+              "700000638049669",
+              "700000638049645",
+              "700000638049630",
+              "700000638049618",
+              "700000638049597",
+              "700000638049576",
+              "700000638038089",
+              "700000638038086",
+              "700000638038077",
+              "700000638038065",
+              "700000638038050",
+              "700000638038032",
+              "700000638038014",
+              "700000638038008",
+              "700000638037990",
+              "700000638037969",
+              "700000638045121",
+              "700000638045112",
+              "700000638045097",
+              "700000638045091",
+              "700000638045073",
+              "700000638045064",
+              "700000638045055",
+              "700000638045040"
+            ]
+          }
+        }
+      }
     }
   ]
 }

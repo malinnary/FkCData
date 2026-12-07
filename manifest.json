@@ -479,6 +479,256 @@
     "provider": "hitmoxx",
     "approvedAt": 1796342571.075139
   },
+  "700000638037969": {
+    "title": "Параходик (bonus track)",
+    "artist": "Бутер Бродский",
+    "sha256": "3f0f2c0a062995eb150d3b75a04a0b1e65ed54cbcdf0ebcc74d20842dc9606f9",
+    "source": "https://soundcloud.com/buter_brodskiy/parakhodik",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2377129,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638037990": {
+    "title": "The Sopranos (feat. Кореш, Вандальский)",
+    "artist": "Бутер Бродский",
+    "sha256": "1d47502fbdf5e26e26145c5b9eed759f3f91779d787ef4c6f601c44d80972a33",
+    "source": "https://soundcloud.com/buter_brodskiy/the_sopranos",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2376914,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038008": {
+    "title": "Убить грязного L",
+    "artist": "Бутер Бродский",
+    "sha256": "1ef12daa997063d9dc96c5bc5d1bdffddf35ec7e99aed624ada9312a86f4501f",
+    "source": "https://soundcloud.com/buter_brodskiy/ubit_gryaznogo_l",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237672,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038014": {
+    "title": "Могилам",
+    "artist": "Бутер Бродский",
+    "sha256": "cf2ae527b99de84d8cafbb5c6874d40d8846e2c11b027559801792e84d1453c6",
+    "source": "https://soundcloud.com/buter_brodskiy/mogilam",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2376547,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038032": {
+    "title": "Потрачено (feat. Galafo)",
+    "artist": "Бутер Бродский",
+    "sha256": "cdeb6d2c6a9f9a9e2a07ec3755f6b1aa0df087b35c20a9812cf274ae4f1c584b",
+    "source": "https://soundcloud.com/buter_brodskiy/potracheno",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237636,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038050": {
+    "title": "КатафалкА (feat. Олег Харитонов, Гексамалыш)",
+    "artist": "Бутер Бродский",
+    "sha256": "d5cce5cab1713cc150901e6f5d1b088599237a120e535a296e7411d5a2f5ada0",
+    "source": "https://soundcloud.com/buter_brodskiy/katafalka",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2375998,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038065": {
+    "title": "0лик (feat. Гексамалыш, Galafo, Вандальский)",
+    "artist": "Бутер Бродский",
+    "sha256": "a9753bc35a2e7e784fe8baf73e7228f0fd15cb213925c5602c6b1c55ef667e97",
+    "source": "https://soundcloud.com/buter_brodskiy/0lyk",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2375674,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038077": {
+    "title": "Солнечно (feat. Вандальский)",
+    "artist": "Бутер Бродский",
+    "sha256": "ca39c5eeb707553b579aa8f6e2989fe08118d183e15964c738aaeb33c38359cc",
+    "source": "https://soundcloud.com/buter_brodskiy/solnechno",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2375429,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038086": {
+    "title": "Смех без причины (feat. Светло)",
+    "artist": "Бутер Бродский",
+    "sha256": "98eadc721a22806643b2f8af551abebeab3fcdea4684949eed712c7587cb1c5a",
+    "source": "https://soundcloud.com/buter_brodskiy/smekh_bez_prichiny",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237521,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638038089": {
+    "title": "Весна, мать, пришла (feat. Скудно)",
+    "artist": "Бутер Бродский",
+    "sha256": "76ea94fe5cf12dbad4b41b52ab23f97ea4d7431033193f89361966232e924009",
+    "source": "https://soundcloud.com/buter_brodskiy/vesna_mat_prishla",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237503,
+    "virtualId": true,
+    "albumId": "2056173509"
+  },
+  "700000638045040": {
+    "title": "Курить и сдохнуть",
+    "artist": "Бутер Бродский",
+    "sha256": "47571bd535eda2260d6fce22ca7adb27f771f6ce583106593b70207a8733f380",
+    "source": "https://soundcloud.com/buter_brodskiy/kurit_and_sdokhnut",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2378643,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045055": {
+    "title": "Приговор (feat. Хайтайм)",
+    "artist": "Бутер Бродский",
+    "sha256": "87d0541f7ab2c5417c75f9c95590dfed365afee2ed9c494fdb578e991686638a",
+    "source": "https://soundcloud.com/buter_brodskiy/prigovor",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237848,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045064": {
+    "title": "Донки-конг (feat. Кореш)",
+    "artist": "Бутер Бродский",
+    "sha256": "744aec6c17330fbdfc0b32263987da12770ade06cca80abecd68782284a57978",
+    "source": "https://soundcloud.com/buter_brodskiy/donki-kong",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2378314,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045073": {
+    "title": "Подземный функ (feat. Вротье Балвсех)",
+    "artist": "Бутер Бродский",
+    "sha256": "c175b6c98338d1ed4336fa6e4d05d8888019d7719baceb74032607cd36b28307",
+    "source": "https://soundcloud.com/buter_brodskiy/podzemnyy_funk",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2378144,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045091": {
+    "title": "Старый образ",
+    "artist": "Бутер Бродский",
+    "sha256": "7d1d05532861c1a6d90d6aa1d1bae3f8095487a773d2a0cf74c4c5837c4ae716",
+    "source": "https://soundcloud.com/buter_brodskiy/staryy_obraz",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237798,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045097": {
+    "title": "Я люблю тебя (feat. Гексмалыш)",
+    "artist": "Бутер Бродский",
+    "sha256": "e039bfe89e702829384580526c1b3015185b65b19b05ef8ece8e6a5f82ac5404",
+    "source": "https://soundcloud.com/buter_brodskiy/ya_lyublyu_tebya",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2377818,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045112": {
+    "title": "Канапля (feat. Кропаль)",
+    "artist": "Бутер Бродский",
+    "sha256": "2784a9b804f4ebc6aee0b682ed06876112086e90cc32a5fbc92dea712ebd395d",
+    "source": "https://soundcloud.com/buter_brodskiy/kanaplya",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237765,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638045121": {
+    "title": "Пих-Пох",
+    "artist": "Бутер Бродский",
+    "sha256": "4f68262ea30799cb12f4b3da98b90a8517bf4bea2b5ecdf00af260e1072490bd",
+    "source": "https://soundcloud.com/buter_brodskiy/pikh-pokh",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2377472,
+    "virtualId": true,
+    "albumId": "2056182044"
+  },
+  "700000638049576": {
+    "title": "Русское поле",
+    "artist": "Бутер Бродский",
+    "sha256": "adacd0da38bc6f0a1aaf0c9926c4d1f2d27d3a17775b89b46c24c7d9d5f0e279",
+    "source": "https://soundcloud.com/buter_brodskiy/russkoye_pole",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.237486,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049597": {
+    "title": "Осадки",
+    "artist": "Бутер Бродский",
+    "sha256": "f57986bcdc57dc44e620387d09957915a5073b2760564f6121e6a10776428749",
+    "source": "https://soundcloud.com/buter_brodskiy/osadki",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2374687,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049618": {
+    "title": "Социалочка",
+    "artist": "Бутер Бродский",
+    "sha256": "eeca1bbd88827e2e916763722f5d2f50f3c0a5969fa6383b76dc0b778d6af519",
+    "source": "https://soundcloud.com/buter_brodskiy/sotsialochka",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2374523,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049630": {
+    "title": "Русская музыка для тренировок (feat. Мц Лучник)",
+    "artist": "Бутер Бродский",
+    "sha256": "2fcf3472789329a0b9f6a69d3a9ca851e250d272591bb04f9ce36185731b007e",
+    "source": "https://soundcloud.com/buter_brodskiy/russkaya_muzyka_dlya_trenirovok",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2374341,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049645": {
+    "title": "Вичхаус лобня (feat. Мц Лучник)",
+    "artist": "Бутер Бродский",
+    "sha256": "3dcbf020a9dd48f2b85b184d6207bf0e01f7c6b1e3d3d7f4df596f8f19cc5a27",
+    "source": "https://soundcloud.com/buter_brodskiy/vichkhaus_lobnya",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2374158,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049669": {
+    "title": "Burlit (feat. White Spruce)",
+    "artist": "Бутер Бродский",
+    "sha256": "5c3ac278d3437ad6f302e40d2cf6166b49edd2731782fa1bcd94b1c5549e7dcc",
+    "source": "https://soundcloud.com/buter_brodskiy/burlit",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2373939,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
+  "700000638049684": {
+    "title": "Red Window",
+    "artist": "Бутер Бродский",
+    "sha256": "b9d8f27fde634f195cc7b9543ad66f43f4834f45d3a1828c823e00f6c7a600e6",
+    "source": "https://soundcloud.com/buter_brodskiy/red-window",
+    "provider": "soundcloud",
+    "approvedAt": 1796618027.2368562,
+    "virtualId": true,
+    "albumId": "2056187525"
+  },
   "70597369": {
     "title": "Прикинь",
     "artist": "Твёрдый Мики",

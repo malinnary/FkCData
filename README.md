@@ -277,6 +277,131 @@
 <td width="340">Блинк, YASMI</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038065.jpg" alt="0лик (feat. Гексамалыш, Galafo, Вандальский)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/0lyk">0лик (feat. Гексамалыш, Galafo, Вандальский)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049669.jpg" alt="Burlit (feat. White Spruce)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/burlit">Burlit (feat. White Spruce)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049684.jpg" alt="Red Window"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/red-window">Red Window</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638037990.jpg" alt="The Sopranos (feat. Кореш, Вандальский)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/the_sopranos">The Sopranos (feat. Кореш, Вандальский)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038089.jpg" alt="Весна, мать, пришла (feat. Скудно)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/vesna_mat_prishla">Весна, мать, пришла (feat. Скудно)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049645.jpg" alt="Вичхаус лобня (feat. Мц Лучник)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/vichkhaus_lobnya">Вичхаус лобня (feat. Мц Лучник)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045064.jpg" alt="Донки-конг (feat. Кореш)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/donki-kong">Донки-конг (feat. Кореш)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045112.jpg" alt="Канапля (feat. Кропаль)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/kanaplya">Канапля (feat. Кропаль)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038050.jpg" alt="КатафалкА (feat. Олег Харитонов, Гексамалыш)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/katafalka">КатафалкА (feat. Олег Харитонов, Гексамалыш)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045040.jpg" alt="Курить и сдохнуть"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/kurit_and_sdokhnut">Курить и сдохнуть</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038014.jpg" alt="Могилам"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/mogilam">Могилам</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049597.jpg" alt="Осадки"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/osadki">Осадки</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638037969.jpg" alt="Параходик (bonus track)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/parakhodik">Параходик (bonus track)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045121.jpg" alt="Пих-Пох"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/pikh-pokh">Пих-Пох</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045073.jpg" alt="Подземный функ (feat. Вротье Балвсех)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/podzemnyy_funk">Подземный функ (feat. Вротье Балвсех)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038032.jpg" alt="Потрачено (feat. Galafo)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/potracheno">Потрачено (feat. Galafo)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045055.jpg" alt="Приговор (feat. Хайтайм)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/prigovor">Приговор (feat. Хайтайм)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049630.jpg" alt="Русская музыка для тренировок (feat. Мц Лучник)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/russkaya_muzyka_dlya_trenirovok">Русская музыка для тренировок (feat. Мц Лучник)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049576.jpg" alt="Русское поле"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/russkoye_pole">Русское поле</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038086.jpg" alt="Смех без причины (feat. Светло)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/smekh_bez_prichiny">Смех без причины (feat. Светло)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038077.jpg" alt="Солнечно (feat. Вандальский)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/solnechno">Солнечно (feat. Вандальский)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638049618.jpg" alt="Социалочка"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/sotsialochka">Социалочка</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045091.jpg" alt="Старый образ"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/staryy_obraz">Старый образ</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638038008.jpg" alt="Убить грязного L"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/ubit_gryaznogo_l">Убить грязного L</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/700000638045097.jpg" alt="Я люблю тебя (feat. Гексмалыш)"></td>
+<td width="410"><a href="https://soundcloud.com/buter_brodskiy/ya_lyublyu_tebya">Я люблю тебя (feat. Гексмалыш)</a></td>
+<td width="340">Бутер Бродский</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/125217761.jpg" alt="Вспоминай хотя бы обо мне"></td>
 <td width="410"><a href="https://music.yandex.ru/track/125217761">Вспоминай хотя бы обо мне</a></td>
 <td width="340">Грызь</td>
@@ -363,3 +488,11 @@
 </tr>
 </tbody>
 </table>
+
+## Восстановленные альбомы
+
+Каталог содержит виртуальные записи для модифицированного клиента. Их ID не являются исходными ID Яндекс Музыки.
+
+- Русское поле (2016) — 7 треков.
+- КатафалкА (2014) — 10 треков.
+- Пих-Пох (2013) — 8 треков.

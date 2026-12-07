@@ -71,6 +71,28 @@ def validate(root,external_ids):
         cover=source['tracks'][sid].get('coverUri')
         if cover and (not cover.startswith('https://') or not cover.endswith('/covers/'+sid+'.jpg') or not (root/'covers'/(sid+'.jpg')).is_file()):
             raise ValueError('Missing cover')
+    for aid,album in source.get('albums',{}).items():
+        order=[str(t['id']) for volume in album.get('volumes',[]) for t in volume]
+        if not order or len(order)!=len(set(order)) or not set(order)<=set(ids):
+            raise ValueError('Restored album has missing or duplicate audio')
+        for tid in order:
+            if manifest[tid].get('albumId')!=aid or not manifest[tid].get('virtualId'):
+                raise ValueError('Missing restored track provenance')
+        artists=album.get('artists',[])
+        if not artists or any(str(a['id']) not in source.get('artists',{}) for a in artists):
+            raise ValueError('Missing restored artist')
+        cover=album.get('coverUri','')
+        if not cover.startswith('https://') or not (root/'covers'/cover.rsplit('/',1)[-1]).is_file():
+            raise ValueError('Missing restored album cover')
+    for artist,insertions in source.get('artistsInsertions',{}).items():
+        if artist not in source.get('artists',{}):raise ValueError('Missing insertion artist')
+        for kind,items in insertions.items():
+            if kind not in ('albums','tracks'):raise ValueError('Invalid insertion kind')
+            if any(str(item['releaseId']) not in source.get(kind,{}) for item in items):
+                raise ValueError('Dangling restored insertion')
+    for artist in source.get('artists',{}).values():
+        if any(str(tid) not in source['tracks'] for tid in artist.get('__fckCensor',{}).get('popular',[])):
+            raise ValueError('Missing popular track')
     return len(ids)
 
 

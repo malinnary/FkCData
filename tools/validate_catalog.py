@@ -19,7 +19,9 @@ def ownership(data):
             entries=[(str(e['id']),str(e['id'])) if isinstance(e,dict) else (str(e),str(e)) for e in storage.get('trackIds',[])]
             entries.extend((str(sid),v.get('url','') if isinstance(v,dict) else str(v)) for sid,v in storage.get('tracks',{}).items())
             for sid,raw in entries:
+                raw=str(raw)
                 url=raw if '://' in raw else template.replace('%%',raw)
+                if url.startswith('raw.githubusercontent.com/'):url='https://'+url
                 p=urlparse(url)
                 parts=p.path.strip('/').split('/')
                 if p.scheme=='https' and p.hostname=='raw.githubusercontent.com' and not p.username and parts[:2]==['malinnary','FkCData'] and parts[-2:]==['tracks',sid] and '..' not in parts:

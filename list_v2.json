@@ -225,10 +225,6 @@
           "title": "До предела",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/118851341.jpg"
         },
-        "119845239": {
-          "title": "Вкопанные",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/119845239.jpg"
-        },
         "121004904": {
           "title": "Новогодняя",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/121004904.jpg"
@@ -375,10 +371,6 @@
         "59286589": {
           "title": "Санта Клаус",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/59286589.jpg"
-        },
-        "62804782": {
-          "title": "Не жаль",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/62804782.jpg"
         },
         "63607812": {
           "title": "228",
@@ -896,11 +888,6 @@
               "v": "94ad2ef753953a94"
             },
             {
-              "id": 119845239,
-              "durationMs": 109850,
-              "v": "36a7a9def31f1177"
-            },
-            {
               "id": 121004904,
               "durationMs": 148032,
               "v": "58339fe5e09bfa88"
@@ -1084,11 +1071,6 @@
               "id": 59286589,
               "durationMs": 121974,
               "v": "ea8ca49507f9de46"
-            },
-            {
-              "id": 62804782,
-              "durationMs": 225139,
-              "v": "681d347f2b4d2289"
             },
             {
               "id": 63607812,

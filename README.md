@@ -27,11 +27,6 @@
 <td width="340">1.Kla$, CZAR</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/62804782.jpg" alt="Не жаль"></td>
-<td width="410"><a href="https://music.yandex.ru/track/62804782">Не жаль</a></td>
-<td width="340">104, Miyagi, Скриптонит</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/63607812.jpg" alt="228"></td>
 <td width="410"><a href="https://music.yandex.ru/track/63607812">228</a></td>
 <td width="340">4К</td>
@@ -390,11 +385,6 @@
 <td width="84"><img width="64" height="64" src="covers/118851341.jpg" alt="До предела"></td>
 <td width="410"><a href="https://music.yandex.ru/track/118851341">До предела</a></td>
 <td width="340">лучнадежды</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/119845239.jpg" alt="Вкопанные"></td>
-<td width="410"><a href="https://music.yandex.ru/track/119845239">Вкопанные</a></td>
-<td width="340">Молодой калуга, 163ONMYNECK</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/145242788.jpg" alt="ALASKA PUFFER 2"></td>

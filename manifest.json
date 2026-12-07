@@ -111,14 +111,6 @@
     "provider": "catalog",
     "approvedAt": 1796347603.154973
   },
-  "119845239": {
-    "title": "Вкопанные",
-    "artist": "Молодой калуга, 163ONMYNECK",
-    "sha256": "36a7a9def31f1177f1e9b6aa98c492f3aeeea40d2ad9265d9c6b4365dca574dd",
-    "source": "https://soundcloud.com/163onme/molodoy-kaluga-163onmyneck-vkopannye",
-    "provider": "soundcloud",
-    "approvedAt": 1796161776.6340728
-  },
   "121004904": {
     "title": "Новогодняя",
     "artist": "BOOKER",
@@ -414,14 +406,6 @@
     "source": "https://soundcloud.com/hoods-94470421/santa-klaus",
     "provider": "soundcloud",
     "approvedAt": 1796161483.8594944
-  },
-  "62804782": {
-    "title": "Не жаль",
-    "artist": "104, Miyagi, Скриптонит",
-    "sha256": "681d347f2b4d2289f542b3fb32ef7c31872bf235d68f8e3114c2ddbf0f7d513b",
-    "source": "https://soundcloud.com/irinka-itrach/104-miyagi-1-mp3",
-    "provider": "soundcloud",
-    "approvedAt": 1796162179.238364
   },
   "63607812": {
     "title": "228",

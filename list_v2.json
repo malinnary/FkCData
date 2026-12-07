@@ -340,10 +340,6 @@
           "title": "Дисконнект",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/25785332.jpg"
         },
-        "35681865": {
-          "title": "R N SI'KR XW",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/35681865.jpg"
-        },
         "38680695": {
           "title": "Xanny",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/38680695.jpg"
@@ -1043,11 +1039,6 @@
               "id": 25785332,
               "durationMs": 200911,
               "v": "5acee740c287e205"
-            },
-            {
-              "id": 35681865,
-              "durationMs": 158008,
-              "v": "77c9642ca9155545"
             },
             {
               "id": 38680695,

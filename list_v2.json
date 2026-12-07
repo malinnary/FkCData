@@ -259,6 +259,10 @@
           "title": "Любит небо",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/72521790.jpg"
         },
+        "80082622": {
+          "title": "Лавэ",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/80082622.jpg"
+        },
         "82790080": {
           "title": "Трап-дом",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/82790080.jpg"
@@ -595,6 +599,11 @@
               "id": 72521790,
               "durationMs": 338756,
               "v": "e09146af087ddd0b"
+            },
+            {
+              "id": 80082622,
+              "durationMs": 175981,
+              "v": "c481167e80f1ff7f"
             },
             {
               "id": 82790080,

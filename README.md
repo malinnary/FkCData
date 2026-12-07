@@ -157,6 +157,11 @@
 <td width="340">SALUKI, 104</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/80082622.jpg" alt="Лавэ"></td>
+<td width="410"><a href="https://music.yandex.ru/track/80082622">Лавэ</a></td>
+<td width="340">SALUKI, 104, ANIKV, БИЛИК</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
 <td width="340">SEEYASIDE, Блинк</td>

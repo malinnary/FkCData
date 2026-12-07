@@ -511,6 +511,14 @@
     "provider": "catalog",
     "approvedAt": 1796347603.1549568
   },
+  "80082622": {
+    "title": "Лавэ",
+    "artist": "SALUKI, 104, ANIKV, БИЛИК",
+    "sha256": "c481167e80f1ff7f12caeb6510581993db7d21eaccdfac5bc7a89cecfeb54c4e",
+    "source": "https://soundcloud.com/dead-fozen/lave-feat-anikv-bilik-4",
+    "provider": "soundcloud",
+    "approvedAt": 1796613772.10004
+  },
   "82790080": {
     "title": "Трап-дом",
     "artist": "THRILL PILL, SODA LUV",

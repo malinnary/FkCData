@@ -107,16 +107,6 @@
 <td width="340">Loc-Dog</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/25785339.jpg" alt="Подгрузило"></td>
-<td width="410"><a href="https://music.yandex.ru/track/25785339">Подгрузило</a></td>
-<td width="340">Loc-Dog</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/25785337.jpg" alt="Присел и пиздец"></td>
-<td width="410"><a href="https://music.yandex.ru/track/25785337">Присел и пиздец</a></td>
-<td width="340">Loc-Dog</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/94960284.jpg" alt="Есть че вспомнить"></td>
 <td width="410"><a href="https://music.yandex.ru/track/94960284">Есть че вспомнить</a></td>
 <td width="340">Loc-Dog, GUF</td>
@@ -145,11 +135,6 @@
 <td width="84"><img width="64" height="64" src="covers/144998587.jpg" alt="СВЕТЛАНА!"></td>
 <td width="410"><a href="https://music.yandex.ru/track/144998587">СВЕТЛАНА!</a></td>
 <td width="340">NEXTIME</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/153145715.jpg" alt="A A A"></td>
-<td width="410"><a href="https://music.yandex.ru/track/153145715">A A A</a></td>
-<td width="340">ROCKET, LILDRUGHILL</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/149966057.jpg" alt="FULL TIME"></td>
@@ -187,19 +172,9 @@
 <td width="340">THRILL PILL, KRESTALL / Courier, FLESH</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/82790080.jpg" alt="Трап-дом"></td>
-<td width="410"><a href="https://music.yandex.ru/track/82790080">Трап-дом</a></td>
-<td width="340">THRILL PILL, SODA LUV</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/117757693.jpg" alt="падали звезды"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117757693">падали звезды</a></td>
 <td width="340">wzxlive</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/108681481.jpg" alt="Когда я курю"></td>
-<td width="410"><a href="https://music.yandex.ru/track/108681481">Когда я курю</a></td>
-<td width="340">YUNGWAY</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/141332023.jpg" alt="Вий"></td>

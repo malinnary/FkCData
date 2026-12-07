@@ -47,14 +47,6 @@
     "provider": "soundcloud",
     "approvedAt": 1796340971.122575
   },
-  "108681481": {
-    "title": "Когда я курю",
-    "artist": "YUNGWAY",
-    "sha256": "8c7da0105a4776c32153770d2659671151d17c361c20f19d1e9985a50a72ccb9",
-    "source": "https://soundcloud.com/yungwaytingchannel/kogda-ya-kuryu",
-    "provider": "soundcloud",
-    "approvedAt": 1796333958.605812
-  },
   "110023308": {
     "title": "Hakuna Matata",
     "artist": "MAYOT",
@@ -343,14 +335,6 @@
     "provider": "muzsky",
     "approvedAt": 1796210157.7481015
   },
-  "153145715": {
-    "title": "A A A",
-    "artist": "ROCKET, LILDRUGHILL",
-    "sha256": "250342e11fea9460c06560b2cb2ca0f9a8b5084bc8bf32a8f3307e914b06b581",
-    "source": "https://soundcloud.com/rocketskywalker/04-a-a-a-feat-lildrughill",
-    "provider": "soundcloud",
-    "approvedAt": 1796333960.2685027
-  },
   "25785332": {
     "title": "Дисконнект",
     "artist": "Loc-Dog",
@@ -358,22 +342,6 @@
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785332",
     "provider": "catalog",
     "approvedAt": 1796347603.1550646
-  },
-  "25785337": {
-    "title": "Присел и пиздец",
-    "artist": "Loc-Dog",
-    "sha256": "d0b822e936ffd339e95d394525a46906dc5a0b33af4ce05ff68cbf56abd80a43",
-    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785337",
-    "provider": "catalog",
-    "approvedAt": 1796347603.15505
-  },
-  "25785339": {
-    "title": "Подгрузило",
-    "artist": "Loc-Dog",
-    "sha256": "ff0dfd93d8d17ed9bb29cfb5967d49d8b1c91eaf5215bd8f77be0d75905fea29",
-    "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785339",
-    "provider": "catalog",
-    "approvedAt": 1796347603.1549888
   },
   "35681865": {
     "title": "R N SI'KR XW",
@@ -776,14 +744,6 @@
     "source": "https://soundcloud.com/dead-fozen/lave-feat-anikv-bilik-4",
     "provider": "soundcloud",
     "approvedAt": 1796613772.10004
-  },
-  "82790080": {
-    "title": "Трап-дом",
-    "artist": "THRILL PILL, SODA LUV",
-    "sha256": "76efc6a93a91f7e36370f175d133a2f57b7d563c18d395db7c7cffc68a5d6f6d",
-    "source": "https://soundcloud.com/user-828509974/thrill-pill-soda-luv",
-    "provider": "soundcloud",
-    "approvedAt": 1796161411.3466496
   },
   "94960284": {
     "title": "Есть че вспомнить",

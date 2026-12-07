@@ -193,10 +193,6 @@
           "title": "KISS MA BASS",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108663760.jpg"
         },
-        "108681481": {
-          "title": "Когда я курю",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108681481.jpg"
-        },
         "110023308": {
           "title": "Hakuna Matata",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/110023308.jpg"
@@ -340,21 +336,9 @@
         "150624563": {
           "title": "EUROMOLLY"
         },
-        "153145715": {
-          "title": "A A A",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/153145715.jpg"
-        },
         "25785332": {
           "title": "Дисконнект",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/25785332.jpg"
-        },
-        "25785337": {
-          "title": "Присел и пиздец",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/25785337.jpg"
-        },
-        "25785339": {
-          "title": "Подгрузило",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/25785339.jpg"
         },
         "35681865": {
           "title": "R N SI'KR XW",
@@ -832,10 +816,6 @@
           "title": "Лавэ",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/80082622.jpg"
         },
-        "82790080": {
-          "title": "Трап-дом",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/82790080.jpg"
-        },
         "94960284": {
           "title": "Есть че вспомнить",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/94960284.jpg"
@@ -878,11 +858,6 @@
               "id": 108663760,
               "durationMs": 126452,
               "v": "c648494bcd339cad"
-            },
-            {
-              "id": 108681481,
-              "durationMs": 91184,
-              "v": "8c7da0105a4776c3"
             },
             {
               "id": 110023308,
@@ -1065,24 +1040,9 @@
               "v": "deee0ac77691ec37"
             },
             {
-              "id": 153145715,
-              "durationMs": 173161,
-              "v": "250342e11fea9460"
-            },
-            {
               "id": 25785332,
               "durationMs": 200911,
               "v": "5acee740c287e205"
-            },
-            {
-              "id": 25785337,
-              "durationMs": 183902,
-              "v": "d0b822e936ffd339"
-            },
-            {
-              "id": 25785339,
-              "durationMs": 236513,
-              "v": "ff0dfd93d8d17ed9"
             },
             {
               "id": 35681865,
@@ -1303,11 +1263,6 @@
               "id": 80082622,
               "durationMs": 175981,
               "v": "c481167e80f1ff7f"
-            },
-            {
-              "id": 82790080,
-              "durationMs": 196592,
-              "v": "76efc6a93a91f7e3"
             },
             {
               "id": 94960284,

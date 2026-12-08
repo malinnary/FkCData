@@ -427,6 +427,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/804381347327911.jpg" alt="Батончик &#x27;&#x27;mars&#x27;&#x27;"></td>
+<td width="410"><a href="https://music.yandex.ru/track/804381347327911">Батончик &#x27;&#x27;mars&#x27;&#x27;</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/802422732494571.jpg" alt="В угол"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/v-ugol-12">В угол</a></td>
 <td width="340">Овсянкин</td>
@@ -434,6 +439,11 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/823542937133987.jpg" alt="Вебкам модель"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/vebkam-model">Вебкам модель</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/842049888855236.jpg" alt="Вечер, проспект, встреча"></td>
+<td width="410"><a href="https://music.yandex.ru/track/842049888855236">Вечер, проспект, встреча</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -544,6 +554,11 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/804418170863753.jpg" alt="Увертюра"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/uvertiura-1">Увертюра</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/803361052841261.jpg" alt="Ц"></td>
+<td width="410"><a href="https://music.yandex.ru/track/803361052841261">Ц</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>

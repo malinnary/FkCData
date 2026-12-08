@@ -137,6 +137,11 @@
 <td width="340">SALUKI, 104, ANIKV, БИЛИК</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/85971537.jpg" alt="12 лет назад"></td>
+<td width="410"><a href="https://music.yandex.ru/track/85971537">12 лет назад</a></td>
+<td width="340">SEEMEE</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
 <td width="340">SEEYASIDE, Блинк</td>

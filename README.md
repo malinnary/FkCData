@@ -207,6 +207,11 @@
 <td width="340">SEEYASIDE, Блинк</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/112679382.jpg" alt="ВЗБЕЙ МЯСО"></td>
+<td width="410"><a href="https://music.yandex.ru/track/112679382">ВЗБЕЙ МЯСО</a></td>
+<td width="340">SODA LUV</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/108663760.jpg" alt="KISS MA BASS"></td>
 <td width="410"><a href="https://music.yandex.ru/track/108663760">KISS MA BASS</a></td>
 <td width="340">Tanya Tekis</td>

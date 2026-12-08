@@ -743,6 +743,10 @@
           "title": "Кики",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/111948550.jpg"
         },
+        "112679382": {
+          "title": "ВЗБЕЙ МЯСО",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/112679382.jpg"
+        },
         "113257704": {
           "title": "FRANCE",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/113257704.jpg"
@@ -3861,6 +3865,11 @@
               "id": 111948550,
               "durationMs": 208744,
               "v": "708a11b607b27baa"
+            },
+            {
+              "id": 112679382,
+              "durationMs": 106149,
+              "v": "d5ddfd391e2e6329"
             },
             {
               "id": 113257704,

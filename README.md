@@ -482,6 +482,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/832373040061088.jpg" alt="Горе мне"></td>
+<td width="410"><a href="https://music.yandex.ru/track/832373040061088">Горе мне</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/810478819155563.jpg" alt="Детективы"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-detektivy-8">Детективы</a></td>
 <td width="340">Овсянкин</td>
@@ -492,8 +497,18 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/801474165792168.jpg" alt="Доброта"></td>
+<td width="410"><a href="https://music.yandex.ru/track/801474165792168">Доброта</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/838195338202580.jpg" alt="Дом престарелых - Intro"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-dom-prestarelykh-1">Дом престарелых - Intro</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/865483889454205.jpg" alt="Зачин"></td>
+<td width="410"><a href="https://music.yandex.ru/track/865483889454205">Зачин</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -527,13 +542,28 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/884040171706075.jpg" alt="Молния на бомбере"></td>
+<td width="410"><a href="https://music.yandex.ru/track/884040171706075">Молния на бомбере</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/828162641033265.jpg" alt="Нынче в моде"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-nynche-v-mode-6">Нынче в моде</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/801649800474782.jpg" alt="Обидка"></td>
+<td width="410"><a href="https://music.yandex.ru/track/801649800474782">Обидка</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/879631487361179.jpg" alt="Овсянка"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/ovsyanka">Овсянка</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/863317813172763.jpg" alt="От пятитысячной банкноты"></td>
+<td width="410"><a href="https://music.yandex.ru/track/863317813172763">От пятитысячной банкноты</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -645,6 +675,11 @@
 <td width="84"><img width="64" height="64" src="covers/837273278750174.jpg" alt="Татуировки бывших одноклассников"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/tatuirovki-byvshix">Татуировки бывших одноклассников</a></td>
 <td width="340">Овсянкин feat. The Cold Dicks</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/848630635452418.jpg" alt="Жмёт карман"></td>
+<td width="410"><a href="https://music.yandex.ru/track/848630635452418">Жмёт карман</a></td>
+<td width="340">Овсянкин feat. Сережа Лес, Пражектор</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/889607741876725.jpg" alt="Прыжок в прошлое"></td>

@@ -5,7 +5,8 @@
     "sha256": "ced882c4c105324afc00a7b9b3788cdcf22b71aa9abf73343b8bee3773c201c7",
     "source": "https://soundcloud.com/dzhizusss/warlord",
     "provider": "soundcloud",
-    "approvedAt": 1796339707.088374
+    "approvedAt": 1796339707.088374,
+    "correctedTitle": false
   },
   "101395063": {
     "title": "Я весь в себе",
@@ -13,7 +14,8 @@
     "sha256": "5ddde9e88eb8554a9651ce71900dcbeed53f4833ce4a6f2a14f605760bc33cf6",
     "source": "https://soundcloud.com/donor-728637673/ya-ves-v-sebe",
     "provider": "soundcloud",
-    "approvedAt": 1796386467.2208257
+    "approvedAt": 1796386467.2208257,
+    "correctedTitle": false
   },
   "103681261": {
     "title": "Криптоминетчица",
@@ -21,7 +23,8 @@
     "sha256": "52698650f74b88ae1e8d61711651415854341a8bbc75af12e14813f880d8d5c3",
     "source": "https://soundcloud.com/playpussyyy/kriptominetchitsa-1",
     "provider": "soundcloud",
-    "approvedAt": 1796342454.4727736
+    "approvedAt": 1796342454.4727736,
+    "correctedTitle": false
   },
   "107242499": {
     "title": "Вандал",
@@ -29,7 +32,8 @@
     "sha256": "e89dedbc5be88f4bd179fa92209bebfbacd9f8cd69fc662c19b0d8115620972a",
     "source": "https://soundcloud.com/hikkishin/zoxa-vandal",
     "provider": "soundcloud",
-    "approvedAt": 1796341224.7956367
+    "approvedAt": 1796341224.7956367,
+    "correctedTitle": false
   },
   "108233540": {
     "title": "Красиво",
@@ -37,7 +41,8 @@
     "sha256": "7a230f6080bc8d6bcabcc8bc75a603a8e4d48a84ca41110ee037272c99afd8ce",
     "source": "https://soundcloud.com/shynegswaggafan/shayni-krasivo",
     "provider": "soundcloud",
-    "approvedAt": 1796335987.62206
+    "approvedAt": 1796335987.62206,
+    "correctedTitle": false
   },
   "108663760": {
     "title": "KISS MA BASS",
@@ -45,7 +50,8 @@
     "sha256": "c648494bcd339cad7e886f5ea87b7a5907758df29d5694e5dcf5a5a2aff722fb",
     "source": "https://soundcloud.com/adolix/tanya-tekis-kiss-ma-bass",
     "provider": "soundcloud",
-    "approvedAt": 1796340971.122575
+    "approvedAt": 1796340971.122575,
+    "correctedTitle": false
   },
   "110023308": {
     "title": "Hakuna Matata",
@@ -53,7 +59,8 @@
     "sha256": "fd2219d58e99c45a71204a1169f06bf2425d6e292d60c0518a70592a2d57519b",
     "source": "https://soundcloud.com/finesse4real/mayot-hakuna-matata",
     "provider": "soundcloud",
-    "approvedAt": 1796346278.2894285
+    "approvedAt": 1796346278.2894285,
+    "correctedTitle": false
   },
   "111948550": {
     "title": "Кики",
@@ -61,7 +68,8 @@
     "sha256": "708a11b607b27baa2754bf9e8aa43492ae13c36baa272abe627a1ffadca03a5b",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/111948550",
     "provider": "catalog",
-    "approvedAt": 1796347603.1550167
+    "approvedAt": 1796347603.1550167,
+    "correctedTitle": false
   },
   "117074344": {
     "title": "Pressa",
@@ -69,7 +77,8 @@
     "sha256": "88ab20ef5569ca6612ec72a65c2b281eaa4528077c4b5820a60c35f19c72d04a",
     "source": "https://soundcloud.com/rusyarapscene/blink-pressa",
     "provider": "soundcloud",
-    "approvedAt": 1796386647.7048275
+    "approvedAt": 1796386647.7048275,
+    "correctedTitle": false
   },
   "117074345": {
     "title": "Улицы не спят",
@@ -77,7 +86,8 @@
     "sha256": "6ec392a07527c5f30be50cdf0a798e161d2573e09e7f14201f538c96f88ca7eb",
     "source": "https://soundcloud.com/rusyarapscene/blink-uliczy-ne-spyat",
     "provider": "soundcloud",
-    "approvedAt": 1796389882.5581517
+    "approvedAt": 1796389882.5581517,
+    "correctedTitle": false
   },
   "117074347": {
     "title": "Пока я живой",
@@ -85,7 +95,8 @@
     "sha256": "97f364f085bb2bd3d682d8aad1871e7766c6c263a320fa33f5263750dae11129",
     "source": "https://soundcloud.com/rusyarapscene/blink-poka-ya-zhivoj",
     "provider": "soundcloud",
-    "approvedAt": 1796389471.5946722
+    "approvedAt": 1796389471.5946722,
+    "correctedTitle": false
   },
   "117757693": {
     "title": "падали звезды",
@@ -93,7 +104,8 @@
     "sha256": "bca7284ab0aa193e1c9f40996aa79a61942d921ea0ece40ff5a1e8749b024e5b",
     "source": "https://soundcloud.com/dirtyxhaze/padali-zvezdy",
     "provider": "soundcloud",
-    "approvedAt": 1796161437.275543
+    "approvedAt": 1796161437.275543,
+    "correctedTitle": false
   },
   "117965843": {
     "title": "Кукапим",
@@ -101,7 +113,8 @@
     "sha256": "77f9acfb71ce602f936ed58252e9f484766602a2389c205c9ee7b69c48da38df",
     "source": "https://soundcloud.com/rusyarapscene/seeyaside-x-blink-kukapim",
     "provider": "soundcloud",
-    "approvedAt": 1796162023.0166547
+    "approvedAt": 1796162023.0166547,
+    "correctedTitle": false
   },
   "118851341": {
     "title": "До предела",
@@ -109,7 +122,8 @@
     "sha256": "94ad2ef753953a941a70168cdcbaef9211daa9b2fc9a12e6e55b2a2ff4ea7569",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/118851341",
     "provider": "catalog",
-    "approvedAt": 1796347603.154973
+    "approvedAt": 1796347603.154973,
+    "correctedTitle": false
   },
   "121004904": {
     "title": "Новогодняя",
@@ -117,7 +131,8 @@
     "sha256": "58339fe5e09bfa88609fc0e63697130d36395f881e5dd6aebf44aeb402861023",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/121004904",
     "provider": "catalog",
-    "approvedAt": 1796347603.1550343
+    "approvedAt": 1796347603.1550343,
+    "correctedTitle": false
   },
   "121906359": {
     "title": "Больше не фагаю",
@@ -125,7 +140,8 @@
     "sha256": "a3c12c257712750f814c6ea272a9389122bf3d26b999ed664cec11cb5b372902",
     "source": "https://soundcloud.com/rusyarapscene/blink-x-seeyaside-bolshe-ne",
     "provider": "soundcloud",
-    "approvedAt": 1796389099.4795346
+    "approvedAt": 1796389099.4795346,
+    "correctedTitle": true
   },
   "122934855": {
     "title": "Окей",
@@ -133,7 +149,8 @@
     "sha256": "8641c1e1463eac8fcdcc30a789a9bef25b15cef6c40809cbbf24608059064220",
     "source": "https://soundcloud.com/89703214/kambulat-okej",
     "provider": "soundcloud",
-    "approvedAt": 1796349843.7472346
+    "approvedAt": 1796349843.7472346,
+    "correctedTitle": false
   },
   "125217761": {
     "title": "Вспоминай хотя бы обо мне",
@@ -141,7 +158,8 @@
     "sha256": "db62df66dbca5e620e8bad01778ef021075e324c66dc4a3064fe6bee856896c2",
     "source": "https://soundcloud.com/user-165218733/apfs-slepye",
     "provider": "soundcloud",
-    "approvedAt": 1796336012.0284753
+    "approvedAt": 1796336012.0284753,
+    "correctedTitle": false
   },
   "125751350": {
     "title": "Мой братан тупой",
@@ -149,7 +167,8 @@
     "sha256": "44aac0f464992a489b6db763a9bbb09ee9403a6da65ea48d738e06fcbe1bf09f",
     "source": "https://soundcloud.com/rusyarapscene/blink-moy-bratan-tupoy",
     "provider": "soundcloud",
-    "approvedAt": 1796162181.657669
+    "approvedAt": 1796162181.657669,
+    "correctedTitle": false
   },
   "126519784": {
     "title": "FEDERAL",
@@ -157,7 +176,8 @@
     "sha256": "f9e7381f564769fc17ea8923e4e42821f85883be174d59172ffff127087e9231",
     "source": "https://soundcloud.com/babymelosss/federal-16",
     "provider": "soundcloud",
-    "approvedAt": 1796161928.2572432
+    "approvedAt": 1796161928.2572432,
+    "correctedTitle": false
   },
   "127332585": {
     "title": "На район",
@@ -165,7 +185,8 @@
     "sha256": "e2bfba7aa3f841d656af3e1b53a1719c1c9274b0d710e53e57abb05527983830",
     "source": "https://soundcloud.com/rusyarapscene/blink-na-rayon",
     "provider": "soundcloud",
-    "approvedAt": 1796388754.1872935
+    "approvedAt": 1796388754.1872935,
+    "correctedTitle": false
   },
   "127580457": {
     "title": "Не могу",
@@ -173,7 +194,8 @@
     "sha256": "b56db1eeb80331ebb5e859850af649d21f4687ad01ccb6792302a599f71e452a",
     "source": "https://soundcloud.com/rusyarapscene/blink-ne-mogu",
     "provider": "soundcloud",
-    "approvedAt": 1796387037.8102767
+    "approvedAt": 1796387037.8102767,
+    "correctedTitle": false
   },
   "127580459": {
     "title": "Сука тупая",
@@ -181,7 +203,8 @@
     "sha256": "f107e8b060fdf4cbe1c7d0b5dbd23603e26c84455e07094a361fe274580f0aef",
     "source": "https://ru.hitmoxx.cc/song/78055644",
     "provider": "hitmoxx",
-    "approvedAt": 1796388237.3582425
+    "approvedAt": 1796388237.3582425,
+    "correctedTitle": false
   },
   "127580460": {
     "title": "Пиздец дрип",
@@ -189,7 +212,8 @@
     "sha256": "ccd35e753842eff55ea1fee0ec182ecb6bd29061f128e9e98a5325d30fa00601",
     "source": "https://soundcloud.com/rusyarapscene/blink-pizdecz-drip",
     "provider": "soundcloud",
-    "approvedAt": 1796388366.5338788
+    "approvedAt": 1796388366.5338788,
+    "correctedTitle": false
   },
   "127580462": {
     "title": "Неправильная",
@@ -197,7 +221,8 @@
     "sha256": "e2d384bf3ff7ffd333fe27ce5b29aab8134eb0c435d804517edf66a6dfffd610",
     "source": "https://soundcloud.com/rusyarapscene/blink-x-swozzy-boy",
     "provider": "soundcloud",
-    "approvedAt": 1796388479.1300619
+    "approvedAt": 1796388479.1300619,
+    "correctedTitle": false
   },
   "127580463": {
     "title": "Нужен ей",
@@ -205,7 +230,8 @@
     "sha256": "6701197dacf8e6973ac736446e5b88179cc8a5ee484b3e34ddd8630a305305e1",
     "source": "https://soundcloud.com/rusyarapscene/blink-nuzhen-ej",
     "provider": "soundcloud",
-    "approvedAt": 1796388612.3241718
+    "approvedAt": 1796388612.3241718,
+    "correctedTitle": false
   },
   "127580464": {
     "title": "Взять это",
@@ -213,7 +239,8 @@
     "sha256": "76023d50e7c9723aef3ffc1c0b86919436f631e1852c1e527c99fb169a2c5a0d",
     "source": "https://soundcloud.com/rusyarapscene/blink-kh-yasmi-vzyat-eto-1",
     "provider": "soundcloud",
-    "approvedAt": 1796386866.9662714
+    "approvedAt": 1796386866.9662714,
+    "correctedTitle": false
   },
   "127580465": {
     "title": "Лайфстайл",
@@ -221,7 +248,8 @@
     "sha256": "b1ab0a5e0fec12cec012704271fbe1d2a0d13f65d0dc12546df1b4c3e122ae2f",
     "source": "https://soundcloud.com/rusyarapscene/blink-x-isl-lajfstajl",
     "provider": "soundcloud",
-    "approvedAt": 1796388890.4462762
+    "approvedAt": 1796388890.4462762,
+    "correctedTitle": false
   },
   "127580466": {
     "title": "Слайдил оппов",
@@ -229,7 +257,8 @@
     "sha256": "f97f23b6afc4f13c4c352d379345f1829a63af4aa134f468a4935f9145b04456",
     "source": "https://soundcloud.com/rusyarapscene/blink-x-krishtall-zhs-slajdil",
     "provider": "soundcloud",
-    "approvedAt": 1796388989.5750086
+    "approvedAt": 1796388989.5750086,
+    "correctedTitle": false
   },
   "132521805": {
     "title": "домокун <3",
@@ -237,7 +266,8 @@
     "sha256": "1ecad09846fd14558426ebf29211a0eb4842ed56ffa60a457f1fd8ac1b0ea2f7",
     "source": "https://raw.githubusercontent.com/d1343243423234/FckCensorData/refs/heads/main/tracks/132521805",
     "provider": "catalog",
-    "approvedAt": 1796347603.1550794
+    "approvedAt": 1796347603.1550794,
+    "correctedTitle": false
   },
   "133693759": {
     "title": "#8:00",
@@ -245,7 +275,8 @@
     "sha256": "8c5fea24d7f1cbf28eb2d0d004ca6b7de023bed9df452641166a945f4d5dc93b",
     "source": "https://soundcloud.com/loon-underground/8-00",
     "provider": "soundcloud",
-    "approvedAt": 1796385714.0300791
+    "approvedAt": 1796385714.0300791,
+    "correctedTitle": false
   },
   "137324125": {
     "title": "Канцлер",
@@ -253,7 +284,8 @@
     "sha256": "a3f32414cd6ec7b3f0d95003be29926231c805dd7b33d0b24e1c692f2799a31e",
     "source": "https://soundcloud.com/secondscenes/eksi-kh-truwer-kh-niman-kh-captown-kantsler",
     "provider": "soundcloud",
-    "approvedAt": 1796348042.6044528
+    "approvedAt": 1796348042.6044528,
+    "correctedTitle": false
   },
   "140348833": {
     "title": "yvessaintlaurent",
@@ -261,7 +293,8 @@
     "sha256": "dab0a17610a208a9c7ee4ea310c3398f288c56d1e4c17683a0a4bca83b243432",
     "source": "https://soundcloud.com/carolin3reprise/yvessaintlaurent",
     "provider": "soundcloud",
-    "approvedAt": 1796333956.7616038
+    "approvedAt": 1796333956.7616038,
+    "correctedTitle": false
   },
   "141332023": {
     "title": "Вий",
@@ -269,7 +302,8 @@
     "sha256": "e65e0e5e51b37f2e5c4e0e3cfb30b256355bd18089ae3f932c919c2149dc3f61",
     "source": "https://soundcloud.com/vsrapmusic/billi-nogami-vii-1",
     "provider": "soundcloud",
-    "approvedAt": 1796616317.3065124
+    "approvedAt": 1796616317.3065124,
+    "correctedTitle": false
   },
   "144998587": {
     "title": "СВЕТЛАНА!",
@@ -277,7 +311,8 @@
     "sha256": "c13b305a2e3b74e0ec01855c930df7ca79336903ca5e84103cb787586dbd738b",
     "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/144998587",
     "provider": "catalog",
-    "approvedAt": 1796347603.1550937
+    "approvedAt": 1796347603.1550937,
+    "correctedTitle": false
   },
   "145242788": {
     "title": "ALASKA PUFFER 2",
@@ -285,7 +320,8 @@
     "sha256": "77c4738d8f559686316575f929530616cd6a7c4c58d13140521fa01e098f91c7",
     "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/145242788",
     "provider": "catalog",
-    "approvedAt": 1796347603.1551228
+    "approvedAt": 1796347603.1551228,
+    "correctedTitle": false
   },
   "146150936": {
     "title": "АНТИСВЕТЛАНА",
@@ -293,7 +329,8 @@
     "sha256": "977a319f4f02306a9e48cb31709fdc62ae418d971c43ad92c1f1ec218baa0d2d",
     "source": "https://raw.githubusercontent.com/kotzillac/FckCensorData/refs/heads/main/tracks/146150936",
     "provider": "catalog",
-    "approvedAt": 1796347603.1551085
+    "approvedAt": 1796347603.1551085,
+    "correctedTitle": false
   },
   "148593443": {
     "title": "В городе",
@@ -301,7 +338,8 @@
     "sha256": "8d39a1e35f9525b89e8b9e68a59839e1da523586397344beab8b4ac79a0d5dd8",
     "source": "https://soundcloud.com/ni-kam-185247054/v-gorode",
     "provider": "soundcloud",
-    "approvedAt": 1796613617.396756
+    "approvedAt": 1796613617.396756,
+    "correctedTitle": false
   },
   "148719437": {
     "title": "Выруливаю",
@@ -309,7 +347,8 @@
     "sha256": "88400a3bc2570c016337ef3374d18bd246f8fa168a105fc11d18516c5efbf902",
     "source": "https://soundcloud.com/mronoiqbevlr/captown-vyrulivayu",
     "provider": "soundcloud",
-    "approvedAt": 1796348490.9896255
+    "approvedAt": 1796348490.9896255,
+    "correctedTitle": false
   },
   "149966057": {
     "title": "FULL TIME",
@@ -317,7 +356,8 @@
     "sha256": "d8bf7741c05fea95dbb5129ed669c37449a8b1ce14175a972783e8dc36f6f4b6",
     "source": "https://soundcloud.com/vsrapmusic/saluki-104-full-time-9",
     "provider": "soundcloud",
-    "approvedAt": 1796349781.3194394
+    "approvedAt": 1796349781.3194394,
+    "correctedTitle": false
   },
   "150624563": {
     "title": "EUROMOLLY",
@@ -325,7 +365,8 @@
     "sha256": "deee0ac77691ec37f7dbbfac64b507e7193be841b86781653845d68e74395452",
     "source": "https://erikkaspi.muzsky.net/music/erikkaspi-euromolly-ft-elmora",
     "provider": "muzsky",
-    "approvedAt": 1796210157.7481015
+    "approvedAt": 1796210157.7481015,
+    "correctedTitle": false
   },
   "25785332": {
     "title": "Дисконнект",
@@ -333,7 +374,8 @@
     "sha256": "5acee740c287e205b1e61067234a8aceab2476d059c9933a564e165ca8569047",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/25785332",
     "provider": "catalog",
-    "approvedAt": 1796347603.1550646
+    "approvedAt": 1796347603.1550646,
+    "correctedTitle": false
   },
   "38680695": {
     "title": "Xanny",
@@ -341,7 +383,8 @@
     "sha256": "23f74f6ba2cd0b3db14f95f3d2024f60feca1e481c154c0b64d0b417dd2951b1",
     "source": "https://soundcloud.com/thrill_pill/xanny",
     "provider": "soundcloud",
-    "approvedAt": 1796345491.8978229
+    "approvedAt": 1796345491.8978229,
+    "correctedTitle": true
   },
   "38680697": {
     "title": "Last Time Freestyle",
@@ -349,7 +392,8 @@
     "sha256": "7952ddb3945495d75e922016d010a9263a6020653467f800ed5816584d48cf27",
     "source": "https://soundcloud.com/thrill_pill/last-time-freestyle",
     "provider": "soundcloud",
-    "approvedAt": 1796344793.0270698
+    "approvedAt": 1796344793.0270698,
+    "correctedTitle": false
   },
   "38805542": {
     "title": "Jiggy Shit",
@@ -357,7 +401,8 @@
     "sha256": "c6314ea1f4b0773c0d3e711c9b81e565fdb7459c8ef1809e2cc76ea6efd00978",
     "source": "https://soundcloud.com/thrill_pill/jiggy-shit-feat-krestall-courier-flesh",
     "provider": "soundcloud",
-    "approvedAt": 1796344717.102381
+    "approvedAt": 1796344717.102381,
+    "correctedTitle": false
   },
   "50534124": {
     "title": "Жалистная",
@@ -365,7 +410,8 @@
     "sha256": "bd2010c818d8397e9126897219b8baa28487db9dd6781e878f0b16ce2732b074",
     "source": "https://soundcloud.com/user-58116372/84d5ow56y4ab",
     "provider": "soundcloud",
-    "approvedAt": 1796336002.4486475
+    "approvedAt": 1796336002.4486475,
+    "correctedTitle": false
   },
   "51039987": {
     "title": "Я сошёл с ума",
@@ -373,7 +419,8 @@
     "sha256": "d42379bbb402aca18286619994eb020a3924613033da5ebd41cac54f701d1db7",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/51039987",
     "provider": "catalog",
-    "approvedAt": 1796347603.1549008
+    "approvedAt": 1796347603.1549008,
+    "correctedTitle": false
   },
   "51040068": {
     "title": "Я хочу",
@@ -381,7 +428,8 @@
     "sha256": "ca7b71792d9f89ebf7a58d301e2c412e92ee195224e551b76dd3a70974660b5d",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/51040068",
     "provider": "catalog",
-    "approvedAt": 1796347603.154941
+    "approvedAt": 1796347603.154941,
+    "correctedTitle": false
   },
   "52615958": {
     "title": "Передай",
@@ -389,7 +437,8 @@
     "sha256": "8ddc298da66ab64bcb8b135e8f5abfe899ccff63544ad581b28cde0fbdaf2f24",
     "source": "https://avega.muzsky.net/music/avega-pereday-feat-pasha-tehnik-gradi",
     "provider": "muzsky",
-    "approvedAt": 1796210309.199799
+    "approvedAt": 1796210309.199799,
+    "correctedTitle": false
   },
   "55291011": {
     "title": "Хочешь быть сильным",
@@ -397,7 +446,8 @@
     "sha256": "ce53b61bd2855155ab71655fd93f2731254ed91e698bef23797f56bd20d82c44",
     "source": "https://soundcloud.com/dragomirka228/kunteynir-xochesh-byt-silnym",
     "provider": "soundcloud",
-    "approvedAt": 1796161473.8602645
+    "approvedAt": 1796161473.8602645,
+    "correctedTitle": false
   },
   "59286589": {
     "title": "Санта Клаус",
@@ -405,7 +455,8 @@
     "sha256": "ea8ca49507f9de4633ec8261b592f76d3e7debec53e0a72b5008b2412462cd29",
     "source": "https://soundcloud.com/hoods-94470421/santa-klaus",
     "provider": "soundcloud",
-    "approvedAt": 1796161483.8594944
+    "approvedAt": 1796161483.8594944,
+    "correctedTitle": false
   },
   "63607812": {
     "title": "228",
@@ -413,7 +464,8 @@
     "sha256": "ee28d670a8c4b70e4f2d32211d6179a4adbf1b20d3642dc5fd386d5144edf592",
     "source": "https://soundcloud.com/brux40/4k-228",
     "provider": "soundcloud",
-    "approvedAt": 1796161464.4824917
+    "approvedAt": 1796161464.4824917,
+    "correctedTitle": false
   },
   "68039319": {
     "title": "Ван лав",
@@ -421,7 +473,8 @@
     "sha256": "83267dc2b5699c3824f738ea22ba5dbe2b754df052b865bcd494f5b28b224d22",
     "source": "https://ru.hitmoxx.cc/song/52550985",
     "provider": "hitmoxx",
-    "approvedAt": 1796342571.075139
+    "approvedAt": 1796342571.075139,
+    "correctedTitle": false
   },
   "700000638037969": {
     "title": "Параходик (bonus track)",
@@ -430,6 +483,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/parakhodik",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2377129,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -440,6 +494,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/the_sopranos",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2376914,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -450,6 +505,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/ubit_gryaznogo_l",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237672,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -460,6 +516,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/mogilam",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2376547,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -470,6 +527,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/potracheno",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237636,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -480,6 +538,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/katafalka",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2375998,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -490,6 +549,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/0lyk",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2375674,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -500,6 +560,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/solnechno",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2375429,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -510,6 +571,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/smekh_bez_prichiny",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237521,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -520,6 +582,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/vesna_mat_prishla",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237503,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056173509"
   },
@@ -530,6 +593,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/kurit_and_sdokhnut",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2378643,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -540,6 +604,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/prigovor",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237848,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -550,6 +615,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/donki-kong",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2378314,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -560,6 +626,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/podzemnyy_funk",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2378144,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -570,6 +637,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/staryy_obraz",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237798,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -580,6 +648,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/ya_lyublyu_tebya",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2377818,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -590,6 +659,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/kanaplya",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237765,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -600,6 +670,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/pikh-pokh",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2377472,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056182044"
   },
@@ -610,6 +681,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/russkoye_pole",
     "provider": "soundcloud",
     "approvedAt": 1796618027.237486,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -620,6 +692,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/osadki",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2374687,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -630,6 +703,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/sotsialochka",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2374523,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -640,6 +714,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/russkaya_muzyka_dlya_trenirovok",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2374341,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -650,6 +725,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/vichkhaus_lobnya",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2374158,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -660,6 +736,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/burlit",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2373939,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -670,6 +747,7 @@
     "source": "https://soundcloud.com/buter_brodskiy/red-window",
     "provider": "soundcloud",
     "approvedAt": 1796618027.2368562,
+    "correctedTitle": false,
     "virtualId": true,
     "albumId": "2056187525"
   },
@@ -679,7 +757,8 @@
     "sha256": "beef9f98f285e2095673efc2002a68526fa6b305c53f935f9cf77a5087d54fa9",
     "source": "https://soundcloud.com/90vetftlq4dt/tvyordyy-miki-prikin",
     "provider": "soundcloud",
-    "approvedAt": 1796343046.3645287
+    "approvedAt": 1796343046.3645287,
+    "correctedTitle": false
   },
   "70597373": {
     "title": "Баобаб",
@@ -687,7 +766,8 @@
     "sha256": "b34b05a839b6c9cad427db30f63f29c1a26843e83b2083ec23a303e8296f0bb3",
     "source": "https://soundcloud.com/suicidebringer-records/tverdyy-miki-baobab",
     "provider": "soundcloud",
-    "approvedAt": 1796343204.6824703
+    "approvedAt": 1796343204.6824703,
+    "correctedTitle": false
   },
   "70597378": {
     "title": "Шито-крыто",
@@ -695,7 +775,8 @@
     "sha256": "e920dcc55c0fb90b560143215520c50441bbd19c0ba2981e99a5240842bad5ba",
     "source": "https://soundcloud.com/90vetftlq4dt/tvyordyy-miki-shito-kryto",
     "provider": "soundcloud",
-    "approvedAt": 1796343313.380163
+    "approvedAt": 1796343313.380163,
+    "correctedTitle": false
   },
   "70597384": {
     "title": "Поезд",
@@ -703,7 +784,8 @@
     "sha256": "9f1cb628ac953c66c5dac8137c71926cba855999a187f25a1b73bc3321846103",
     "source": "https://soundcloud.com/nomazar/tvyordyy-miki-poezd",
     "provider": "soundcloud",
-    "approvedAt": 1796339858.9575412
+    "approvedAt": 1796339858.9575412,
+    "correctedTitle": false
   },
   "72521790": {
     "title": "Любит небо",
@@ -711,7 +793,8 @@
     "sha256": "e09146af087ddd0bf4c0ad1911a2984584ce0f1ea94907fb5f471c5ced4aa7c2",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/72521790",
     "provider": "catalog",
-    "approvedAt": 1796347603.1549568
+    "approvedAt": 1796347603.1549568,
+    "correctedTitle": false
   },
   "80082622": {
     "title": "Лавэ",
@@ -719,7 +802,8 @@
     "sha256": "c481167e80f1ff7f12caeb6510581993db7d21eaccdfac5bc7a89cecfeb54c4e",
     "source": "https://soundcloud.com/dead-fozen/lave-feat-anikv-bilik-4",
     "provider": "soundcloud",
-    "approvedAt": 1796613772.10004
+    "approvedAt": 1796613772.10004,
+    "correctedTitle": false
   },
   "94960284": {
     "title": "Есть че вспомнить",
@@ -727,7 +811,8 @@
     "sha256": "f958067b2bb6e6aae640621a12650c90442a1155a642072262f8413564fd2f07",
     "source": "https://raw.githubusercontent.com/artikl95-source/FckCensorData/refs/heads/main/tracks/94960284",
     "provider": "catalog",
-    "approvedAt": 1796347603.1549244
+    "approvedAt": 1796347603.1549244,
+    "correctedTitle": false
   },
   "97491070": {
     "title": "Временно",
@@ -735,6 +820,7 @@
     "sha256": "c09874dbf0c404b40184d7414382a0546d8d350de7be3dd4b85c5521ac11b573",
     "source": "https://soundcloud.com/zion-music-ru/captown-vse-problemy",
     "provider": "soundcloud",
-    "approvedAt": 1796339106.1617312
+    "approvedAt": 1796339106.1617312,
+    "correctedTitle": false
   }
 }

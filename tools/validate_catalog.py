@@ -108,9 +108,17 @@ def validate(root,external_ids):
             raise ValueError('Missing cover')
     for aid,album in source.get('albums',{}).items():
         order=[str(t['id']) for volume in album.get('volumes',[]) for t in volume]
-        if not order or len(order)!=len(set(order)) or not set(order)<=set(ids):
+        missing=set(order)-set(ids)
+        declared=set(album.get('__fckCensor',{}).get('unrestored',[]))
+        partial=album.get('__fckCensor',{}).get('allowPartial') is True
+        if not order or len(order)!=len(set(order)) or missing and (not partial or missing!=declared) or not set(order)&set(ids):
             raise ValueError('Restored album has missing or duplicate audio')
+        for volume in album.get('volumes',[]):
+            for track in volume:
+                if str(track['id']) in missing and (not re.fullmatch(r'\d{1,20}',str(track['id'])) or int(track['id'])<500000000000000 or track.get('available') is not False or not track.get('title') or not track.get('__fckCensor',{}).get('unrestored') or not track.get('__fckCensor',{}).get('virtual')):
+                    raise ValueError('Unrestored track must be an explicit unavailable placeholder')
         for tid in order:
+            if tid in missing:continue
             if manifest[tid].get('albumId')!=aid or not manifest[tid].get('virtualId'):
                 raise ValueError('Missing restored track provenance')
         artists=album.get('artists',[])

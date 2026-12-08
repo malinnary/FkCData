@@ -92,6 +92,11 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/96219978.jpg" alt="ЕДА"></td>
+<td width="410"><a href="https://music.yandex.ru/track/96219978">ЕДА</a></td>
+<td width="340">KURT92</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/89097075.jpg" alt="Baby Mama"></td>
 <td width="410"><a href="https://music.yandex.ru/track/89097075">Baby Mama</a></td>
 <td width="340">LILDRUGHILL, FRESCO</td>

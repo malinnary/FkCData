@@ -880,6 +880,10 @@
           "title": "Есть че вспомнить",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/94960284.jpg"
         },
+        "96219978": {
+          "title": "ЕДА",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/96219978.jpg"
+        },
         "97491070": {
           "title": "Временно",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/97491070.jpg"
@@ -1333,6 +1337,11 @@
               "id": 94960284,
               "durationMs": 187899,
               "v": "f958067b2bb6e6aa"
+            },
+            {
+              "id": 96219978,
+              "durationMs": 126593,
+              "v": "f4fc2b6708952ad1"
             },
             {
               "id": 97491070,

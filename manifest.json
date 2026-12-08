@@ -1293,6 +1293,15 @@
     "virtualId": true,
     "albumId": "2128276896"
   },
+  "837282692286251": {
+    "title": "Страх и омраза в област Варна",
+    "artist": "Овсянкин & Ваня Айван",
+    "sha256": "da2f270f0e8cd5fa59f17721465c921c96d8db6b243ae2e156b993acac2f4018",
+    "source": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/837282692286251/7d77fcbc769c55f37ba58288610eb2a8095187724dda007b23e559ae86272614",
+    "provider": "upload",
+    "approvedAt": 1796711603.6623502,
+    "correctedTitle": false
+  },
   "838195338202580": {
     "title": "Дом престарелых - Intro",
     "artist": "Овсянкин",
@@ -1356,6 +1365,15 @@
     "correctedTitle": false,
     "virtualId": true,
     "albumId": "2100434331"
+  },
+  "843632830260145": {
+    "title": "Балканское солнце",
+    "artist": "Овсянкин & Ваня Айван",
+    "sha256": "ef1c3e1c5c7f583ca6b2e563880a443816571d34289c684e9da71020d6a285fe",
+    "source": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/843632830260145/cb4bd7ae35abbab6b55bbb2234e3c7d7a635d1c2b9e9af82a42929f5cdd0b29b",
+    "provider": "upload",
+    "approvedAt": 1796711592.5877094,
+    "correctedTitle": false
   },
   "843874078987929": {
     "title": "Девочка с Лиговского",
@@ -1573,6 +1591,15 @@
     "virtualId": true,
     "albumId": "2128276896"
   },
+  "859275390328647": {
+    "title": "Summer background OST",
+    "artist": "Овсянкин",
+    "sha256": "58ed8ab656b728663084e293c0ce3ccd5f252e59e84560718fd97299d5464f27",
+    "source": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/859275390328647/481fd43463fa8fbe6686bc2f0d503842a4e51789e02611a402d6f192c9d75292",
+    "provider": "upload",
+    "approvedAt": 1796711630.488803,
+    "correctedTitle": false
+  },
   "85971537": {
     "title": "12 лет назад",
     "artist": "SEEMEE",
@@ -1667,6 +1694,15 @@
     "correctedTitle": false,
     "virtualId": true,
     "albumId": "2128276896"
+  },
+  "869119288678900": {
+    "title": "Боюсь (remix)",
+    "artist": "Овсянкин & полья",
+    "sha256": "46b6081cc43f5757dc76721e943553a453e2d7fc0bb14df051e82d4b78847340",
+    "source": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/869119288678900/f0656896699fd463cc6e4a2f10baaf73a27b6c5b356b404338f9b62a88fbb3f9",
+    "provider": "upload",
+    "approvedAt": 1796711616.8749561,
+    "correctedTitle": false
   },
   "869662784465094": {
     "title": "It Passed",

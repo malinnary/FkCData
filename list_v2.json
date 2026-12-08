@@ -2127,6 +2127,10 @@
             "origin": "https://soundcloud.com/ovsyanken/tatuirovki-byvshix"
           }
         },
+        "837282692286251": {
+          "title": "Страх и омраза в област Варна",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/837282692286251.jpg"
+        },
         "838195338202580": {
           "title": "Дом престарелых - Intro",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/838195338202580.jpg",
@@ -2245,6 +2249,10 @@
             "virtual": true,
             "origin": "https://soundcloud.com/naruto-utzumaki-804675423/kross-faer-ovsyankin-feat-xopa"
           }
+        },
+        "843632830260145": {
+          "title": "Балканское солнце",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/843632830260145.jpg"
         },
         "843874078987929": {
           "title": "Девочка с Лиговского",
@@ -2668,6 +2676,10 @@
             "origin": "https://soundcloud.com/ovsyanken/pomni-o-ch-3"
           }
         },
+        "859275390328647": {
+          "title": "Summer background OST",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/859275390328647.jpg"
+        },
         "85971537": {
           "title": "12 лет назад",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/85971537.jpg"
@@ -2836,6 +2848,10 @@
             "virtual": true,
             "origin": "https://soundcloud.com/ovsyanken/semejnaya-drama"
           }
+        },
+        "869119288678900": {
+          "title": "Боюсь (remix)",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869119288678900.jpg"
         },
         "869662784465094": {
           "title": "It Passed",
@@ -4031,6 +4047,11 @@
               "v": "4aad622cd7f731f0"
             },
             {
+              "id": 837282692286251,
+              "durationMs": 183980,
+              "v": "da2f270f0e8cd5fa"
+            },
+            {
               "id": 838195338202580,
               "durationMs": 110218,
               "v": "4e5af671d31e9a40"
@@ -4059,6 +4080,11 @@
               "id": 843577568830916,
               "durationMs": 239197,
               "v": "e8fd0ebc6d9b5878"
+            },
+            {
+              "id": 843632830260145,
+              "durationMs": 224967,
+              "v": "ef1c3e1c5c7f583c"
             },
             {
               "id": 843874078987929,
@@ -4161,6 +4187,11 @@
               "v": "bbe900c5a1e28010"
             },
             {
+              "id": 859275390328647,
+              "durationMs": 135079,
+              "v": "58ed8ab656b72866"
+            },
+            {
               "id": 85971537,
               "durationMs": 156142,
               "v": "7cb858690720daf6"
@@ -4204,6 +4235,11 @@
               "id": 868982292966109,
               "durationMs": 101819,
               "v": "5ed7fd4ff5ec39b7"
+            },
+            {
+              "id": 869119288678900,
+              "durationMs": 203180,
+              "v": "46b6081cc43f5757"
             },
             {
               "id": 869662784465094,

@@ -477,6 +477,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/859275390328647.jpg" alt="Summer background OST"></td>
+<td width="410"><a href="https://music.yandex.ru/track/859275390328647">Summer background OST</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/842694932896075.jpg" alt="Баребухи"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/barebukhi-9">Баребухи</a></td>
 <td width="340">Овсянкин</td>
@@ -882,9 +887,24 @@
 <td width="340">Овсянкин &amp; Doonool</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/843632830260145.jpg" alt="Балканское солнце"></td>
+<td width="410"><a href="https://music.yandex.ru/track/843632830260145">Балканское солнце</a></td>
+<td width="340">Овсянкин &amp; Ваня Айван</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/837282692286251.jpg" alt="Страх и омраза в област Варна"></td>
+<td width="410"><a href="https://music.yandex.ru/track/837282692286251">Страх и омраза в област Варна</a></td>
+<td width="340">Овсянкин &amp; Ваня Айван</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/884286854400765.jpg" alt="Наружу"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/naruzhu-feat-pogranotriad-lp-2">Наружу</a></td>
 <td width="340">Овсянкин &amp; Погранотряд ЛП</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/869119288678900.jpg" alt="Боюсь (remix)"></td>
+<td width="410"><a href="https://music.yandex.ru/track/869119288678900">Боюсь (remix)</a></td>
+<td width="340">Овсянкин &amp; полья</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/843874078987929.jpg" alt="Девочка с Лиговского"></td>

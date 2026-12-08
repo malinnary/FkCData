@@ -624,6 +624,32 @@
             "unrestored": []
           },
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/870495648447912.jpg"
+        },
+        "2103925354": {
+          "id": "2103925354",
+          "title": "BUNNY HOP",
+          "year": 2016,
+          "type": "single",
+          "artists": [
+            {
+              "id": "5701282",
+              "name": "HEARTSNOW"
+            }
+          ],
+          "volumes": [
+            [
+              {
+                "id": "836049175106777"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "allowPartial": true,
+            "coverKey": "0264c55a55a5aa32e4eddd45bc030a63246a6e0929e291e411afd9bd624bdd17",
+            "unrestored": []
+          },
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/836049175106777.jpg"
         }
       },
       "artistsInsertions": {
@@ -672,6 +698,14 @@
             {
               "releaseId": "2115953795",
               "index": 6
+            }
+          ]
+        },
+        "5701282": {
+          "albums": [
+            {
+              "releaseId": "2103925354",
+              "index": 0
             }
           ]
         }
@@ -2266,7 +2300,26 @@
         },
         "836049175106777": {
           "title": "BUNNY HOP (prod. Saiyan)",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/836049175106777.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/836049175106777.jpg",
+          "id": "836049175106777",
+          "durationMs": 0,
+          "artists": [
+            {
+              "id": "5701282",
+              "name": "HEARTSNOW"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2103925354",
+              "title": "BUNNY HOP",
+              "year": 2016
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/heartsnow/bunny-hop-prod-saiyan"
+          }
         },
         "837273278750174": {
           "title": "Татуировки бывших одноклассников",
@@ -4832,6 +4885,10 @@
         "4622996": {
           "id": "4622996",
           "name": "Овсянкин"
+        },
+        "5701282": {
+          "id": "5701282",
+          "name": "HEARTSNOW"
         }
       }
     }

@@ -93,7 +93,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/836049175106777.jpg" alt="BUNNY HOP (prod. Saiyan)"></td>
-<td width="410"><a href="https://music.yandex.ru/track/836049175106777">BUNNY HOP (prod. Saiyan)</a></td>
+<td width="410"><a href="https://soundcloud.com/heartsnow/bunny-hop-prod-saiyan">BUNNY HOP (prod. Saiyan)</a></td>
 <td width="340">HEARTSNOW</td>
 </tr>
 <tr>
@@ -1053,3 +1053,4 @@
 - Дом престарелых (2011) — 14 треков.
 - Профанация (2011) — 13 треков.
 - Бесконечный отельный отдых (2024) — 15 треков.
+- BUNNY HOP (2016) — 1 треков.

@@ -92,6 +92,11 @@
 <td width="340">Kunteynir</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/89097075.jpg" alt="Baby Mama"></td>
+<td width="410"><a href="https://music.yandex.ru/track/89097075">Baby Mama</a></td>
+<td width="340">LILDRUGHILL, FRESCO</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/25785332.jpg" alt="Дисконнект"></td>
 <td width="410"><a href="https://music.yandex.ru/track/25785332">Дисконнект</a></td>
 <td width="340">Loc-Dog</td>

@@ -437,6 +437,16 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/828573820199579.jpg" alt="Bar-hopping"></td>
+<td width="410"><a href="https://music.yandex.ru/track/828573820199579">Bar-hopping</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/888644822932985.jpg" alt="BG"></td>
+<td width="410"><a href="https://music.yandex.ru/track/888644822932985">BG</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/876908055162275.jpg" alt="Broken"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/broken">Broken</a></td>
 <td width="340">Овсянкин</td>
@@ -452,8 +462,18 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/849910873549476.jpg" alt="ORGANIC SWEAT FREESTYLE"></td>
+<td width="410"><a href="https://music.yandex.ru/track/849910873549476">ORGANIC SWEAT FREESTYLE</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/821718489234756.jpg" alt="Overdose"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/overdose-10">Overdose</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/870495648447912.jpg" alt="Sour beer"></td>
+<td width="410"><a href="https://music.yandex.ru/track/870495648447912">Sour beer</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -469,6 +489,11 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/804381347327911.jpg" alt="Батончик &#x27;&#x27;mars&#x27;&#x27;"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-batonchik-mars-4">Батончик &#x27;&#x27;mars&#x27;&#x27;</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/808005573902283.jpg" alt="Бесконечный отельный отдых (Верлибр)"></td>
+<td width="410"><a href="https://music.yandex.ru/track/808005573902283">Бесконечный отельный отдых (Верлибр)</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -552,8 +577,18 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/862912556372379.jpg" alt="Дождь (Верлибр)"></td>
+<td width="410"><a href="https://music.yandex.ru/track/862912556372379">Дождь (Верлибр)</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/838195338202580.jpg" alt="Дом престарелых - Intro"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-dom-prestarelykh-1">Дом престарелых - Intro</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/856295316187688.jpg" alt="Е сега вече ми се еба майката freestyle"></td>
+<td width="410"><a href="https://music.yandex.ru/track/856295316187688">Е сега вече ми се еба майката freestyle</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -584,6 +619,11 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/835416938038047.jpg" alt="Козлиная песня"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/kozlinaia-pesnia-17">Козлиная песня</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/806400381344599.jpg" alt="Курортный город"></td>
+<td width="410"><a href="https://music.yandex.ru/track/806400381344599">Курортный город</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -717,6 +757,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/889686297690735.jpg" alt="Похмельный судья"></td>
+<td width="410"><a href="https://music.yandex.ru/track/889686297690735">Похмельный судья</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/810549671646281.jpg" alt="Присядем на дорожку"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyankinn/63vyrxjii4w7">Присядем на дорожку</a></td>
 <td width="340">Овсянкин</td>
@@ -792,8 +837,18 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/818782287109886.jpg" alt="Туалет у бассейна"></td>
+<td width="410"><a href="https://music.yandex.ru/track/818782287109886">Туалет у бассейна</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/804418170863753.jpg" alt="Увертюра"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/uvertiura-1">Увертюра</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/841715556831231.jpg" alt="Утро"></td>
+<td width="410"><a href="https://music.yandex.ru/track/841715556831231">Утро</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>

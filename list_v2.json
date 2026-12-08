@@ -632,6 +632,10 @@
           "title": "Санта Клаус",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/59286589.jpg"
         },
+        "60211618": {
+          "title": "Bad",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/60211618.jpg"
+        },
         "63607812": {
           "title": "228",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/63607812.jpg"
@@ -2433,6 +2437,11 @@
               "id": 59286589,
               "durationMs": 121974,
               "v": "ea8ca49507f9de46"
+            },
+            {
+              "id": 60211618,
+              "durationMs": 118671,
+              "v": "ddc5d32c1fc70eea"
             },
             {
               "id": 63607812,

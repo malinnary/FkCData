@@ -412,6 +412,11 @@
 <td width="340">лучнадежды</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/874288735460825.jpg" alt="4,50"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-450-5">4,50</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/876908055162275.jpg" alt="Broken"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/broken">Broken</a></td>
 <td width="340">Овсянкин</td>
@@ -428,7 +433,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/804381347327911.jpg" alt="Батончик &#x27;&#x27;mars&#x27;&#x27;"></td>
-<td width="410"><a href="https://music.yandex.ru/track/804381347327911">Батончик &#x27;&#x27;mars&#x27;&#x27;</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-batonchik-mars-4">Батончик &#x27;&#x27;mars&#x27;&#x27;</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/834571991907601.jpg" alt="Бессонница"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-bessonnitsa-9">Бессонница</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -443,7 +453,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/842049888855236.jpg" alt="Вечер, проспект, встреча"></td>
-<td width="410"><a href="https://music.yandex.ru/track/842049888855236">Вечер, проспект, встреча</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-vecher-prospekt-vstrecha-3">Вечер, проспект, встреча</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -452,8 +462,33 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/810786149350488.jpg" alt="Вытер"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-vyter-13">Вытер</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/861563711531754.jpg" alt="Год в сапогах - Outro"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-god-v-sapogakh-14">Год в сапогах - Outro</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/845661274782616.jpg" alt="Голым по улице"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-golym-po-ulitse-12">Голым по улице</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/810478819155563.jpg" alt="Детективы"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-detektivy-8">Детективы</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/820411641289516.jpg" alt="Для глухих"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/dlia-glukhikh-7">Для глухих</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/838195338202580.jpg" alt="Дом престарелых - Intro"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-dom-prestarelykh-1">Дом престарелых - Intro</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -467,6 +502,16 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/824156799214336.jpg" alt="Любить космос"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-liubit-kosmos-7">Любить космос</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/863920837806702.jpg" alt="Марш престарелых"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/marsh-prestarelykh-11">Марш престарелых</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/850808310577072.jpg" alt="Мементо мори"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/memento-mori">Мементо мори</a></td>
 <td width="340">Овсянкин</td>
@@ -474,6 +519,11 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/838509808723100.jpg" alt="Минута славы"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/minuta-slavy-5">Минута славы</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/828162641033265.jpg" alt="Нынче в моде"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-nynche-v-mode-6">Нынче в моде</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -522,6 +572,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/826030571996265.jpg" alt="С куклами"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-s-kuklami-10">С куклами</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/868982292966109.jpg" alt="Семейная драма"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/semejnaya-drama">Семейная драма</a></td>
 <td width="340">Овсянкин</td>
@@ -558,7 +613,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/803361052841261.jpg" alt="Ц"></td>
-<td width="410"><a href="https://music.yandex.ru/track/803361052841261">Ц</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ovsiankin-ts-2">Ц</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -663,4 +718,5 @@
 - Пих-Пох (2013) — 8 треков.
 - Тебе стыдно (2017) — 1 треков.
 - Мементо мори (2017) — 19 треков.
+- Дом престарелых (2011) — 14 треков.
 - Профанация (2011) — 13 треков.

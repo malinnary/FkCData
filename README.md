@@ -112,6 +112,11 @@
 <td width="340">KURT92</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/71561014.jpg" alt="Не верю"></td>
+<td width="410"><a href="https://music.yandex.ru/track/71561014">Не верю</a></td>
+<td width="340">KURT92</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/70740075.jpg" alt="В потолок"></td>
 <td width="410"><a href="https://music.yandex.ru/track/70740075">В потолок</a></td>
 <td width="340">KURT92, Boulevard Depo</td>

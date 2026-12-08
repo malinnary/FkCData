@@ -693,6 +693,10 @@
           "title": "Вандал",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107242499.jpg"
         },
+        "107970511": {
+          "title": "Закалка",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107970511.jpg"
+        },
         "108233540": {
           "title": "Красиво",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
@@ -1319,6 +1323,10 @@
         "70597384": {
           "title": "Поезд",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70597384.jpg"
+        },
+        "70740075": {
+          "title": "В потолок",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/70740075.jpg"
         },
         "71782196": {
           "title": "Зверь",
@@ -3778,6 +3786,11 @@
               "v": "e89dedbc5be88f4b"
             },
             {
+              "id": 107970511,
+              "durationMs": 159445,
+              "v": "ff4675455162dfcb"
+            },
+            {
               "id": 108233540,
               "durationMs": 122038,
               "v": "7a230f6080bc8d6b"
@@ -4186,6 +4199,11 @@
               "id": 70597384,
               "durationMs": 198983,
               "v": "9f1cb628ac953c66"
+            },
+            {
+              "id": 70740075,
+              "durationMs": 122175,
+              "v": "129f2364228c81af"
             },
             {
               "id": 71782196,

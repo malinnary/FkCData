@@ -35,6 +35,15 @@
     "approvedAt": 1796341224.7956367,
     "correctedTitle": false
   },
+  "107970511": {
+    "title": "Закалка",
+    "artist": "Слава КПСС",
+    "sha256": "ff4675455162dfcb31f4eaf4b0c6eb4f2decce9423113d737c2ea9fe7e38ab9c",
+    "source": "https://soundcloud.com/vanya-800250277/slava-kpss-zakalka",
+    "provider": "soundcloud",
+    "approvedAt": 1796712527.0175989,
+    "correctedTitle": false
+  },
   "108233540": {
     "title": "Красиво",
     "artist": "Шайни",
@@ -821,6 +830,15 @@
     "source": "https://soundcloud.com/nomazar/tvyordyy-miki-poezd",
     "provider": "soundcloud",
     "approvedAt": 1796339858.9575412,
+    "correctedTitle": false
+  },
+  "70740075": {
+    "title": "В потолок",
+    "artist": "KURT92, Boulevard Depo",
+    "sha256": "129f2364228c81af64e7698f886237b80400fb33359b5ee3720a95e9473114fe",
+    "source": "https://soundcloud.com/boulevard_depo/kurt92-boulevard-depo-v-potolok",
+    "provider": "soundcloud",
+    "approvedAt": 1796712625.6317925,
     "correctedTitle": false
   },
   "71782196": {

@@ -112,6 +112,11 @@
 <td width="340">KURT92</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/70740075.jpg" alt="В потолок"></td>
+<td width="410"><a href="https://music.yandex.ru/track/70740075">В потолок</a></td>
+<td width="340">KURT92, Boulevard Depo</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/60211618.jpg" alt="Bad"></td>
 <td width="410"><a href="https://music.yandex.ru/track/60211618">Bad</a></td>
 <td width="340">LILDRUGHILL</td>
@@ -970,6 +975,11 @@
 <td width="84"><img width="64" height="64" src="covers/59286589.jpg" alt="Санта Клаус"></td>
 <td width="410"><a href="https://music.yandex.ru/track/59286589">Санта Клаус</a></td>
 <td width="340">Платина</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/107970511.jpg" alt="Закалка"></td>
+<td width="410"><a href="https://music.yandex.ru/track/107970511">Закалка</a></td>
+<td width="340">Слава КПСС</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/70597373.jpg" alt="Баобаб"></td>

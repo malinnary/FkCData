@@ -1750,6 +1750,15 @@
     "virtualId": true,
     "albumId": "2115953795"
   },
+  "87096620": {
+    "title": "PAPI",
+    "artist": "BUSHIDO ZHO, Yanix",
+    "sha256": "bd0277c5948872183620e6ffacb7de969b71efc1046ab33e7d3fcd89754e49c8",
+    "source": "https://soundcloud.com/bushido-zhoas/papi-feat-yanix",
+    "provider": "soundcloud",
+    "approvedAt": 1796712192.472385,
+    "correctedTitle": false
+  },
   "874233353145031": {
     "title": "Моветон",
     "artist": "Овсянкин",

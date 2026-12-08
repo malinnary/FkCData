@@ -47,6 +47,11 @@
 <td width="340">BOOKER</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/87096620.jpg" alt="PAPI"></td>
+<td width="410"><a href="https://music.yandex.ru/track/87096620">PAPI</a></td>
+<td width="340">BUSHIDO ZHO, Yanix</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/97491070.jpg" alt="Временно"></td>
 <td width="410"><a href="https://music.yandex.ru/track/97491070">Временно</a></td>
 <td width="340">CAPTOWN</td>

@@ -3199,6 +3199,10 @@
             "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/870495648447912/ea89aedfe50dc0a768db9fa14c8bef83e337c79e7f1402f7a1efcbc93df134d7"
           }
         },
+        "87096620": {
+          "title": "PAPI",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/87096620.jpg"
+        },
         "874233353145031": {
           "title": "Моветон",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/874233353145031.jpg",
@@ -4607,6 +4611,11 @@
               "id": 870495648447912,
               "durationMs": 131840,
               "v": "6ee4024e6c861edb"
+            },
+            {
+              "id": 87096620,
+              "durationMs": 186679,
+              "v": "bd0277c594887218"
             },
             {
               "id": 874233353145031,

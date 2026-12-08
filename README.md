@@ -82,6 +82,11 @@
 <td width="340">FEDUK, Toobe, ЧикаЛика</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/93877652.jpg" alt="GALAXY"></td>
+<td width="410"><a href="https://music.yandex.ru/track/93877652">GALAXY</a></td>
+<td width="340">FLESH, PINQ, LOVV66</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/122934855.jpg" alt="Окей"></td>
 <td width="410"><a href="https://music.yandex.ru/track/122934855">Окей</a></td>
 <td width="340">Kambulat</td>

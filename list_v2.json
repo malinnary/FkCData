@@ -204,6 +204,10 @@
           "title": "Кики",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/111948550.jpg"
         },
+        "113257704": {
+          "title": "FRANCE",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/113257704.jpg"
+        },
         "117074344": {
           "title": "Pressa",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117074344.jpg"
@@ -867,6 +871,11 @@
               "id": 111948550,
               "durationMs": 208744,
               "v": "708a11b607b27baa"
+            },
+            {
+              "id": 113257704,
+              "durationMs": 124076,
+              "v": "11e6c8d344ce3ac6"
             },
             {
               "id": 117074344,

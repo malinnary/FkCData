@@ -147,6 +147,11 @@
 <td width="340">SEEMEE</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/113257704.jpg" alt="FRANCE"></td>
+<td width="410"><a href="https://music.yandex.ru/track/113257704">FRANCE</a></td>
+<td width="340">SEEMEE</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
 <td width="340">SEEYASIDE, Блинк</td>

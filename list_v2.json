@@ -731,10 +731,6 @@
           "title": "Закалка",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107970511.jpg"
         },
-        "108233540": {
-          "title": "Красиво",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108233540.jpg"
-        },
         "108663760": {
           "title": "KISS MA BASS",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108663760.jpg"
@@ -3850,11 +3846,6 @@
               "id": 107970511,
               "durationMs": 159445,
               "v": "ff4675455162dfcb"
-            },
-            {
-              "id": 108233540,
-              "durationMs": 122038,
-              "v": "7a230f6080bc8d6b"
             },
             {
               "id": 108663760,

@@ -1017,11 +1017,6 @@
 <td width="340">УННВ</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/108233540.jpg" alt="Красиво"></td>
-<td width="410"><a href="https://music.yandex.ru/track/108233540">Красиво</a></td>
-<td width="340">Шайни</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/137324125.jpg" alt="Канцлер"></td>
 <td width="410"><a href="https://music.yandex.ru/track/137324125">Канцлер</a></td>
 <td width="340">Экси, Truwer, Niman, CAPTOWN</td>

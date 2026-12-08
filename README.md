@@ -92,6 +92,11 @@
 <td width="340">FLESH, PINQ, LOVV66</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/836049175106777.jpg" alt="BUNNY HOP (prod. Saiyan)"></td>
+<td width="410"><a href="https://music.yandex.ru/track/836049175106777">BUNNY HOP (prod. Saiyan)</a></td>
+<td width="340">HEARTSNOW</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/69019192.jpg" alt="Лица В Пол"></td>
 <td width="410"><a href="https://music.yandex.ru/track/69019192">Лица В Пол</a></td>
 <td width="340">JEEMBO</td>

@@ -617,6 +617,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/876399929494429.jpg" alt="Сиськи-масиськи"></td>
+<td width="410"><a href="https://music.yandex.ru/track/876399929494429">Сиськи-масиськи</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/819822862502262.jpg" alt="Сны"></td>
 <td width="410"><a href="https://soundcloud.com/meme-family/sny-13">Сны</a></td>
 <td width="340">Овсянкин</td>

@@ -87,6 +87,11 @@
 <td width="340">FLESH, PINQ, LOVV66</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/69019192.jpg" alt="Лица В Пол"></td>
+<td width="410"><a href="https://music.yandex.ru/track/69019192">Лица В Пол</a></td>
+<td width="340">JEEMBO</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/122934855.jpg" alt="Окей"></td>
 <td width="410"><a href="https://music.yandex.ru/track/122934855">Окей</a></td>
 <td width="340">Kambulat</td>
@@ -448,17 +453,17 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/821718489234756.jpg" alt="Overdose"></td>
-<td width="410"><a href="https://music.yandex.ru/track/821718489234756">Overdose</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/overdose-10">Overdose</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/842694932896075.jpg" alt="Баребухи"></td>
-<td width="410"><a href="https://music.yandex.ru/track/842694932896075">Баребухи</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/barebukhi-9">Баребухи</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/808589911577172.jpg" alt="Баребухи - Remix"></td>
-<td width="410"><a href="https://music.yandex.ru/track/808589911577172">Баребухи - Remix</a></td>
+<td width="410"><a href="https://soundcloud.com/dapoxuy/6vb36uxi-wvg-version-barebuxi">Баребухи - Remix</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -488,7 +493,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/875078582950103.jpg" alt="Вата из лифчика"></td>
-<td width="410"><a href="https://music.yandex.ru/track/875078582950103">Вата из лифчика</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/vata-iz-lifchika-16">Вата из лифчика</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -523,12 +528,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/832373040061088.jpg" alt="Горе мне"></td>
-<td width="410"><a href="https://music.yandex.ru/track/832373040061088">Горе мне</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/gore-mne-2">Горе мне</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/880982656861741.jpg" alt="Деревенский парень"></td>
-<td width="410"><a href="https://music.yandex.ru/track/880982656861741">Деревенский парень</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/derevenskii-paren-14">Деревенский парень</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -543,7 +548,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/801474165792168.jpg" alt="Доброта"></td>
-<td width="410"><a href="https://music.yandex.ru/track/801474165792168">Доброта</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/dobrota-7">Доброта</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -553,17 +558,17 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/865483889454205.jpg" alt="Зачин"></td>
-<td width="410"><a href="https://music.yandex.ru/track/865483889454205">Зачин</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/zachin-1">Зачин</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/879628590553284.jpg" alt="Из поднебесья"></td>
-<td width="410"><a href="https://music.yandex.ru/track/879628590553284">Из поднебесья</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/iz-podnebesia-12">Из поднебесья</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/813882908722904.jpg" alt="Измученный"></td>
-<td width="410"><a href="https://music.yandex.ru/track/813882908722904">Измученный</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/izmuchennyi-15">Измученный</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -578,12 +583,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/835416938038047.jpg" alt="Козлиная песня"></td>
-<td width="410"><a href="https://music.yandex.ru/track/835416938038047">Козлиная песня</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/kozlinaia-pesnia-17">Козлиная песня</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/863968664199364.jpg" alt="Ласковый бродяга"></td>
-<td width="410"><a href="https://music.yandex.ru/track/863968664199364">Ласковый бродяга</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/laskovyi-brodiaga-18">Ласковый бродяга</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -613,17 +618,17 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/874233353145031.jpg" alt="Моветон"></td>
-<td width="410"><a href="https://music.yandex.ru/track/874233353145031">Моветон</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/moveton-22">Моветон</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/884040171706075.jpg" alt="Молния на бомбере"></td>
-<td width="410"><a href="https://music.yandex.ru/track/884040171706075">Молния на бомбере</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/molniia-na-bombere-4">Молния на бомбере</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/861023086387732.jpg" alt="На ул. сезам"></td>
-<td width="410"><a href="https://music.yandex.ru/track/861023086387732">На ул. сезам</a></td>
+<td width="410"><a href="https://soundcloud.com/superpechenka/na-ul-sezam">На ул. сезам</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -638,7 +643,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/801649800474782.jpg" alt="Обидка"></td>
-<td width="410"><a href="https://music.yandex.ru/track/801649800474782">Обидка</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/obidka-6">Обидка</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -648,17 +653,17 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/846077405878830.jpg" alt="Остальное приложится"></td>
-<td width="410"><a href="https://music.yandex.ru/track/846077405878830">Остальное приложится</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ostalnoe-prilozhitsia-21">Остальное приложится</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/888139136383510.jpg" alt="От нуля до нуля"></td>
-<td width="410"><a href="https://music.yandex.ru/track/888139136383510">От нуля до нуля</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ot-nulia-do-nulia-20">От нуля до нуля</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/863317813172763.jpg" alt="От пятитысячной банкноты"></td>
-<td width="410"><a href="https://music.yandex.ru/track/863317813172763">От пятитысячной банкноты</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/ot-piatitysiachnoi-banknoty-5">От пятитысячной банкноты</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -723,7 +728,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/853751401433154.jpg" alt="Причина моего ухода"></td>
-<td width="410"><a href="https://music.yandex.ru/track/853751401433154">Причина моего ухода</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/prichina-moego-ukhoda-11">Причина моего ухода</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -753,7 +758,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/876399929494429.jpg" alt="Сиськи-масиськи"></td>
-<td width="410"><a href="https://music.yandex.ru/track/876399929494429">Сиськи-масиськи</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/siski-masiski-8">Сиськи-масиськи</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -763,7 +768,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/833072286901470.jpg" alt="Соль быстрый"></td>
-<td width="410"><a href="https://music.yandex.ru/track/833072286901470">Соль быстрый</a></td>
+<td width="410"><a href="https://soundcloud.com/ultracat1/ixoefeee3gmq">Соль быстрый</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -774,11 +779,6 @@
 <tr>
 <td width="84"><img width="64" height="64" src="covers/875449174512173.jpg" alt="Сумасшедший дом"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyankinn/fk6a4rojes57">Сумасшедший дом</a></td>
-<td width="340">Овсянкин</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/826208069473979.jpg" alt="Тебе стыдно"></td>
-<td width="410"><a href="https://soundcloud.com/ovsyanken/tebe-stydno">Тебе стыдно</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -798,7 +798,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/850552054281273.jpg" alt="Хеппи мил"></td>
-<td width="410"><a href="https://music.yandex.ru/track/850552054281273">Хеппи мил</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/kheppi-mil-19">Хеппи мил</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/852014389583468.jpg" alt="Цветут ландыши"></td>
-<td width="410"><a href="https://music.yandex.ru/track/852014389583468">Цветут ландыши</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/tsvetut-landyshi-13">Цветут ландыши</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -858,12 +858,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/848630635452418.jpg" alt="Жмёт карман"></td>
-<td width="410"><a href="https://music.yandex.ru/track/848630635452418">Жмёт карман</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/zhmet-karman-3">Жмёт карман</a></td>
 <td width="340">Овсянкин feat. Сережа Лес, Пражектор</td>
 </tr>
 <tr>
-<td width="84"></td>
-<td width="410"><a href="https://music.yandex.ru/track/843577568830916">Кросс фаер</a></td>
+<td width="84"><img width="64" height="64" src="covers/843577568830916.jpg" alt="Кросс фаер"></td>
+<td width="410"><a href="https://soundcloud.com/naruto-utzumaki-804675423/kross-faer-ovsyankin-feat-xopa">Кросс фаер</a></td>
 <td width="340">Овсянкин feat. Хопа нова, Lasta</td>
 </tr>
 <tr>
@@ -946,9 +946,9 @@
 - Русское поле (2016) — 7 треков.
 - КатафалкА (2014) — 10 треков.
 - Пих-Пох (2013) — 8 треков.
-- Тебе стыдно (2017) — 1 треков.
 - Мементо мори (2017) — 19 треков.
 - Очередь в сельпо (2017) — 10 треков.
 - Патрули (2017) — 7 треков.
+- Моветон (2013) — 26 треков.
 - Дом престарелых (2011) — 14 треков.
 - Профанация (2011) — 13 треков.

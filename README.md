@@ -497,6 +497,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/804418170863753.jpg" alt="Увертюра"></td>
+<td width="410"><a href="https://music.yandex.ru/track/804418170863753">Увертюра</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/852789591025922.jpg" alt="Это уже было в симпсонах"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/eto-uzhe-bylo-v-simpsonax">Это уже было в симпсонах</a></td>
 <td width="340">Овсянкин</td>

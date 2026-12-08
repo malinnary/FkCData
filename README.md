@@ -402,6 +402,11 @@
 <td width="340">лучнадежды</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/826208069473979.jpg" alt="Тебе стыдно"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/tebe-stydno">Тебе стыдно</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/145242788.jpg" alt="ALASKA PUFFER 2"></td>
 <td width="410"><a href="https://music.yandex.ru/track/145242788">ALASKA PUFFER 2</a></td>
 <td width="340">паранойя</td>
@@ -471,3 +476,4 @@
 - Русское поле (2016) — 7 треков.
 - КатафалкА (2014) — 10 треков.
 - Пих-Пох (2013) — 8 треков.
+- Тебе стыдно (2017) — 1 треков.

@@ -151,6 +151,32 @@
           },
           "trackCount": 8,
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/700000638045121.jpg"
+        },
+        "2101603625": {
+          "id": "2101603625",
+          "title": "Тебе стыдно",
+          "year": 2017,
+          "type": "single",
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "volumes": [
+            [
+              {
+                "id": "826208069473979"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "allowPartial": true,
+            "coverKey": "eab0cc979576646d18ef81216334d98a3b49dc5f73493aad052703a69691e386",
+            "unrestored": []
+          },
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/826208069473979.jpg"
         }
       },
       "artistsInsertions": {
@@ -167,6 +193,14 @@
             {
               "releaseId": "2056182044",
               "index": 2
+            }
+          ]
+        },
+        "4622996": {
+          "albums": [
+            {
+              "releaseId": "2101603625",
+              "index": 0
             }
           ]
         }
@@ -811,6 +845,29 @@
           "title": "Лавэ",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/80082622.jpg"
         },
+        "826208069473979": {
+          "title": "Тебе стыдно",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/826208069473979.jpg",
+          "id": "826208069473979",
+          "durationMs": 132989,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2101603625",
+              "title": "Тебе стыдно",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/tebe-stydno"
+          }
+        },
         "85971537": {
           "title": "12 лет назад",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/85971537.jpg"
@@ -1258,6 +1315,11 @@
               "v": "c481167e80f1ff7f"
             },
             {
+              "id": 826208069473979,
+              "durationMs": 135700,
+              "v": "d28a38d014358621"
+            },
+            {
               "id": 85971537,
               "durationMs": 156142,
               "v": "7cb858690720daf6"
@@ -1312,6 +1374,10 @@
               "700000638045040"
             ]
           }
+        },
+        "4622996": {
+          "id": "4622996",
+          "name": "Овсянкин"
         }
       }
     }

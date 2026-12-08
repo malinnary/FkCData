@@ -427,6 +427,11 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/802422732494571.jpg" alt="В угол"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/v-ugol-12">В угол</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/823542937133987.jpg" alt="Вебкам модель"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/vebkam-model">Вебкам модель</a></td>
 <td width="340">Овсянкин</td>
@@ -438,12 +443,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/820411641289516.jpg" alt="Для глухих"></td>
-<td width="410"><a href="https://music.yandex.ru/track/820411641289516">Для глухих</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/dlia-glukhikh-7">Для глухих</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/849879461878517.jpg" alt="Инцидент"></td>
-<td width="410"><a href="https://music.yandex.ru/track/849879461878517">Инцидент</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/intsident-8">Инцидент</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -458,7 +463,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/838509808723100.jpg" alt="Минута славы"></td>
-<td width="410"><a href="https://music.yandex.ru/track/838509808723100">Минута славы</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/minuta-slavy-5">Минута славы</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -468,7 +473,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/848706350814172.jpg" alt="Пальчики оближешь"></td>
-<td width="410"><a href="https://music.yandex.ru/track/848706350814172">Пальчики оближешь</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/palchiki-oblizhesh-9">Пальчики оближешь</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -502,8 +507,23 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/876750029558951.jpg" alt="Русское поле"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/russkoe-pole-10">Русское поле</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/868982292966109.jpg" alt="Семейная драма"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/semejnaya-drama">Семейная драма</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/819822862502262.jpg" alt="Сны"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/sny-13">Сны</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/856958952530448.jpg" alt="Соль медленный"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/sol-medlennyi-2-online-audio-convertercom-3">Соль медленный</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -517,8 +537,13 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/882179350280201.jpg" alt="Телячьи нежности"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/teliachi-nezhnosti-11">Телячьи нежности</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/804418170863753.jpg" alt="Увертюра"></td>
-<td width="410"><a href="https://music.yandex.ru/track/804418170863753">Увертюра</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/uvertiura-1">Увертюра</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -527,8 +552,13 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/803757791131510.jpg" alt="Колготки"></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/kolgotki-feat-doonool-online-audio-convertercom-6">Колготки</a></td>
+<td width="340">Овсянкин &amp; Doonool</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/884286854400765.jpg" alt="Наружу"></td>
-<td width="410"><a href="https://music.yandex.ru/track/884286854400765">Наружу</a></td>
+<td width="410"><a href="https://soundcloud.com/meme-family/naruzhu-feat-pogranotriad-lp-2">Наружу</a></td>
 <td width="340">Овсянкин &amp; Погранотряд ЛП</td>
 </tr>
 <tr>
@@ -540,6 +570,11 @@
 <td width="84"><img width="64" height="64" src="covers/837273278750174.jpg" alt="Татуировки бывших одноклассников"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/tatuirovki-byvshix">Татуировки бывших одноклассников</a></td>
 <td width="340">Овсянкин feat. The Cold Dicks</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/889607741876725.jpg" alt="Прыжок в прошлое"></td>
+<td width="410"><a href="https://soundcloud.com/prbpf231aqyq/pryzhok-v-proshloe-feat">Прыжок в прошлое</a></td>
+<td width="340">Овсянкин; Сережа Лес; Lelya Petit</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/145242788.jpg" alt="ALASKA PUFFER 2"></td>
@@ -613,3 +648,4 @@
 - Пих-Пох (2013) — 8 треков.
 - Тебе стыдно (2017) — 1 треков.
 - Мементо мори (2017) — 19 треков.
+- Профанация (2011) — 13 треков.

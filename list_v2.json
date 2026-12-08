@@ -257,6 +257,68 @@
             "unrestored": []
           },
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869662784465094.jpg"
+        },
+        "2112650358": {
+          "id": "2112650358",
+          "title": "Профанация",
+          "year": 2011,
+          "type": "album",
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "volumes": [
+            [
+              {
+                "id": "804418170863753"
+              },
+              {
+                "id": "884286854400765"
+              },
+              {
+                "id": "856958952530448"
+              },
+              {
+                "id": "889607741876725"
+              },
+              {
+                "id": "838509808723100"
+              },
+              {
+                "id": "803757791131510"
+              },
+              {
+                "id": "820411641289516"
+              },
+              {
+                "id": "849879461878517"
+              },
+              {
+                "id": "848706350814172"
+              },
+              {
+                "id": "876750029558951"
+              },
+              {
+                "id": "882179350280201"
+              },
+              {
+                "id": "802422732494571"
+              },
+              {
+                "id": "819822862502262"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "allowPartial": true,
+            "coverKey": "3cf16e7eb1eb01693b6c8d86acfd4f4f9fa0ad483356b09b9198c98309d27578",
+            "unrestored": []
+          },
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/804418170863753.jpg"
         }
       },
       "artistsInsertions": {
@@ -285,6 +347,10 @@
             {
               "releaseId": "2128276896",
               "index": 1
+            },
+            {
+              "releaseId": "2112650358",
+              "index": 2
             }
           ]
         }
@@ -929,9 +995,74 @@
           "title": "Лавэ",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/80082622.jpg"
         },
+        "802422732494571": {
+          "title": "В угол",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/802422732494571.jpg",
+          "id": "802422732494571",
+          "durationMs": 87850,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/v-ugol-12"
+          }
+        },
+        "803757791131510": {
+          "title": "Колготки",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/803757791131510.jpg",
+          "id": "803757791131510",
+          "durationMs": 131239,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/kolgotki-feat-doonool-online-audio-convertercom-6"
+          }
+        },
         "804418170863753": {
           "title": "Увертюра",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/804418170863753.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/804418170863753.jpg",
+          "id": "804418170863753",
+          "durationMs": 82155,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/uvertiura-1"
+          }
         },
         "817408784663552": {
           "title": "Приходи на чаепитие",
@@ -956,9 +1087,51 @@
             "origin": "https://soundcloud.com/ovsyanken/prixodi-na-chaepitie"
           }
         },
+        "819822862502262": {
+          "title": "Сны",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/819822862502262.jpg",
+          "id": "819822862502262",
+          "durationMs": 195709,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/sny-13"
+          }
+        },
         "820411641289516": {
           "title": "Для глухих",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/820411641289516.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/820411641289516.jpg",
+          "id": "820411641289516",
+          "durationMs": 126851,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/dlia-glukhikh-7"
+          }
         },
         "823542937133987": {
           "title": "Вебкам модель",
@@ -1100,7 +1273,26 @@
         },
         "838509808723100": {
           "title": "Минута славы",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/838509808723100.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/838509808723100.jpg",
+          "id": "838509808723100",
+          "durationMs": 91376,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/minuta-slavy-5"
+          }
         },
         "843874078987929": {
           "title": "Девочка с Лиговского",
@@ -1173,11 +1365,49 @@
         },
         "848706350814172": {
           "title": "Пальчики оближешь",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/848706350814172.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/848706350814172.jpg",
+          "id": "848706350814172",
+          "durationMs": 125362,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/palchiki-oblizhesh-9"
+          }
         },
         "849879461878517": {
           "title": "Инцидент",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/849879461878517.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/849879461878517.jpg",
+          "id": "849879461878517",
+          "durationMs": 147200,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/intsident-8"
+          }
         },
         "850808310577072": {
           "title": "Мементо мори",
@@ -1246,6 +1476,29 @@
           "__fckCensor": {
             "virtual": true,
             "origin": "https://soundcloud.com/ovsyanken/pora-po-tonnelyam"
+          }
+        },
+        "856958952530448": {
+          "title": "Соль медленный",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/856958952530448.jpg",
+          "id": "856958952530448",
+          "durationMs": 151562,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/sol-medlennyi-2-online-audio-convertercom-3"
           }
         },
         "858443549486072": {
@@ -1319,6 +1572,29 @@
           "__fckCensor": {
             "virtual": true,
             "origin": "https://soundcloud.com/ovsyanken/it-passed"
+          }
+        },
+        "876750029558951": {
+          "title": "Русское поле",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/876750029558951.jpg",
+          "id": "876750029558951",
+          "durationMs": 123559,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/russkoe-pole-10"
           }
         },
         "876908055162275": {
@@ -1413,9 +1689,74 @@
             "origin": "https://soundcloud.com/ovsyanken/ovsyanka"
           }
         },
+        "882179350280201": {
+          "title": "Телячьи нежности",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/882179350280201.jpg",
+          "id": "882179350280201",
+          "durationMs": 115958,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/teliachi-nezhnosti-11"
+          }
+        },
         "884286854400765": {
           "title": "Наружу",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/884286854400765.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/884286854400765.jpg",
+          "id": "884286854400765",
+          "durationMs": 214962,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/meme-family/naruzhu-feat-pogranotriad-lp-2"
+          }
+        },
+        "889607741876725": {
+          "title": "Прыжок в прошлое",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/889607741876725.jpg",
+          "id": "889607741876725",
+          "durationMs": 206602,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2112650358",
+              "title": "Профанация",
+              "year": 2011
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/prbpf231aqyq/pryzhok-v-proshloe-feat"
+          }
         },
         "89097075": {
           "title": "Baby Mama",
@@ -1868,6 +2209,16 @@
               "v": "c481167e80f1ff7f"
             },
             {
+              "id": 802422732494571,
+              "durationMs": 87933,
+              "v": "77274f3bf9f432b7"
+            },
+            {
+              "id": 803757791131510,
+              "durationMs": 131332,
+              "v": "e9d0dfccd4f50e1c"
+            },
+            {
               "id": 804418170863753,
               "durationMs": 82245,
               "v": "7d187d0b2c5da640"
@@ -1876,6 +2227,11 @@
               "id": 817408784663552,
               "durationMs": 146149,
               "v": "ba38ad19e8766dcf"
+            },
+            {
+              "id": 819822862502262,
+              "durationMs": 195813,
+              "v": "194ac8613d064040"
             },
             {
               "id": 820411641289516,
@@ -1958,6 +2314,11 @@
               "v": "670a00b5065fa77f"
             },
             {
+              "id": 856958952530448,
+              "durationMs": 151649,
+              "v": "13e5f99c879fa34f"
+            },
+            {
               "id": 858443549486072,
               "durationMs": 82906,
               "v": "bbe900c5a1e28010"
@@ -1976,6 +2337,11 @@
               "id": 869662784465094,
               "durationMs": 173081,
               "v": "4f3fc5cedf9e079c"
+            },
+            {
+              "id": 876750029558951,
+              "durationMs": 123646,
+              "v": "47a3d47c541025e0"
             },
             {
               "id": 876908055162275,
@@ -1998,9 +2364,19 @@
               "v": "7eb1a9ccbf628743"
             },
             {
+              "id": 882179350280201,
+              "durationMs": 116053,
+              "v": "7207e219b532ddee"
+            },
+            {
               "id": 884286854400765,
               "durationMs": 215063,
               "v": "4fd9951a3143756e"
+            },
+            {
+              "id": 889607741876725,
+              "durationMs": 206648,
+              "v": "24946badc8313fe9"
             },
             {
               "id": 89097075,

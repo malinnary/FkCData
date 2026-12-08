@@ -814,6 +814,28 @@
     "approvedAt": 1796613772.10004,
     "correctedTitle": false
   },
+  "817408784663552": {
+    "title": "Приходи на чаепитие",
+    "artist": "Овсянкин",
+    "sha256": "ba38ad19e8766dcf788620382727f5cfea0e719d4780a17cde889d9ebc291837",
+    "source": "https://soundcloud.com/ovsyanken/prixodi-na-chaepitie",
+    "provider": "soundcloud",
+    "approvedAt": 1796706410.7725794,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "823542937133987": {
+    "title": "Вебкам модель",
+    "artist": "Овсянкин",
+    "sha256": "6de577389aa3825ba665bb80a4e97bddfb0276f3a4edcf3d6a23a18bc9efbf38",
+    "source": "https://soundcloud.com/ovsyanken/vebkam-model",
+    "provider": "soundcloud",
+    "approvedAt": 1796706070.0681636,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
   "826208069473979": {
     "title": "Тебе стыдно",
     "artist": "Овсянкин",
@@ -825,6 +847,127 @@
     "virtualId": true,
     "albumId": "2101603625"
   },
+  "829452612546304": {
+    "title": "DSM",
+    "artist": "Овсянкин",
+    "sha256": "a5f5505cd59650252f2bff3bb5f4f001a11087614ad3a797e78eb528c02b874e",
+    "source": "https://soundcloud.com/ovsyanken/dsm",
+    "provider": "soundcloud",
+    "approvedAt": 1796706325.7902617,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "829598212776399": {
+    "title": "Помни о..., Ч. 1",
+    "artist": "Овсянкин",
+    "sha256": "ad5c7759c1f9aea8e06264dac31f5572e7ce62c8b41683f27d8af8297213f64b",
+    "source": "https://soundcloud.com/ovsyanken/pomni-o-ch-1",
+    "provider": "soundcloud",
+    "approvedAt": 1796706089.1188486,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "832930811877902": {
+    "title": "Помни о..., Ч. 2",
+    "artist": "Овсянкин",
+    "sha256": "d3c5c7dbe3a55334f9a1419ccca6518d07d9e45d70a7b2960065e675510b72ad",
+    "source": "https://soundcloud.com/ovsyanken/pomni-o-ch-2",
+    "provider": "soundcloud",
+    "approvedAt": 1796706217.2368736,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "837273278750174": {
+    "title": "Татуировки бывших одноклассников",
+    "artist": "Овсянкин feat. The Cold Dicks",
+    "sha256": "4aad622cd7f731f0bcc272c9bcd95b0e3bd16d974441d73a243da34ece50e025",
+    "source": "https://soundcloud.com/ovsyanken/tatuirovki-byvshix",
+    "provider": "soundcloud",
+    "approvedAt": 1796706462.9741294,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "843874078987929": {
+    "title": "Девочка с Лиговского",
+    "artist": "Овсянкин feat. Dead Rave & эхопрокуренныхподъездов",
+    "sha256": "a588d4a4f9fa2bf84c9d340d2f4cb7838649312b5c8664bafba527ce1cf91706",
+    "source": "https://soundcloud.com/ovsyanken/devochka-s-ligovskogo-feat",
+    "provider": "soundcloud",
+    "approvedAt": 1796706530.200099,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "847671939106372": {
+    "title": "Карфентанил",
+    "artist": "Овсянкин",
+    "sha256": "a981f91a564390e059fd8d55a3da48c7bc97c3ab47326fd541942d179775f2ab",
+    "source": "https://soundcloud.com/ovsyanken/karfentanil",
+    "provider": "soundcloud",
+    "approvedAt": 1796706197.6174338,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "848615200361878": {
+    "title": "Всё началось с любопытства",
+    "artist": "Овсянкин",
+    "sha256": "aa1887daf7dfc0c91ba8627cf0ee4fa45a9d7a4213de624b944a924a49478336",
+    "source": "https://soundcloud.com/ovsyanken/vsyo-nachalos-s-lyubopytstva",
+    "provider": "soundcloud",
+    "approvedAt": 1796706367.9980638,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "850808310577072": {
+    "title": "Мементо мори",
+    "artist": "Овсянкин",
+    "sha256": "bf69aae0a83b98904e0643c3bcbdd8ced2fa2fefdd22eb44bd2403fb46f4ef80",
+    "source": "https://soundcloud.com/ovsyanken/memento-mori",
+    "provider": "soundcloud",
+    "approvedAt": 1796706240.9983134,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "852789591025922": {
+    "title": "Это уже было в симпсонах",
+    "artist": "Овсянкин",
+    "sha256": "8eae34162cddaf0bedd86f74bebda3d4b6e4787f414440e3664acec3374c090f",
+    "source": "https://soundcloud.com/ovsyanken/eto-uzhe-bylo-v-simpsonax",
+    "provider": "soundcloud",
+    "approvedAt": 1796706173.7507515,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "855368454133736": {
+    "title": "Пора по тоннелям",
+    "artist": "Овсянкин",
+    "sha256": "670a00b5065fa77fd4c9904e8ab0d5b4330299bdb6a8a726ccabf9e79b8a4d4c",
+    "source": "https://soundcloud.com/ovsyanken/pora-po-tonnelyam",
+    "provider": "soundcloud",
+    "approvedAt": 1796706263.8898096,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "858443549486072": {
+    "title": "Помни о..., Ч. 3",
+    "artist": "Овсянкин",
+    "sha256": "bbe900c5a1e2801075c2d17d467157f9981b5179052d21076dbed7cda15896d3",
+    "source": "https://soundcloud.com/ovsyanken/pomni-o-ch-3",
+    "provider": "soundcloud",
+    "approvedAt": 1796706300.9674757,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
   "85971537": {
     "title": "12 лет назад",
     "artist": "SEEMEE",
@@ -833,6 +976,72 @@
     "provider": "soundcloud",
     "approvedAt": 1796701881.6895616,
     "correctedTitle": false
+  },
+  "868982292966109": {
+    "title": "Семейная драма",
+    "artist": "Овсянкин",
+    "sha256": "5ed7fd4ff5ec39b7f0282fe38f4d43b1135a240e54845a0f9b51d9fc087e83f4",
+    "source": "https://soundcloud.com/ovsyanken/semejnaya-drama",
+    "provider": "soundcloud",
+    "approvedAt": 1796706109.4530153,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "869662784465094": {
+    "title": "It Passed",
+    "artist": "Овсянкин",
+    "sha256": "4f3fc5cedf9e079c4f4933f7f462af631a2fe1eca0a5235e8b6e0780be543195",
+    "source": "https://soundcloud.com/ovsyanken/it-passed",
+    "provider": "soundcloud",
+    "approvedAt": 1796706050.1429214,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "876908055162275": {
+    "title": "Broken",
+    "artist": "Овсянкин",
+    "sha256": "440a59ff0687cc568d33474d43ad6158b84dd316223adfcdd9c79bd56c69b45c",
+    "source": "https://soundcloud.com/ovsyanken/broken",
+    "provider": "soundcloud",
+    "approvedAt": 1796706483.972645,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "878027200608031": {
+    "title": "Тебе стыдно",
+    "artist": "Овсянкин",
+    "sha256": "e09a9a08feea6253e22f965f630ecea71803c701b71f20ba4237e802afb3cf8b",
+    "source": "https://soundcloud.com/ovsyanken/tebe-stydno",
+    "provider": "soundcloud",
+    "approvedAt": 1796706388.1820538,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "878960049520303": {
+    "title": "Пожелтевший",
+    "artist": "Овсянкин",
+    "sha256": "88a42fa0149232f8818d3222a649b576a0c249b1268a3a86da9d53ff2e846fbf",
+    "source": "https://soundcloud.com/ovsyanken/pozheltevshij",
+    "provider": "soundcloud",
+    "approvedAt": 1796706134.2715523,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
+  },
+  "879631487361179": {
+    "title": "Овсянка",
+    "artist": "Овсянкин",
+    "sha256": "7eb1a9ccbf628743ba2e8b59ae31dd76ae30f04c158bcaf395895ee803e020e0",
+    "source": "https://soundcloud.com/ovsyanken/ovsyanka",
+    "provider": "soundcloud",
+    "approvedAt": 1796706434.215511,
+    "correctedTitle": false,
+    "virtualId": true,
+    "albumId": "2128276896"
   },
   "89097075": {
     "title": "Baby Mama",

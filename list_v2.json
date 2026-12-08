@@ -177,6 +177,86 @@
             "unrestored": []
           },
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/826208069473979.jpg"
+        },
+        "2128276896": {
+          "id": "2128276896",
+          "title": "Мементо мори",
+          "year": 2017,
+          "type": "album",
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "volumes": [
+            [
+              {
+                "id": "869662784465094"
+              },
+              {
+                "id": "823542937133987"
+              },
+              {
+                "id": "829598212776399"
+              },
+              {
+                "id": "868982292966109"
+              },
+              {
+                "id": "878960049520303"
+              },
+              {
+                "id": "852789591025922"
+              },
+              {
+                "id": "847671939106372"
+              },
+              {
+                "id": "832930811877902"
+              },
+              {
+                "id": "850808310577072"
+              },
+              {
+                "id": "837273278750174"
+              },
+              {
+                "id": "855368454133736"
+              },
+              {
+                "id": "858443549486072"
+              },
+              {
+                "id": "876908055162275"
+              },
+              {
+                "id": "829452612546304"
+              },
+              {
+                "id": "843874078987929"
+              },
+              {
+                "id": "848615200361878"
+              },
+              {
+                "id": "878027200608031"
+              },
+              {
+                "id": "817408784663552"
+              },
+              {
+                "id": "879631487361179"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "allowPartial": true,
+            "coverKey": "81e8bf036a6c1c2952395301148b68cac212807fab5b2be94ba6d0a756cf147a",
+            "unrestored": []
+          },
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869662784465094.jpg"
         }
       },
       "artistsInsertions": {
@@ -201,6 +281,10 @@
             {
               "releaseId": "2101603625",
               "index": 0
+            },
+            {
+              "releaseId": "2128276896",
+              "index": 1
             }
           ]
         }
@@ -845,6 +929,52 @@
           "title": "Лавэ",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/80082622.jpg"
         },
+        "817408784663552": {
+          "title": "Приходи на чаепитие",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/817408784663552.jpg",
+          "id": "817408784663552",
+          "durationMs": 146051,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/prixodi-na-chaepitie"
+          }
+        },
+        "823542937133987": {
+          "title": "Вебкам модель",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/823542937133987.jpg",
+          "id": "823542937133987",
+          "durationMs": 137805,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/vebkam-model"
+          }
+        },
         "826208069473979": {
           "title": "Тебе стыдно",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/826208069473979.jpg",
@@ -868,9 +998,400 @@
             "origin": "https://soundcloud.com/ovsyanken/tebe-stydno"
           }
         },
+        "829452612546304": {
+          "title": "DSM",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/829452612546304.jpg",
+          "id": "829452612546304",
+          "durationMs": 173799,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/dsm"
+          }
+        },
+        "829598212776399": {
+          "title": "Помни о..., Ч. 1",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/829598212776399.jpg",
+          "id": "829598212776399",
+          "durationMs": 81862,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/pomni-o-ch-1"
+          }
+        },
+        "832930811877902": {
+          "title": "Помни о..., Ч. 2",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/832930811877902.jpg",
+          "id": "832930811877902",
+          "durationMs": 109515,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/pomni-o-ch-2"
+          }
+        },
+        "837273278750174": {
+          "title": "Татуировки бывших одноклассников",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/837273278750174.jpg",
+          "id": "837273278750174",
+          "durationMs": 306143,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/tatuirovki-byvshix"
+          }
+        },
+        "843874078987929": {
+          "title": "Девочка с Лиговского",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/843874078987929.jpg",
+          "id": "843874078987929",
+          "durationMs": 271612,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/devochka-s-ligovskogo-feat"
+          }
+        },
+        "847671939106372": {
+          "title": "Карфентанил",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/847671939106372.jpg",
+          "id": "847671939106372",
+          "durationMs": 228416,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/karfentanil"
+          }
+        },
+        "848615200361878": {
+          "title": "Всё началось с любопытства",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/848615200361878.jpg",
+          "id": "848615200361878",
+          "durationMs": 217015,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/vsyo-nachalos-s-lyubopytstva"
+          }
+        },
+        "850808310577072": {
+          "title": "Мементо мори",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/850808310577072.jpg",
+          "id": "850808310577072",
+          "durationMs": 206522,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/memento-mori"
+          }
+        },
+        "852789591025922": {
+          "title": "Это уже было в симпсонах",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/852789591025922.jpg",
+          "id": "852789591025922",
+          "durationMs": 150622,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/eto-uzhe-bylo-v-simpsonax"
+          }
+        },
+        "855368454133736": {
+          "title": "Пора по тоннелям",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/855368454133736.jpg",
+          "id": "855368454133736",
+          "durationMs": 166141,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/pora-po-tonnelyam"
+          }
+        },
+        "858443549486072": {
+          "title": "Помни о..., Ч. 3",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/858443549486072.jpg",
+          "id": "858443549486072",
+          "durationMs": 82808,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/pomni-o-ch-3"
+          }
+        },
         "85971537": {
           "title": "12 лет назад",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/85971537.jpg"
+        },
+        "868982292966109": {
+          "title": "Семейная драма",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/868982292966109.jpg",
+          "id": "868982292966109",
+          "durationMs": 101732,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/semejnaya-drama"
+          }
+        },
+        "869662784465094": {
+          "title": "It Passed",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869662784465094.jpg",
+          "id": "869662784465094",
+          "durationMs": 172990,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/it-passed"
+          }
+        },
+        "876908055162275": {
+          "title": "Broken",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/876908055162275.jpg",
+          "id": "876908055162275",
+          "durationMs": 115624,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/broken"
+          }
+        },
+        "878027200608031": {
+          "title": "Тебе стыдно",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/878027200608031.jpg",
+          "id": "878027200608031",
+          "durationMs": 135591,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/tebe-stydno"
+          }
+        },
+        "878960049520303": {
+          "title": "Пожелтевший",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/878960049520303.jpg",
+          "id": "878960049520303",
+          "durationMs": 174463,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/pozheltevshij"
+          }
+        },
+        "879631487361179": {
+          "title": "Овсянка",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/879631487361179.jpg",
+          "id": "879631487361179",
+          "durationMs": 169550,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2128276896",
+              "title": "Мементо мори",
+              "year": 2017
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloud.com/ovsyanken/ovsyanka"
+          }
         },
         "89097075": {
           "title": "Baby Mama",
@@ -1323,14 +1844,109 @@
               "v": "c481167e80f1ff7f"
             },
             {
+              "id": 817408784663552,
+              "durationMs": 146149,
+              "v": "ba38ad19e8766dcf"
+            },
+            {
+              "id": 823542937133987,
+              "durationMs": 137894,
+              "v": "6de577389aa3825b"
+            },
+            {
               "id": 826208069473979,
               "durationMs": 135700,
               "v": "d28a38d014358621"
             },
             {
+              "id": 829452612546304,
+              "durationMs": 173891,
+              "v": "a5f5505cd5965025"
+            },
+            {
+              "id": 829598212776399,
+              "durationMs": 81966,
+              "v": "ad5c7759c1f9aea8"
+            },
+            {
+              "id": 832930811877902,
+              "durationMs": 109603,
+              "v": "d3c5c7dbe3a55334"
+            },
+            {
+              "id": 837273278750174,
+              "durationMs": 306253,
+              "v": "4aad622cd7f731f0"
+            },
+            {
+              "id": 843874078987929,
+              "durationMs": 271719,
+              "v": "a588d4a4f9fa2bf8"
+            },
+            {
+              "id": 847671939106372,
+              "durationMs": 228513,
+              "v": "a981f91a564390e0"
+            },
+            {
+              "id": 848615200361878,
+              "durationMs": 217123,
+              "v": "aa1887daf7dfc0c9"
+            },
+            {
+              "id": 850808310577072,
+              "durationMs": 206622,
+              "v": "bf69aae0a83b9890"
+            },
+            {
+              "id": 852789591025922,
+              "durationMs": 150720,
+              "v": "8eae34162cddaf0b"
+            },
+            {
+              "id": 855368454133736,
+              "durationMs": 166237,
+              "v": "670a00b5065fa77f"
+            },
+            {
+              "id": 858443549486072,
+              "durationMs": 82906,
+              "v": "bbe900c5a1e28010"
+            },
+            {
               "id": 85971537,
               "durationMs": 156142,
               "v": "7cb858690720daf6"
+            },
+            {
+              "id": 868982292966109,
+              "durationMs": 101819,
+              "v": "5ed7fd4ff5ec39b7"
+            },
+            {
+              "id": 869662784465094,
+              "durationMs": 173081,
+              "v": "4f3fc5cedf9e079c"
+            },
+            {
+              "id": 876908055162275,
+              "durationMs": 115716,
+              "v": "440a59ff0687cc56"
+            },
+            {
+              "id": 878027200608031,
+              "durationMs": 135700,
+              "v": "e09a9a08feea6253"
+            },
+            {
+              "id": 878960049520303,
+              "durationMs": 174570,
+              "v": "88a42fa0149232f8"
+            },
+            {
+              "id": 879631487361179,
+              "durationMs": 169659,
+              "v": "7eb1a9ccbf628743"
             },
             {
               "id": 89097075,

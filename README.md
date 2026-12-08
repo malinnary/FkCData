@@ -412,9 +412,104 @@
 <td width="340">лучнадежды</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/876908055162275.jpg" alt="Broken"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/broken">Broken</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/829452612546304.jpg" alt="DSM"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/dsm">DSM</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/869662784465094.jpg" alt="It Passed"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/it-passed">It Passed</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/823542937133987.jpg" alt="Вебкам модель"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/vebkam-model">Вебкам модель</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/848615200361878.jpg" alt="Всё началось с любопытства"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/vsyo-nachalos-s-lyubopytstva">Всё началось с любопытства</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/847671939106372.jpg" alt="Карфентанил"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/karfentanil">Карфентанил</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/850808310577072.jpg" alt="Мементо мори"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/memento-mori">Мементо мори</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/879631487361179.jpg" alt="Овсянка"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/ovsyanka">Овсянка</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/878960049520303.jpg" alt="Пожелтевший"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/pozheltevshij">Пожелтевший</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/829598212776399.jpg" alt="Помни о..., Ч. 1"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/pomni-o-ch-1">Помни о..., Ч. 1</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/832930811877902.jpg" alt="Помни о..., Ч. 2"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/pomni-o-ch-2">Помни о..., Ч. 2</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/858443549486072.jpg" alt="Помни о..., Ч. 3"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/pomni-o-ch-3">Помни о..., Ч. 3</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/855368454133736.jpg" alt="Пора по тоннелям"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/pora-po-tonnelyam">Пора по тоннелям</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/817408784663552.jpg" alt="Приходи на чаепитие"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/prixodi-na-chaepitie">Приходи на чаепитие</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/868982292966109.jpg" alt="Семейная драма"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/semejnaya-drama">Семейная драма</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/826208069473979.jpg" alt="Тебе стыдно"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/tebe-stydno">Тебе стыдно</a></td>
 <td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/878027200608031.jpg" alt="Тебе стыдно"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/tebe-stydno">Тебе стыдно</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/852789591025922.jpg" alt="Это уже было в симпсонах"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/eto-uzhe-bylo-v-simpsonax">Это уже было в симпсонах</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/843874078987929.jpg" alt="Девочка с Лиговского"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/devochka-s-ligovskogo-feat">Девочка с Лиговского</a></td>
+<td width="340">Овсянкин feat. Dead Rave &amp; эхопрокуренныхподъездов</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/837273278750174.jpg" alt="Татуировки бывших одноклассников"></td>
+<td width="410"><a href="https://soundcloud.com/ovsyanken/tatuirovki-byvshix">Татуировки бывших одноклассников</a></td>
+<td width="340">Овсянкин feat. The Cold Dicks</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/145242788.jpg" alt="ALASKA PUFFER 2"></td>
@@ -487,3 +582,4 @@
 - КатафалкА (2014) — 10 треков.
 - Пих-Пох (2013) — 8 треков.
 - Тебе стыдно (2017) — 1 треков.
+- Мементо мори (2017) — 19 треков.

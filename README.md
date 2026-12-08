@@ -438,12 +438,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/828573820199579.jpg" alt="Bar-hopping"></td>
-<td width="410"><a href="https://music.yandex.ru/track/828573820199579">Bar-hopping</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/828573820199579/d19796fc7efc299cae602080db38327911fe7ab95690cdd961bc812679c0e67f">Bar-hopping</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/888644822932985.jpg" alt="BG"></td>
-<td width="410"><a href="https://music.yandex.ru/track/888644822932985">BG</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/888644822932985/5b54f355f02d19f227406af2a815c36d63bfd459cb52169948b595f958c27769">BG</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -463,7 +463,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/849910873549476.jpg" alt="ORGANIC SWEAT FREESTYLE"></td>
-<td width="410"><a href="https://music.yandex.ru/track/849910873549476">ORGANIC SWEAT FREESTYLE</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/849910873549476/e634a0ca003ce3c37bf50a1c67927c7d40d3f3b7e483f386b191e47d1f92dad4">ORGANIC SWEAT FREESTYLE</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -473,12 +473,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/870495648447912.jpg" alt="Sour beer"></td>
-<td width="410"><a href="https://music.yandex.ru/track/870495648447912">Sour beer</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/870495648447912/ea89aedfe50dc0a768db9fa14c8bef83e337c79e7f1402f7a1efcbc93df134d7">Sour beer</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/859275390328647.jpg" alt="Summer background OST"></td>
-<td width="410"><a href="https://music.yandex.ru/track/859275390328647">Summer background OST</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/859275390328647/481fd43463fa8fbe6686bc2f0d503842a4e51789e02611a402d6f192c9d75292">Summer background OST</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -498,7 +498,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/808005573902283.jpg" alt="Бесконечный отельный отдых (Верлибр)"></td>
-<td width="410"><a href="https://music.yandex.ru/track/808005573902283">Бесконечный отельный отдых (Верлибр)</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/808005573902283/c7fa607c163fa5d56000bb3640b4d900091813429eec625cfc68b786c19f5301">Бесконечный отельный отдых (Верлибр)</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/862912556372379.jpg" alt="Дождь (Верлибр)"></td>
-<td width="410"><a href="https://music.yandex.ru/track/862912556372379">Дождь (Верлибр)</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/862912556372379/419de605e1dd285aed51ca4fac55f92f8ff02f551f907e36625fa5af82e70797">Дождь (Верлибр)</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/856295316187688.jpg" alt="Е сега вече ми се еба майката freestyle"></td>
-<td width="410"><a href="https://music.yandex.ru/track/856295316187688">Е сега вече ми се еба майката freestyle</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/856295316187688/5961eef4b630d1d2c348b4f6dc39c2412105a16ffae12d68464a586186f54c9f">Е сега вече ми се еба майката freestyle</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/806400381344599.jpg" alt="Курортный город"></td>
-<td width="410"><a href="https://music.yandex.ru/track/806400381344599">Курортный город</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/806400381344599/f7e0c95fc8948681349c5917fa78e940851ce778153eae45ed44c58bb73bcb01">Курортный город</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/889686297690735.jpg" alt="Похмельный судья"></td>
-<td width="410"><a href="https://music.yandex.ru/track/889686297690735">Похмельный судья</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/889686297690735/0b5eda47912ac6b24bdeaec5d400b9e2fc98f60d01308752fd6e26bc8289bf03">Похмельный судья</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -843,7 +843,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/818782287109886.jpg" alt="Туалет у бассейна"></td>
-<td width="410"><a href="https://music.yandex.ru/track/818782287109886">Туалет у бассейна</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/818782287109886/481040685aa3f942a43e2fa894562d8a3197fb03f155002bfc5160380628c04e">Туалет у бассейна</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -853,7 +853,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/841715556831231.jpg" alt="Утро"></td>
-<td width="410"><a href="https://music.yandex.ru/track/841715556831231">Утро</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/841715556831231/7482f424948e13de09530f138a33ee49713b9294b1b088f857508ebd169b2c9c">Утро</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -888,12 +888,12 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/843632830260145.jpg" alt="Балканское солнце"></td>
-<td width="410"><a href="https://music.yandex.ru/track/843632830260145">Балканское солнце</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/843632830260145/cb4bd7ae35abbab6b55bbb2234e3c7d7a635d1c2b9e9af82a42929f5cdd0b29b">Балканское солнце</a></td>
 <td width="340">Овсянкин &amp; Ваня Айван</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/837282692286251.jpg" alt="Страх и омраза в област Варна"></td>
-<td width="410"><a href="https://music.yandex.ru/track/837282692286251">Страх и омраза в област Варна</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/837282692286251/7d77fcbc769c55f37ba58288610eb2a8095187724dda007b23e559ae86272614">Страх и омраза в област Варна</a></td>
 <td width="340">Овсянкин &amp; Ваня Айван</td>
 </tr>
 <tr>
@@ -903,7 +903,7 @@
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/869119288678900.jpg" alt="Боюсь (remix)"></td>
-<td width="410"><a href="https://music.yandex.ru/track/869119288678900">Боюсь (remix)</a></td>
+<td width="410"><a href="https://soundcloudexport.ssq.gripe/api/albums/audio-files/869119288678900/f0656896699fd463cc6e4a2f10baaf73a27b6c5b356b404338f9b62a88fbb3f9">Боюсь (remix)</a></td>
 <td width="340">Овсянкин &amp; полья</td>
 </tr>
 <tr>
@@ -1027,3 +1027,4 @@
 - Моветон (2013) — 26 треков.
 - Дом престарелых (2011) — 14 треков.
 - Профанация (2011) — 13 треков.
+- Бесконечный отельный отдых (2024) — 15 треков.

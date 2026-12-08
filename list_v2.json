@@ -556,6 +556,74 @@
             "unrestored": []
           },
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/804418170863753.jpg"
+        },
+        "2115953795": {
+          "id": "2115953795",
+          "title": "Бесконечный отельный отдых",
+          "year": 2024,
+          "type": "album",
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "volumes": [
+            [
+              {
+                "id": "870495648447912"
+              },
+              {
+                "id": "843632830260145"
+              },
+              {
+                "id": "849910873549476"
+              },
+              {
+                "id": "808005573902283"
+              },
+              {
+                "id": "806400381344599"
+              },
+              {
+                "id": "818782287109886"
+              },
+              {
+                "id": "841715556831231"
+              },
+              {
+                "id": "856295316187688"
+              },
+              {
+                "id": "862912556372379"
+              },
+              {
+                "id": "828573820199579"
+              },
+              {
+                "id": "837282692286251"
+              },
+              {
+                "id": "869119288678900"
+              },
+              {
+                "id": "889686297690735"
+              },
+              {
+                "id": "888644822932985"
+              },
+              {
+                "id": "859275390328647"
+              }
+            ]
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "allowPartial": true,
+            "coverKey": "b315ee1a5d267f2f4125c0b3b8bd150f6346bfdca7a3c2ba8a4336bf31934a2d",
+            "unrestored": []
+          },
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/870495648447912.jpg"
         }
       },
       "artistsInsertions": {
@@ -600,6 +668,10 @@
             {
               "releaseId": "2112650358",
               "index": 5
+            },
+            {
+              "releaseId": "2115953795",
+              "index": 6
             }
           ]
         }
@@ -1446,11 +1518,49 @@
         },
         "806400381344599": {
           "title": "Курортный город",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/806400381344599.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/806400381344599.jpg",
+          "id": "806400381344599",
+          "durationMs": 192308,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/806400381344599/f7e0c95fc8948681349c5917fa78e940851ce778153eae45ed44c58bb73bcb01"
+          }
         },
         "808005573902283": {
           "title": "Бесконечный отельный отдых (Верлибр)",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/808005573902283.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/808005573902283.jpg",
+          "id": "808005573902283",
+          "durationMs": 172936,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/808005573902283/c7fa607c163fa5d56000bb3640b4d900091813429eec625cfc68b786c19f5301"
+          }
         },
         "808589911577172": {
           "title": "Баребухи - Remix",
@@ -1638,7 +1748,26 @@
         },
         "818782287109886": {
           "title": "Туалет у бассейна",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/818782287109886.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/818782287109886.jpg",
+          "id": "818782287109886",
+          "durationMs": 91701,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/818782287109886/481040685aa3f942a43e2fa894562d8a3197fb03f155002bfc5160380628c04e"
+          }
         },
         "819822862502262": {
           "title": "Сны",
@@ -1895,7 +2024,26 @@
         },
         "828573820199579": {
           "title": "Bar-hopping",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/828573820199579.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/828573820199579.jpg",
+          "id": "828573820199579",
+          "durationMs": 178527,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/828573820199579/d19796fc7efc299cae602080db38327911fe7ab95690cdd961bc812679c0e67f"
+          }
         },
         "829452612546304": {
           "title": "DSM",
@@ -2129,7 +2277,26 @@
         },
         "837282692286251": {
           "title": "Страх и омраза в област Варна",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/837282692286251.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/837282692286251.jpg",
+          "id": "837282692286251",
+          "durationMs": 183917,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/837282692286251/7d77fcbc769c55f37ba58288610eb2a8095187724dda007b23e559ae86272614"
+          }
         },
         "838195338202580": {
           "title": "Дом престарелых - Intro",
@@ -2179,7 +2346,26 @@
         },
         "841715556831231": {
           "title": "Утро",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/841715556831231.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/841715556831231.jpg",
+          "id": "841715556831231",
+          "durationMs": 142541,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/841715556831231/7482f424948e13de09530f138a33ee49713b9294b1b088f857508ebd169b2c9c"
+          }
         },
         "842049888855236": {
           "title": "Вечер, проспект, встреча",
@@ -2252,7 +2438,26 @@
         },
         "843632830260145": {
           "title": "Балканское солнце",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/843632830260145.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/843632830260145.jpg",
+          "id": "843632830260145",
+          "durationMs": 224911,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/843632830260145/cb4bd7ae35abbab6b55bbb2234e3c7d7a635d1c2b9e9af82a42929f5cdd0b29b"
+          }
         },
         "843874078987929": {
           "title": "Девочка с Лиговского",
@@ -2440,7 +2645,26 @@
         },
         "849910873549476": {
           "title": "ORGANIC SWEAT FREESTYLE",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/849910873549476.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/849910873549476.jpg",
+          "id": "849910873549476",
+          "durationMs": 210950,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/849910873549476/e634a0ca003ce3c37bf50a1c67927c7d40d3f3b7e483f386b191e47d1f92dad4"
+          }
         },
         "850552054281273": {
           "title": "Хеппи мил",
@@ -2628,7 +2852,26 @@
         },
         "856295316187688": {
           "title": "Е сега вече ми се еба майката freestyle",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/856295316187688.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/856295316187688.jpg",
+          "id": "856295316187688",
+          "durationMs": 158263,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/856295316187688/5961eef4b630d1d2c348b4f6dc39c2412105a16ffae12d68464a586186f54c9f"
+          }
         },
         "856958952530448": {
           "title": "Соль медленный",
@@ -2678,7 +2921,26 @@
         },
         "859275390328647": {
           "title": "Summer background OST",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/859275390328647.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/859275390328647.jpg",
+          "id": "859275390328647",
+          "durationMs": 135011,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/859275390328647/481fd43463fa8fbe6686bc2f0d503842a4e51789e02611a402d6f192c9d75292"
+          }
         },
         "85971537": {
           "title": "12 лет назад",
@@ -2732,7 +2994,26 @@
         },
         "862912556372379": {
           "title": "Дождь (Верлибр)",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/862912556372379.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/862912556372379.jpg",
+          "id": "862912556372379",
+          "durationMs": 64803,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/862912556372379/419de605e1dd285aed51ca4fac55f92f8ff02f551f907e36625fa5af82e70797"
+          }
         },
         "863317813172763": {
           "title": "От пятитысячной банкноты",
@@ -2851,7 +3132,26 @@
         },
         "869119288678900": {
           "title": "Боюсь (remix)",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869119288678900.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/869119288678900.jpg",
+          "id": "869119288678900",
+          "durationMs": 203103,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/869119288678900/f0656896699fd463cc6e4a2f10baaf73a27b6c5b356b404338f9b62a88fbb3f9"
+          }
         },
         "869662784465094": {
           "title": "It Passed",
@@ -2878,7 +3178,26 @@
         },
         "870495648447912": {
           "title": "Sour beer",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/870495648447912.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/870495648447912.jpg",
+          "id": "870495648447912",
+          "durationMs": 131774,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/870495648447912/ea89aedfe50dc0a768db9fa14c8bef83e337c79e7f1402f7a1efcbc93df134d7"
+          }
         },
         "874233353145031": {
           "title": "Моветон",
@@ -3342,7 +3661,26 @@
         },
         "888644822932985": {
           "title": "BG",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/888644822932985.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/888644822932985.jpg",
+          "id": "888644822932985",
+          "durationMs": 341493,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/888644822932985/5b54f355f02d19f227406af2a815c36d63bfd459cb52169948b595f958c27769"
+          }
         },
         "889607741876725": {
           "title": "Прыжок в прошлое",
@@ -3369,7 +3707,26 @@
         },
         "889686297690735": {
           "title": "Похмельный судья",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/889686297690735.jpg"
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/889686297690735.jpg",
+          "id": "889686297690735",
+          "durationMs": 150474,
+          "artists": [
+            {
+              "id": "4622996",
+              "name": "Овсянкин"
+            }
+          ],
+          "albums": [
+            {
+              "id": "2115953795",
+              "title": "Бесконечный отельный отдых",
+              "year": 2024
+            }
+          ],
+          "__fckCensor": {
+            "virtual": true,
+            "origin": "https://soundcloudexport.ssq.gripe/api/albums/audio-files/889686297690735/0b5eda47912ac6b24bdeaec5d400b9e2fc98f60d01308752fd6e26bc8289bf03"
+          }
         },
         "89097075": {
           "title": "Baby Mama",

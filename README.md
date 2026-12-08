@@ -437,6 +437,16 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/820411641289516.jpg" alt="Для глухих"></td>
+<td width="410"><a href="https://music.yandex.ru/track/820411641289516">Для глухих</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/849879461878517.jpg" alt="Инцидент"></td>
+<td width="410"><a href="https://music.yandex.ru/track/849879461878517">Инцидент</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/847671939106372.jpg" alt="Карфентанил"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/karfentanil">Карфентанил</a></td>
 <td width="340">Овсянкин</td>
@@ -447,8 +457,18 @@
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/838509808723100.jpg" alt="Минута славы"></td>
+<td width="410"><a href="https://music.yandex.ru/track/838509808723100">Минута славы</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/879631487361179.jpg" alt="Овсянка"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/ovsyanka">Овсянка</a></td>
+<td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/848706350814172.jpg" alt="Пальчики оближешь"></td>
+<td width="410"><a href="https://music.yandex.ru/track/848706350814172">Пальчики оближешь</a></td>
 <td width="340">Овсянкин</td>
 </tr>
 <tr>
@@ -505,6 +525,11 @@
 <td width="84"><img width="64" height="64" src="covers/852789591025922.jpg" alt="Это уже было в симпсонах"></td>
 <td width="410"><a href="https://soundcloud.com/ovsyanken/eto-uzhe-bylo-v-simpsonax">Это уже было в симпсонах</a></td>
 <td width="340">Овсянкин</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/884286854400765.jpg" alt="Наружу"></td>
+<td width="410"><a href="https://music.yandex.ru/track/884286854400765">Наружу</a></td>
+<td width="340">Овсянкин &amp; Погранотряд ЛП</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/843874078987929.jpg" alt="Девочка с Лиговского"></td>

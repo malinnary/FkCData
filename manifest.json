@@ -834,6 +834,15 @@
     "virtualId": true,
     "albumId": "2128276896"
   },
+  "820411641289516": {
+    "title": "Для глухих",
+    "artist": "Овсянкин",
+    "sha256": "c07b73170514d21b8aaeddf59eecedfe7ec8567c9ace097ab9904fb7d6256f23",
+    "source": "https://soundcloud.com/meme-family/dlia-glukhikh-7",
+    "provider": "soundcloud",
+    "approvedAt": 1796707230.9835155,
+    "correctedTitle": false
+  },
   "823542937133987": {
     "title": "Вебкам модель",
     "artist": "Овсянкин",
@@ -900,6 +909,15 @@
     "virtualId": true,
     "albumId": "2128276896"
   },
+  "838509808723100": {
+    "title": "Минута славы",
+    "artist": "Овсянкин",
+    "sha256": "bcea2dff75b96ca496dabf87f257669c6f5d86a9154409e48c0462e8032a8f6d",
+    "source": "https://soundcloud.com/meme-family/minuta-slavy-5",
+    "provider": "soundcloud",
+    "approvedAt": 1796707207.6369057,
+    "correctedTitle": false
+  },
   "843874078987929": {
     "title": "Девочка с Лиговского",
     "artist": "Овсянкин feat. Dead Rave & эхопрокуренныхподъездов",
@@ -932,6 +950,24 @@
     "correctedTitle": false,
     "virtualId": true,
     "albumId": "2128276896"
+  },
+  "848706350814172": {
+    "title": "Пальчики оближешь",
+    "artist": "Овсянкин",
+    "sha256": "df3a58e2cb6466073298e85a42cb959de7d8d04316bc6ebf6a232d7008e1a6df",
+    "source": "https://soundcloud.com/meme-family/palchiki-oblizhesh-9",
+    "provider": "soundcloud",
+    "approvedAt": 1796707277.6101236,
+    "correctedTitle": false
+  },
+  "849879461878517": {
+    "title": "Инцидент",
+    "artist": "Овсянкин",
+    "sha256": "8bf5ffc2741d14ca2ca634f082903302931ba0f4fe40d0c1dc96f46a2b27d001",
+    "source": "https://soundcloud.com/meme-family/intsident-8",
+    "provider": "soundcloud",
+    "approvedAt": 1796707257.370633,
+    "correctedTitle": false
   },
   "850808310577072": {
     "title": "Мементо мори",
@@ -1051,6 +1087,15 @@
     "correctedTitle": false,
     "virtualId": true,
     "albumId": "2128276896"
+  },
+  "884286854400765": {
+    "title": "Наружу",
+    "artist": "Овсянкин & Погранотряд ЛП",
+    "sha256": "4fd9951a3143756e9cc761108950a47f046535185f95a41c130af9760077d654",
+    "source": "https://soundcloud.com/meme-family/naruzhu-feat-pogranotriad-lp-2",
+    "provider": "soundcloud",
+    "approvedAt": 1796707188.282293,
+    "correctedTitle": false
   },
   "89097075": {
     "title": "Baby Mama",

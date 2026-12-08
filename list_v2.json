@@ -956,6 +956,10 @@
             "origin": "https://soundcloud.com/ovsyanken/prixodi-na-chaepitie"
           }
         },
+        "820411641289516": {
+          "title": "Для глухих",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/820411641289516.jpg"
+        },
         "823542937133987": {
           "title": "Вебкам модель",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/823542937133987.jpg",
@@ -1094,6 +1098,10 @@
             "origin": "https://soundcloud.com/ovsyanken/tatuirovki-byvshix"
           }
         },
+        "838509808723100": {
+          "title": "Минута славы",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/838509808723100.jpg"
+        },
         "843874078987929": {
           "title": "Девочка с Лиговского",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/843874078987929.jpg",
@@ -1162,6 +1170,14 @@
             "virtual": true,
             "origin": "https://soundcloud.com/ovsyanken/vsyo-nachalos-s-lyubopytstva"
           }
+        },
+        "848706350814172": {
+          "title": "Пальчики оближешь",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/848706350814172.jpg"
+        },
+        "849879461878517": {
+          "title": "Инцидент",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/849879461878517.jpg"
         },
         "850808310577072": {
           "title": "Мементо мори",
@@ -1396,6 +1412,10 @@
             "virtual": true,
             "origin": "https://soundcloud.com/ovsyanken/ovsyanka"
           }
+        },
+        "884286854400765": {
+          "title": "Наружу",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/884286854400765.jpg"
         },
         "89097075": {
           "title": "Baby Mama",
@@ -1858,6 +1878,11 @@
               "v": "ba38ad19e8766dcf"
             },
             {
+              "id": 820411641289516,
+              "durationMs": 126943,
+              "v": "c07b73170514d21b"
+            },
+            {
               "id": 823542937133987,
               "durationMs": 137894,
               "v": "6de577389aa3825b"
@@ -1888,6 +1913,11 @@
               "v": "4aad622cd7f731f0"
             },
             {
+              "id": 838509808723100,
+              "durationMs": 91463,
+              "v": "bcea2dff75b96ca4"
+            },
+            {
               "id": 843874078987929,
               "durationMs": 271719,
               "v": "a588d4a4f9fa2bf8"
@@ -1901,6 +1931,16 @@
               "id": 848615200361878,
               "durationMs": 217123,
               "v": "aa1887daf7dfc0c9"
+            },
+            {
+              "id": 848706350814172,
+              "durationMs": 125457,
+              "v": "df3a58e2cb646607"
+            },
+            {
+              "id": 849879461878517,
+              "durationMs": 147284,
+              "v": "8bf5ffc2741d14ca"
             },
             {
               "id": 850808310577072,
@@ -1956,6 +1996,11 @@
               "id": 879631487361179,
               "durationMs": 169659,
               "v": "7eb1a9ccbf628743"
+            },
+            {
+              "id": 884286854400765,
+              "durationMs": 215063,
+              "v": "4fd9951a3143756e"
             },
             {
               "id": 89097075,

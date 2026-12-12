@@ -723,6 +723,10 @@
           "title": "Криптоминетчица",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/103681261.jpg"
         },
+        "103981021": {
+          "title": "Мы разные",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/103981021.jpg"
+        },
         "107242499": {
           "title": "Вандал",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107242499.jpg"
@@ -3848,6 +3852,11 @@
               "id": 103681261,
               "durationMs": 144738,
               "v": "52698650f74b88ae"
+            },
+            {
+              "id": 103981021,
+              "durationMs": 106736,
+              "v": "efe2128d89a7d0d2"
             },
             {
               "id": 107242499,

@@ -97,6 +97,11 @@
 <td width="340">FLESH, PINQ, LOVV66</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/129758899.jpg" alt="808"></td>
+<td width="410"><a href="https://music.yandex.ru/track/129758899">808</a></td>
+<td width="340">HAZE2FACE</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/836049175106777.jpg" alt="BUNNY HOP (prod. Saiyan)"></td>
 <td width="410"><a href="https://soundcloud.com/heartsnow/bunny-hop-prod-saiyan">BUNNY HOP (prod. Saiyan)</a></td>
 <td width="340">HEARTSNOW</td>

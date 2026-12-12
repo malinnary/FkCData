@@ -35,6 +35,15 @@
     "approvedAt": 1797056063.0358975,
     "correctedTitle": false
   },
+  "105569668": {
+    "title": "Затойчи",
+    "artist": "JEEMBO",
+    "sha256": "a0cef386c00735291d876ac13f8e8d7647a10ba2ad1236037e7e6f17fe01bb9f",
+    "source": "https://soundcloud.com/user-612288457/jeembo-zatojchi",
+    "provider": "soundcloud",
+    "approvedAt": 1797057837.6412654,
+    "correctedTitle": false
+  },
   "107242499": {
     "title": "Вандал",
     "artist": "ЗоХа",
@@ -330,6 +339,15 @@
     "source": "https://soundcloud.com/loon-underground/8-00",
     "provider": "soundcloud",
     "approvedAt": 1796385714.0300791,
+    "correctedTitle": false
+  },
+  "135767970": {
+    "title": "Ghetto 96 FM",
+    "artist": "Slattcrank",
+    "sha256": "800e6cd459237527872554c4d90527974e5d2823805f1d65e6dbf8fbc21e27fb",
+    "source": "https://soundcloud.com/vsrapmusic/slattcrank-ghetto-96-fm",
+    "provider": "soundcloud",
+    "approvedAt": 1797057891.3476362,
     "correctedTitle": false
   },
   "137324125": {

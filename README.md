@@ -107,6 +107,11 @@
 <td width="340">HEARTSNOW</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/105569668.jpg" alt="Затойчи"></td>
+<td width="410"><a href="https://music.yandex.ru/track/105569668">Затойчи</a></td>
+<td width="340">JEEMBO</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/69019192.jpg" alt="Лица В Пол"></td>
 <td width="410"><a href="https://music.yandex.ru/track/69019192">Лица В Пол</a></td>
 <td width="340">JEEMBO</td>
@@ -225,6 +230,11 @@
 <td width="84"><img width="64" height="64" src="covers/117965843.jpg" alt="Кукапим"></td>
 <td width="410"><a href="https://music.yandex.ru/track/117965843">Кукапим</a></td>
 <td width="340">SEEYASIDE, Блинк</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/135767970.jpg" alt="Ghetto 96 FM"></td>
+<td width="410"><a href="https://music.yandex.ru/track/135767970">Ghetto 96 FM</a></td>
+<td width="340">Slattcrank</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/112679382.jpg" alt="ВЗБЕЙ МЯСО"></td>

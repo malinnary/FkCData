@@ -727,6 +727,10 @@
           "title": "Мы разные",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/103981021.jpg"
         },
+        "105569668": {
+          "title": "Затойчи",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/105569668.jpg"
+        },
         "107242499": {
           "title": "Вандал",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107242499.jpg"
@@ -858,6 +862,10 @@
         "133693759": {
           "title": "#8:00",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/133693759.jpg"
+        },
+        "135767970": {
+          "title": "Ghetto 96 FM",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/135767970.jpg"
         },
         "137324125": {
           "title": "Канцлер",
@@ -3871,6 +3879,11 @@
               "v": "efe2128d89a7d0d2"
             },
             {
+              "id": 105569668,
+              "durationMs": 142046,
+              "v": "a0cef386c0073529"
+            },
+            {
               "id": 107242499,
               "durationMs": 156114,
               "v": "e89dedbc5be88f4b"
@@ -4034,6 +4047,11 @@
               "id": 133693759,
               "durationMs": 94301,
               "v": "8c5fea24d7f1cbf2"
+            },
+            {
+              "id": 135767970,
+              "durationMs": 111677,
+              "v": "800e6cd459237527"
             },
             {
               "id": 137324125,

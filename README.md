@@ -137,9 +137,19 @@
 <td width="340">LILDRUGHILL</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/60211615.jpg" alt="Раны"></td>
+<td width="410"><a href="https://music.yandex.ru/track/60211615">Раны</a></td>
+<td width="340">LILDRUGHILL</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/89097075.jpg" alt="Baby Mama"></td>
 <td width="410"><a href="https://music.yandex.ru/track/89097075">Baby Mama</a></td>
 <td width="340">LILDRUGHILL, FRESCO</td>
+</tr>
+<tr>
+<td width="84"><img width="64" height="64" src="covers/60211619.jpg" alt="Не мечтай"></td>
+<td width="410"><a href="https://music.yandex.ru/track/60211619">Не мечтай</a></td>
+<td width="340">LILDRUGHILL, Fresco</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/25785332.jpg" alt="Дисконнект"></td>

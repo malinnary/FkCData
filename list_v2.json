@@ -934,9 +934,17 @@
           "title": "Санта Клаус",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/59286589.jpg"
         },
+        "60211615": {
+          "title": "Раны",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/60211615.jpg"
+        },
         "60211618": {
           "title": "Bad",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/60211618.jpg"
+        },
+        "60211619": {
+          "title": "Не мечтай",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/60211619.jpg"
         },
         "60441900": {
           "title": "Кома",
@@ -4119,9 +4127,19 @@
               "v": "ea8ca49507f9de46"
             },
             {
+              "id": 60211615,
+              "durationMs": 152067,
+              "v": "24c8ac4451acb8f7"
+            },
+            {
               "id": 60211618,
               "durationMs": 118671,
               "v": "ddc5d32c1fc70eea"
+            },
+            {
+              "id": 60211619,
+              "durationMs": 233081,
+              "v": "dc469d225bf3431a"
             },
             {
               "id": 60441900,

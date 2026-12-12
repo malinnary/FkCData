@@ -503,6 +503,15 @@
     "approvedAt": 1796161483.8594944,
     "correctedTitle": false
   },
+  "60211615": {
+    "title": "Раны",
+    "artist": "LILDRUGHILL",
+    "sha256": "24c8ac4451acb8f7bcfdf3a5277d79394fe096f40d42c20c91c1f43c1fd25344",
+    "source": "https://soundcloud.com/lildrughill1/rany",
+    "provider": "soundcloud",
+    "approvedAt": 1797057441.9327888,
+    "correctedTitle": false
+  },
   "60211618": {
     "title": "Bad",
     "artist": "LILDRUGHILL",
@@ -510,6 +519,15 @@
     "source": "https://soundcloud.com/lildrughill1/bad-1",
     "provider": "soundcloud",
     "approvedAt": 1796708534.9614818,
+    "correctedTitle": false
+  },
+  "60211619": {
+    "title": "Не мечтай",
+    "artist": "LILDRUGHILL, Fresco",
+    "sha256": "dc469d225bf3431aed602e2a769e40ec331da10b2e2163ce46913b2c40996db6",
+    "source": "https://soundcloud.com/lildrughill1/ne-mechtay-feat-fresco-1",
+    "provider": "soundcloud",
+    "approvedAt": 1797057527.5603747,
     "correctedTitle": false
   },
   "60441900": {

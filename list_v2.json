@@ -731,6 +731,10 @@
           "title": "Закалка",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/107970511.jpg"
         },
+        "108422080": {
+          "title": "Live Fast move fast",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108422080.jpg"
+        },
         "108663760": {
           "title": "KISS MA BASS",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/108663760.jpg"
@@ -3850,6 +3854,11 @@
               "id": 107970511,
               "durationMs": 159445,
               "v": "ff4675455162dfcb"
+            },
+            {
+              "id": 108422080,
+              "durationMs": 111966,
+              "v": "70bd9004f50a8433"
             },
             {
               "id": 108663760,

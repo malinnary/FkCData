@@ -775,6 +775,10 @@
           "title": "Кукапим",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/117965843.jpg"
         },
+        "118235599": {
+          "title": "COMME des GARCONS",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/118235599.jpg"
+        },
         "118851341": {
           "title": "До предела",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/118851341.jpg"
@@ -3909,6 +3913,11 @@
               "id": 117965843,
               "durationMs": 100705,
               "v": "77f9acfb71ce602f"
+            },
+            {
+              "id": 118235599,
+              "durationMs": 114230,
+              "v": "9101d2678b97b4ee"
             },
             {
               "id": 118851341,

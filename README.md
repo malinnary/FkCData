@@ -27,6 +27,11 @@
 <td width="340">1.Kla$, CZAR</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/118235599.jpg" alt="COMME des GARCONS"></td>
+<td width="410"><a href="https://music.yandex.ru/track/118235599">COMME des GARCONS</a></td>
+<td width="340">4n Way</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/63607812.jpg" alt="228"></td>
 <td width="410"><a href="https://music.yandex.ru/track/63607812">228</a></td>
 <td width="340">4К</td>

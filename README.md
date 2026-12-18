@@ -202,6 +202,11 @@
 <td width="340">NEXTIME</td>
 </tr>
 <tr>
+<td width="84"><img width="64" height="64" src="covers/155028232.jpg" alt="Inshallahhh"></td>
+<td width="410"><a href="https://music.yandex.ru/track/155028232">Inshallahhh</a></td>
+<td width="340">Packlord, ErickoSimans</td>
+</tr>
+<tr>
 <td width="84"><img width="64" height="64" src="covers/60441900.jpg" alt="Кома"></td>
 <td width="410"><a href="https://music.yandex.ru/track/60441900">Кома</a></td>
 <td width="340">SALUKI</td>

@@ -906,6 +906,10 @@
         "150624563": {
           "title": "EUROMOLLY"
         },
+        "155028232": {
+          "title": "Inshallahhh",
+          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/155028232.jpg"
+        },
         "25785332": {
           "title": "Дисконнект",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/25785332.jpg"
@@ -4102,6 +4106,11 @@
               "id": 150624563,
               "durationMs": 138072,
               "v": "deee0ac77691ec37"
+            },
+            {
+              "id": 155028232,
+              "durationMs": 208742,
+              "v": "e4760d19477b1172"
             },
             {
               "id": 25785332,

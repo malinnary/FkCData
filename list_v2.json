@@ -899,10 +899,6 @@
           "title": "Выруливаю",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/148719437.jpg"
         },
-        "149966057": {
-          "title": "FULL TIME",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/149966057.jpg"
-        },
         "150624563": {
           "title": "EUROMOLLY"
         },
@@ -3841,10 +3837,6 @@
           "title": "Baby Mama",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/89097075.jpg"
         },
-        "93877652": {
-          "title": "GALAXY",
-          "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/93877652.jpg"
-        },
         "94960284": {
           "title": "Есть че вспомнить",
           "coverUri": "https://raw.githubusercontent.com/malinnary/FkCData/refs/heads/community/covers/94960284.jpg"
@@ -4096,11 +4088,6 @@
               "id": 148719437,
               "durationMs": 161679,
               "v": "88400a3bc2570c01"
-            },
-            {
-              "id": 149966057,
-              "durationMs": 136568,
-              "v": "d8bf7741c05fea95"
             },
             {
               "id": 150624563,
@@ -4906,11 +4893,6 @@
               "id": 89097075,
               "durationMs": 169137,
               "v": "4892460c9eab1e17"
-            },
-            {
-              "id": 93877652,
-              "durationMs": 142102,
-              "v": "657286f537dbec66"
             },
             {
               "id": 94960284,

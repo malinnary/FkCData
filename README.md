@@ -92,11 +92,6 @@
 <td width="340">FEDUK, Toobe, ЧикаЛика</td>
 </tr>
 <tr>
-<td width="84"><img width="64" height="64" src="covers/93877652.jpg" alt="GALAXY"></td>
-<td width="410"><a href="https://music.yandex.ru/track/93877652">GALAXY</a></td>
-<td width="340">FLESH, PINQ, LOVV66</td>
-</tr>
-<tr>
 <td width="84"><img width="64" height="64" src="covers/129758899.jpg" alt="808"></td>
 <td width="410"><a href="https://music.yandex.ru/track/129758899">808</a></td>
 <td width="340">HAZE2FACE</td>
@@ -210,11 +205,6 @@
 <td width="84"><img width="64" height="64" src="covers/60441900.jpg" alt="Кома"></td>
 <td width="410"><a href="https://music.yandex.ru/track/60441900">Кома</a></td>
 <td width="340">SALUKI</td>
-</tr>
-<tr>
-<td width="84"><img width="64" height="64" src="covers/149966057.jpg" alt="FULL TIME"></td>
-<td width="410"><a href="https://music.yandex.ru/track/149966057">FULL TIME</a></td>
-<td width="340">SALUKI, 104</td>
 </tr>
 <tr>
 <td width="84"><img width="64" height="64" src="covers/80082622.jpg" alt="Лавэ"></td>
